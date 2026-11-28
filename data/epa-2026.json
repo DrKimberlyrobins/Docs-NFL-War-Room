@@ -1,13 +1,13 @@
 {
   "season": 2026,
-  "completedGames": 167,
-  "updated": "2026-11-27T19:33:13.049211+00:00",
+  "completedGames": 168,
+  "updated": "2026-11-28T18:19:09.884105+00:00",
   "source": "nflverse",
   "note": "Regular-season EPA per passing or rushing play. Defensive EPA is EPA allowed; lower is better. Offensive SOS is the average offensive EPA of unique opponents faced. EPA figures are not adjusted for SOS.",
   "teams": {
     "ARI": {
       "offensiveEPA": -0.0361,
-      "offensiveSOS": 0.0642,
+      "offensiveSOS": 0.0602,
       "defensiveEPAAllowed": 0.1206,
       "passingEPA": -0.0268,
       "rushingEPA": -0.0536,
@@ -18,7 +18,7 @@
     },
     "ATL": {
       "offensiveEPA": -0.0624,
-      "offensiveSOS": 0.0467,
+      "offensiveSOS": 0.0457,
       "defensiveEPAAllowed": 0.0347,
       "passingEPA": -0.1161,
       "rushingEPA": 0.0113,
@@ -51,7 +51,7 @@
     },
     "CAR": {
       "offensiveEPA": 0.0283,
-      "offensiveSOS": -0.0027,
+      "offensiveSOS": -0.0063,
       "defensiveEPAAllowed": 0.0363,
       "passingEPA": 0.0574,
       "rushingEPA": -0.0222,
@@ -73,7 +73,7 @@
     },
     "CIN": {
       "offensiveEPA": 0.1544,
-      "offensiveSOS": -0.0068,
+      "offensiveSOS": -0.0078,
       "defensiveEPAAllowed": 0.0198,
       "passingEPA": 0.2525,
       "rushingEPA": -0.0599,
@@ -84,7 +84,7 @@
     },
     "CLE": {
       "offensiveEPA": -0.0364,
-      "offensiveSOS": 0.0085,
+      "offensiveSOS": 0.0074,
       "defensiveEPAAllowed": -0.0081,
       "passingEPA": 0.0174,
       "rushingEPA": -0.1391,
@@ -105,15 +105,15 @@
       "defensivePlays": 796
     },
     "DEN": {
-      "offensiveEPA": 0.0293,
-      "offensiveSOS": 0.0392,
-      "defensiveEPAAllowed": -0.0004,
-      "passingEPA": 0.0778,
-      "rushingEPA": -0.0446,
-      "passingEPAAllowed": 0.0105,
-      "rushingEPAAllowed": -0.0198,
-      "offensivePlays": 629,
-      "defensivePlays": 706
+      "offensiveEPA": -0.0069,
+      "offensiveSOS": 0.0338,
+      "defensiveEPAAllowed": -0.0098,
+      "passingEPA": 0.0243,
+      "rushingEPA": -0.0553,
+      "passingEPAAllowed": 0.0172,
+      "rushingEPAAllowed": -0.0541,
+      "offensivePlays": 700,
+      "defensivePlays": 754
     },
     "DET": {
       "offensiveEPA": 0.1347,
@@ -150,7 +150,7 @@
     },
     "IND": {
       "offensiveEPA": -0.1101,
-      "offensiveSOS": 0.0234,
+      "offensiveSOS": 0.0224,
       "defensiveEPAAllowed": 0.0413,
       "passingEPA": -0.1874,
       "rushingEPA": 0.0027,
@@ -161,7 +161,7 @@
     },
     "JAX": {
       "offensiveEPA": 0.0935,
-      "offensiveSOS": 0.004,
+      "offensiveSOS": 0.0004,
       "defensiveEPAAllowed": -0.08,
       "passingEPA": 0.1757,
       "rushingEPA": -0.014,
@@ -172,7 +172,7 @@
     },
     "KC": {
       "offensiveEPA": 0.1151,
-      "offensiveSOS": -0.0246,
+      "offensiveSOS": -0.0283,
       "defensiveEPAAllowed": -0.0785,
       "passingEPA": 0.1638,
       "rushingEPA": 0.0404,
@@ -183,7 +183,7 @@
     },
     "LA": {
       "offensiveEPA": 0.0745,
-      "offensiveSOS": 0.0142,
+      "offensiveSOS": 0.0106,
       "defensiveEPAAllowed": -0.0793,
       "passingEPA": 0.1101,
       "rushingEPA": 0.0268,
@@ -194,7 +194,7 @@
     },
     "LAC": {
       "offensiveEPA": -0.1196,
-      "offensiveSOS": 0.0369,
+      "offensiveSOS": 0.0332,
       "defensiveEPAAllowed": 0.0456,
       "passingEPA": -0.1189,
       "rushingEPA": -0.1207,
@@ -205,7 +205,7 @@
     },
     "LV": {
       "offensiveEPA": 0.0077,
-      "offensiveSOS": 0.031,
+      "offensiveSOS": 0.0277,
       "defensiveEPAAllowed": 0.0843,
       "passingEPA": 0.0921,
       "rushingEPA": -0.1438,
@@ -238,7 +238,7 @@
     },
     "NE": {
       "offensiveEPA": 0.0264,
-      "offensiveSOS": 0.0333,
+      "offensiveSOS": 0.0323,
       "defensiveEPAAllowed": 0.0519,
       "passingEPA": 0.1057,
       "rushingEPA": -0.1007,
@@ -249,7 +249,7 @@
     },
     "NO": {
       "offensiveEPA": -0.028,
-      "offensiveSOS": 0.0046,
+      "offensiveSOS": 0.0036,
       "defensiveEPAAllowed": 0.0444,
       "passingEPA": 0.0232,
       "rushingEPA": -0.132,
@@ -282,7 +282,7 @@
     },
     "PHI": {
       "offensiveEPA": -0.0676,
-      "offensiveSOS": 0.0401,
+      "offensiveSOS": 0.0391,
       "defensiveEPAAllowed": 0.064,
       "passingEPA": -0.0383,
       "rushingEPA": -0.122,
@@ -292,19 +292,19 @@
       "defensivePlays": 767
     },
     "PIT": {
-      "offensiveEPA": -0.0055,
-      "offensiveSOS": -0.0228,
-      "defensiveEPAAllowed": -0.0196,
-      "passingEPA": -0.0447,
-      "rushingEPA": 0.0712,
-      "passingEPAAllowed": 0.027,
-      "rushingEPAAllowed": -0.1069,
-      "offensivePlays": 650,
-      "defensivePlays": 618
+      "offensiveEPA": -0.0152,
+      "offensiveSOS": -0.021,
+      "defensiveEPAAllowed": -0.0513,
+      "passingEPA": -0.0356,
+      "rushingEPA": 0.0211,
+      "passingEPAAllowed": -0.0185,
+      "rushingEPAAllowed": -0.1126,
+      "offensivePlays": 698,
+      "defensivePlays": 689
     },
     "SEA": {
       "offensiveEPA": -0.0092,
-      "offensiveSOS": 0.0304,
+      "offensiveSOS": 0.0264,
       "defensiveEPAAllowed": -0.0663,
       "passingEPA": 0.0945,
       "rushingEPA": -0.1421,
@@ -315,7 +315,7 @@
     },
     "SF": {
       "offensiveEPA": 0.1988,
-      "offensiveSOS": 0.0002,
+      "offensiveSOS": -0.0034,
       "defensiveEPAAllowed": -0.0141,
       "passingEPA": 0.3216,
       "rushingEPA": 0.0363,
@@ -326,7 +326,7 @@
     },
     "TB": {
       "offensiveEPA": -0.0588,
-      "offensiveSOS": 0.0329,
+      "offensiveSOS": 0.032,
       "defensiveEPAAllowed": -0.078,
       "passingEPA": -0.0964,
       "rushingEPA": -0.0127,

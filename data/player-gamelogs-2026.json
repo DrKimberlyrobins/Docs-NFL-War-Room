@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-11-27T19:33:19.035095+00:00",
+  "updated": "2026-11-28T18:19:16.739076+00:00",
   "source": "nflverse play-by-play",
-  "completedGames": 167,
+  "completedGames": 168,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
   "logs": [
     {
@@ -11355,6 +11355,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0036727",
+      "player": "A.Prentice",
+      "category": "rushing",
+      "yards": 4.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "DEN",
       "playerId": "00-0036422",
@@ -11407,6 +11416,15 @@
       "category": "receiving",
       "yards": 1.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0036422",
+      "player": "A.Trautman",
+      "category": "receiving",
+      "yards": 17.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_DEN_KC",
@@ -11499,6 +11517,15 @@
       "opportunities": 36
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": null,
+      "player": "B.Nix",
+      "category": "passing",
+      "yards": 169.0,
+      "opportunities": 43
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "DEN",
       "playerId": "00-0039732",
@@ -11589,6 +11616,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0039732",
+      "player": "B.Nix",
+      "category": "rushing",
+      "yards": 7.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_11_LV_DEN",
       "team": "DEN",
       "playerId": "00-0039703",
@@ -11596,6 +11632,15 @@
       "category": "rushing",
       "yards": 3.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0039703",
+      "player": "C.Schrader",
+      "category": "rushing",
+      "yards": 27.0,
+      "opportunities": 7
     },
     {
       "gameId": "2026_01_DEN_KC",
@@ -11688,6 +11733,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0034348",
+      "player": "C.Sutton",
+      "category": "receiving",
+      "yards": 4.0,
+      "opportunities": 8
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "DEN",
       "playerId": "00-0033881",
@@ -11778,6 +11832,15 @@
       "opportunities": 8
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0033881",
+      "player": "E.Engram",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_02_JAX_DEN",
       "team": "DEN",
       "playerId": "00-0041496",
@@ -11823,6 +11886,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0041496",
+      "player": "J.Coleman",
+      "category": "receiving",
+      "yards": 46.0,
+      "opportunities": 10
+    },
+    {
       "gameId": "2026_02_JAX_DEN",
       "team": "DEN",
       "playerId": "00-0041496",
@@ -11866,6 +11938,15 @@
       "category": "rushing",
       "yards": 111.0,
       "opportunities": 24
+    },
+    {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0041496",
+      "player": "J.Coleman",
+      "category": "rushing",
+      "yards": 26.0,
+      "opportunities": 15
     },
     {
       "gameId": "2026_03_LA_DEN",
@@ -12093,6 +12174,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0036613",
+      "player": "J.Waddle",
+      "category": "receiving",
+      "yards": 53.0,
+      "opportunities": 8
+    },
+    {
       "gameId": "2026_03_LA_DEN",
       "team": "DEN",
       "playerId": "00-0036613",
@@ -12255,6 +12345,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0038976",
+      "player": "M.Mims",
+      "category": "rushing",
+      "yards": -2.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_02_JAX_DEN",
       "team": "DEN",
       "playerId": "00-0038783",
@@ -12288,6 +12387,15 @@
       "player": "N.Adkins",
       "category": "receiving",
       "yards": 3.0,
+      "opportunities": 2
+    },
+    {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0038783",
+      "player": "N.Adkins",
+      "category": "receiving",
+      "yards": 6.0,
       "opportunities": 2
     },
     {
@@ -12352,6 +12460,15 @@
       "category": "receiving",
       "yards": 32.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0040134",
+      "player": "P.Bryant",
+      "category": "receiving",
+      "yards": 42.0,
+      "opportunities": 7
     },
     {
       "gameId": "2026_02_JAX_DEN",
@@ -12552,6 +12669,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0037085",
+      "player": "T.Badie",
+      "category": "rushing",
+      "yards": 11.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "DEN",
       "playerId": "00-0039868",
@@ -12631,6 +12757,15 @@
       "category": "receiving",
       "yards": 0.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "DEN",
+      "playerId": "00-0039868",
+      "player": "T.Franklin",
+      "category": "receiving",
+      "yards": 1.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_01_DEN_KC",
@@ -32973,6 +33108,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": "00-0035640",
+      "player": "D.Metcalf",
+      "category": "receiving",
+      "yards": 36.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_05_IND_PIT",
       "team": "PIT",
       "playerId": "00-0035640",
@@ -33153,6 +33297,15 @@
       "opportunities": 10
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": "00-0041489",
+      "player": "G.Bernard",
+      "category": "receiving",
+      "yards": 58.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_05_IND_PIT",
       "team": "PIT",
       "playerId": "00-0041489",
@@ -33261,6 +33414,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": "00-0037228",
+      "player": "J.Warren",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_01_ATL_PIT",
       "team": "PIT",
       "playerId": "00-0037228",
@@ -33351,6 +33513,15 @@
       "opportunities": 9
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": "00-0037228",
+      "player": "J.Warren",
+      "category": "rushing",
+      "yards": 46.0,
+      "opportunities": 20
+    },
+    {
       "gameId": "2026_10_PIT_CIN",
       "team": "PIT",
       "playerId": "00-0038409",
@@ -33423,6 +33594,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": "00-0036252",
+      "player": "M.Pittman",
+      "category": "receiving",
+      "yards": 7.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_02_PIT_NE",
       "team": "PIT",
       "playerId": null,
@@ -33439,6 +33619,15 @@
       "category": "passing",
       "yards": 2.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": null,
+      "player": "M.Rudolph",
+      "category": "passing",
+      "yards": 142.0,
+      "opportunities": 16
     },
     {
       "gameId": "2026_02_PIT_NE",
@@ -33558,6 +33747,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": "00-0036894",
+      "player": "P.Freiermuth",
+      "category": "receiving",
+      "yards": 1.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_02_PIT_NE",
       "team": "PIT",
       "playerId": "00-0036894",
@@ -33657,6 +33855,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": "00-0036139",
+      "player": "R.Dowdle",
+      "category": "receiving",
+      "yards": 3.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_ATL_PIT",
       "team": "PIT",
       "playerId": "00-0036139",
@@ -33718,6 +33925,15 @@
       "category": "rushing",
       "yards": 15.0,
       "opportunities": 5
+    },
+    {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": "00-0036139",
+      "player": "R.Dowdle",
+      "category": "rushing",
+      "yards": 71.0,
+      "opportunities": 11
     },
     {
       "gameId": "2026_08_CLE_PIT",
@@ -33799,6 +34015,15 @@
       "category": "receiving",
       "yards": 43.0,
       "opportunities": 6
+    },
+    {
+      "gameId": "2026_12_DEN_PIT",
+      "team": "PIT",
+      "playerId": "00-0039739",
+      "player": "R.Wilson",
+      "category": "receiving",
+      "yards": 37.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_02_PIT_NE",
