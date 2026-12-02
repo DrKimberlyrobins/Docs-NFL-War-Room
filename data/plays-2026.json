@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-11-30T23:29:36.654096+00:00",
+  "updated": "2026-12-02T08:07:25.847020+00:00",
   "source": "nflverse",
   "definition": "Regular-season passing and rushing plays with valid EPA. Excludes nullified plays when identified. First half includes quarters 1 and 2. These are EPA-eligible play counts, not every official offensive snap. Early-season samples are small.",
   "teams": {
@@ -41,13 +41,13 @@
       "totalOpponentPlays": 712
     },
     "CAR": {
-      "games": 10,
-      "offensivePlaysPerGame": 69.2,
-      "opponentPlaysPerGame": 67.9,
-      "firstHalfOffensivePlays": 31.5,
-      "firstHalfOpponentPlays": 36.8,
-      "totalOffensivePlays": 692,
-      "totalOpponentPlays": 679
+      "games": 11,
+      "offensivePlaysPerGame": 68.45,
+      "opponentPlaysPerGame": 68.18,
+      "firstHalfOffensivePlays": 31.64,
+      "firstHalfOpponentPlays": 36.18,
+      "totalOffensivePlays": 753,
+      "totalOpponentPlays": 750
     },
     "CHI": {
       "games": 11,
@@ -266,13 +266,13 @@
       "totalOpponentPlays": 726
     },
     "TB": {
-      "games": 10,
-      "offensivePlaysPerGame": 65.2,
-      "opponentPlaysPerGame": 59.5,
-      "firstHalfOffensivePlays": 33.6,
-      "firstHalfOpponentPlays": 28.1,
-      "totalOffensivePlays": 652,
-      "totalOpponentPlays": 595
+      "games": 11,
+      "offensivePlaysPerGame": 65.73,
+      "opponentPlaysPerGame": 59.64,
+      "firstHalfOffensivePlays": 33.27,
+      "firstHalfOpponentPlays": 28.55,
+      "totalOffensivePlays": 723,
+      "totalOpponentPlays": 656
     },
     "TEN": {
       "games": 11,

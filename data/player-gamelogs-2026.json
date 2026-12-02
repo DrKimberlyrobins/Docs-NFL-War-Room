@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-11-30T23:29:43.271680+00:00",
+  "updated": "2026-12-02T08:07:31.015508+00:00",
   "source": "nflverse play-by-play",
-  "completedGames": 178,
+  "completedGames": 179,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
   "logs": [
     {
@@ -5613,6 +5613,15 @@
       "opportunities": 33
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": null,
+      "player": "B.Young",
+      "category": "passing",
+      "yards": 304.0,
+      "opportunities": 31
+    },
+    {
       "gameId": "2026_01_CHI_CAR",
       "team": "CAR",
       "playerId": "00-0039150",
@@ -5766,6 +5775,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": "00-0036555",
+      "player": "C.Hubbard",
+      "category": "receiving",
+      "yards": 22.0,
+      "opportunities": 5
+    },
+    {
       "gameId": "2026_01_CHI_CAR",
       "team": "CAR",
       "playerId": "00-0036555",
@@ -5854,6 +5872,15 @@
       "category": "rushing",
       "yards": 120.0,
       "opportunities": 28
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": "00-0036555",
+      "player": "C.Hubbard",
+      "category": "rushing",
+      "yards": 198.0,
+      "opportunities": 25
     },
     {
       "gameId": "2026_03_CAR_CLE",
@@ -5970,6 +5997,15 @@
       "player": "D.Waller",
       "category": "receiving",
       "yards": 42.0,
+      "opportunities": 3
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": "00-0031610",
+      "player": "D.Waller",
+      "category": "receiving",
+      "yards": 14.0,
       "opportunities": 3
     },
     {
@@ -6090,6 +6126,15 @@
       "opportunities": 7
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": "00-0039491",
+      "player": "J.Coker",
+      "category": "receiving",
+      "yards": 162.0,
+      "opportunities": 7
+    },
+    {
       "gameId": "2026_09_DEN_CAR",
       "team": "CAR",
       "playerId": "00-0039491",
@@ -6178,6 +6223,15 @@
       "category": "receiving",
       "yards": 19.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": "00-0037614",
+      "player": "J.Metchie",
+      "category": "receiving",
+      "yards": 5.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_04_DET_CAR",
@@ -6333,6 +6387,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": "00-0040187",
+      "player": "M.Evans",
+      "category": "receiving",
+      "yards": 19.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_06_CAR_PHI",
       "team": "CAR",
       "playerId": "00-0040187",
@@ -6421,6 +6484,15 @@
       "category": "rushing",
       "yards": 29.0,
       "opportunities": 6
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": "00-0040644",
+      "player": "T.Etienne",
+      "category": "rushing",
+      "yards": -3.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_CHI_CAR",
@@ -6513,6 +6585,15 @@
       "opportunities": 9
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": "00-0040124",
+      "player": "T.McMillan",
+      "category": "receiving",
+      "yards": 77.0,
+      "opportunities": 6
+    },
+    {
       "gameId": "2026_01_CHI_CAR",
       "team": "CAR",
       "playerId": "00-0037005",
@@ -6601,6 +6682,15 @@
       "category": "receiving",
       "yards": 18.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "CAR",
+      "playerId": "00-0037005",
+      "player": "T.Tremble",
+      "category": "receiving",
+      "yards": 5.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_CHI_CAR",
@@ -38625,6 +38715,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0039361",
+      "player": "B.Irving",
+      "category": "receiving",
+      "yards": 13.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_01_TB_CIN",
       "team": "TB",
       "playerId": "00-0039361",
@@ -38715,6 +38814,15 @@
       "opportunities": 18
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0039361",
+      "player": "B.Irving",
+      "category": "rushing",
+      "yards": 144.0,
+      "opportunities": 15
+    },
+    {
       "gameId": "2026_01_TB_CIN",
       "team": "TB",
       "playerId": null,
@@ -38776,6 +38884,15 @@
       "category": "passing",
       "yards": 187.0,
       "opportunities": 37
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": null,
+      "player": "B.Mayfield",
+      "category": "passing",
+      "yards": 323.0,
+      "opportunities": 53
     },
     {
       "gameId": "2026_01_TB_CIN",
@@ -38841,6 +38958,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0034855",
+      "player": "B.Mayfield",
+      "category": "rushing",
+      "yards": 20.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_06_PIT_TB",
       "team": "TB",
       "playerId": "00-0041094",
@@ -38857,6 +38983,15 @@
       "category": "receiving",
       "yards": 0.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0041094",
+      "player": "B.Sharp",
+      "category": "receiving",
+      "yards": 36.0,
+      "opportunities": 4
     },
     {
       "gameId": "2026_01_TB_CIN",
@@ -38947,6 +39082,15 @@
       "category": "receiving",
       "yards": 13.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0033921",
+      "player": "C.Godwin",
+      "category": "receiving",
+      "yards": 39.0,
+      "opportunities": 8
     },
     {
       "gameId": "2026_01_TB_CIN",
@@ -39066,6 +39210,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0038129",
+      "player": "C.Otton",
+      "category": "receiving",
+      "yards": 60.0,
+      "opportunities": 9
+    },
+    {
       "gameId": "2026_01_TB_CIN",
       "team": "TB",
       "playerId": "00-0040129",
@@ -39136,6 +39289,15 @@
       "category": "receiving",
       "yards": 18.0,
       "opportunities": 5
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0040129",
+      "player": "E.Egbuka",
+      "category": "receiving",
+      "yards": 74.0,
+      "opportunities": 9
     },
     {
       "gameId": "2026_02_CLE_TB",
@@ -39345,6 +39507,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0036919",
+      "player": "K.Gainwell",
+      "category": "receiving",
+      "yards": 23.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_TB_CIN",
       "team": "TB",
       "playerId": "00-0036919",
@@ -39462,6 +39633,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0038951",
+      "player": "S.Tucker",
+      "category": "receiving",
+      "yards": 9.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_04_GB_TB",
       "team": "TB",
       "playerId": "00-0038951",
@@ -39570,6 +39750,15 @@
       "opportunities": 7
     },
     {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0041048",
+      "player": "T.Hurst",
+      "category": "receiving",
+      "yards": 46.0,
+      "opportunities": 6
+    },
+    {
       "gameId": "2026_01_TB_CIN",
       "team": "TB",
       "playerId": "00-0040237",
@@ -39648,6 +39837,15 @@
       "player": "T.Johnson",
       "category": "receiving",
       "yards": 17.0,
+      "opportunities": 3
+    },
+    {
+      "gameId": "2026_12_CAR_TB",
+      "team": "TB",
+      "playerId": "00-0040237",
+      "player": "T.Johnson",
+      "category": "receiving",
+      "yards": 23.0,
       "opportunities": 3
     },
     {
