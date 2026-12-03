@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-02T08:07:28.397554+00:00",
+  "updated": "2026-12-03T12:44:57.618853+00:00",
   "source": "nflverse play-by-play",
   "completedGames": 179,
   "note": "Completed regular-season games only. Passing attempts exclude sacks. Receiver statistics use recorded targets. Per-game averages use completed team games, not individual player appearances. Red-zone targets are passes from the opponent's 20 or closer; inside-10 targets are from the opponent's 10 or closer. Verify totals against official stats.",
@@ -7941,8 +7941,8 @@
         "games": 11,
         "explosiveReceptionsAllowed": 30,
         "explosiveReceptionsAllowedPerGame": 2.73,
-        "yardsAfterCatchAllowed": 1231.0,
-        "yardsAfterCatchAllowedPerGame": 111.91
+        "yardsAfterCatchAllowed": 1226.0,
+        "yardsAfterCatchAllowedPerGame": 111.45
       }
     },
     "LV": {
@@ -9409,8 +9409,8 @@
           "receptions": 31,
           "receptionsPerGame": 2.82,
           "receivingYards": 284.0,
-          "yardsAfterCatch": 251.0,
-          "yacPerReception": 8.1,
+          "yardsAfterCatch": 246.0,
+          "yacPerReception": 7.94,
           "explosiveReceptions": 3,
           "explosiveRate": 9.7,
           "yardsPerGame": 25.82,
