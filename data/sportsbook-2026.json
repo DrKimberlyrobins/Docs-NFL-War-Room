@@ -3,63 +3,6 @@
   "season": 2026,
   "games": [
     {
-      "away": "KC",
-      "home": "LA",
-      "awayName": "Kansas City Chiefs",
-      "homeName": "Los Angeles Rams",
-      "awayLabel": "KC \u2014 Kansas City Chiefs",
-      "homeLabel": "LA \u2014 Los Angeles Rams",
-      "matchup": "KC \u2014 Kansas City Chiefs @ LA \u2014 Los Angeles Rams",
-      "spread": {
-        "away": {
-          "open": -1.5,
-          "openPrice": null,
-          "current": -1.0,
-          "currentPrice": -111.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": 1.5,
-          "openPrice": -114.0,
-          "current": 1.5,
-          "currentPrice": -116.0,
-          "publicBet": null
-        }
-      },
-      "moneyline": {
-        "away": {
-          "open": null,
-          "openPrice": null,
-          "current": -115.0,
-          "currentPrice": -115.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": null,
-          "openPrice": null,
-          "current": -102.0,
-          "currentPrice": -102.0,
-          "publicBet": null
-        }
-      },
-      "total": {
-        "over": {
-          "open": 44.5,
-          "openPrice": -110.0,
-          "current": 42.5,
-          "currentPrice": -116.0,
-          "publicBet": null
-        },
-        "under": {
-          "open": 44.5,
-          "openPrice": null,
-          "current": 43.5,
-          "currentPrice": -114.0,
-          "publicBet": null
-        }
-      }
-    },
-    {
       "away": "DET",
       "home": "ATL",
       "awayName": "Detroit Lions",
@@ -136,7 +79,7 @@
           "open": -3.0,
           "openPrice": -110.0,
           "current": -3.0,
-          "currentPrice": -108.0,
+          "currentPrice": -105.0,
           "publicBet": null
         }
       },
@@ -201,8 +144,8 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": -353.0,
-          "currentPrice": -353.0,
+          "current": -355.0,
+          "currentPrice": -355.0,
           "publicBet": null
         },
         "home": {
@@ -224,8 +167,8 @@
         "under": {
           "open": 46.5,
           "openPrice": null,
-          "current": 42.0,
-          "currentPrice": -111.0,
+          "current": 41.5,
+          "currentPrice": -108.0,
           "publicBet": null
         }
       }
@@ -429,8 +372,8 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": -210.0,
-          "currentPrice": -210.0,
+          "current": -207.0,
+          "currentPrice": -207.0,
           "publicBet": null
         },
         "home": {
@@ -721,8 +664,8 @@
         "home": {
           "open": null,
           "openPrice": null,
-          "current": 120.0,
-          "currentPrice": 120.0,
+          "current": 124.0,
+          "currentPrice": 124.0,
           "publicBet": null
         }
       },
@@ -796,6 +739,63 @@
           "openPrice": null,
           "current": 52.0,
           "currentPrice": -111.0,
+          "publicBet": null
+        }
+      }
+    },
+    {
+      "away": "KC",
+      "home": "LA",
+      "awayName": "Kansas City Chiefs",
+      "homeName": "Los Angeles Rams",
+      "awayLabel": "KC \u2014 Kansas City Chiefs",
+      "homeLabel": "LA \u2014 Los Angeles Rams",
+      "matchup": "KC \u2014 Kansas City Chiefs @ LA \u2014 Los Angeles Rams",
+      "spread": {
+        "away": {
+          "open": -1.5,
+          "openPrice": null,
+          "current": -1.0,
+          "currentPrice": -111.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": 1.5,
+          "openPrice": -114.0,
+          "current": 1.5,
+          "currentPrice": -116.0,
+          "publicBet": null
+        }
+      },
+      "moneyline": {
+        "away": {
+          "open": null,
+          "openPrice": null,
+          "current": -115.0,
+          "currentPrice": -115.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": null,
+          "openPrice": null,
+          "current": -102.0,
+          "currentPrice": -102.0,
+          "publicBet": null
+        }
+      },
+      "total": {
+        "over": {
+          "open": 44.5,
+          "openPrice": -110.0,
+          "current": 42.5,
+          "currentPrice": -116.0,
+          "publicBet": null
+        },
+        "under": {
+          "open": 44.5,
+          "openPrice": null,
+          "current": 43.5,
+          "currentPrice": -114.0,
           "publicBet": null
         }
       }
