@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-12-03T12:45:01.301963+00:00",
+  "updated": "2026-12-04T19:17:23.990216+00:00",
   "source": "nflverse play-by-play",
-  "completedGames": 179,
+  "completedGames": 180,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
   "logs": [
     {
@@ -20391,6 +20391,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0040890",
+      "player": "C.Allen",
+      "category": "receiving",
+      "yards": 15.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0041013",
@@ -20470,6 +20479,15 @@
       "category": "receiving",
       "yards": 24.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0041013",
+      "player": "E.Johnson",
+      "category": "receiving",
+      "yards": 32.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_01_DEN_KC",
@@ -20553,6 +20571,15 @@
       "opportunities": 17
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0041013",
+      "player": "E.Johnson",
+      "category": "rushing",
+      "yards": -2.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0040081",
@@ -20623,6 +20650,15 @@
       "category": "receiving",
       "yards": 13.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0038997",
+      "player": "J.Downs",
+      "category": "receiving",
+      "yards": 86.0,
+      "opportunities": 10
     },
     {
       "gameId": "2026_11_ARI_KC",
@@ -20859,6 +20895,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0038134",
+      "player": "K.Walker",
+      "category": "receiving",
+      "yards": 40.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0038134",
@@ -20929,6 +20974,15 @@
       "category": "rushing",
       "yards": 102.0,
       "opportunities": 18
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0038134",
+      "player": "K.Walker",
+      "category": "rushing",
+      "yards": 60.0,
+      "opportunities": 20
     },
     {
       "gameId": "2026_04_KC_LV",
@@ -21057,6 +21111,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0036637",
+      "player": "N.Gray",
+      "category": "receiving",
+      "yards": 21.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": null,
@@ -21156,6 +21219,15 @@
       "opportunities": 30
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": null,
+      "player": "P.Mahomes",
+      "category": "passing",
+      "yards": 315.0,
+      "opportunities": 44
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0033873",
@@ -21246,6 +21318,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0033873",
+      "player": "P.Mahomes",
+      "category": "rushing",
+      "yards": 26.0,
+      "opportunities": 5
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0039067",
@@ -21316,6 +21397,15 @@
       "category": "receiving",
       "yards": 19.0,
       "opportunities": 5
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0039067",
+      "player": "R.Rice",
+      "category": "receiving",
+      "yards": 52.0,
+      "opportunities": 7
     },
     {
       "gameId": "2026_01_DEN_KC",
@@ -21415,6 +21505,15 @@
       "category": "receiving",
       "yards": 71.0,
       "opportunities": 7
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0030506",
+      "player": "T.Kelce",
+      "category": "receiving",
+      "yards": 14.0,
+      "opportunities": 8
     },
     {
       "gameId": "2026_09_NYJ_KC",
@@ -21561,6 +21660,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "KC",
+      "playerId": "00-0039894",
+      "player": "X.Worthy",
+      "category": "receiving",
+      "yards": 55.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_02_NYG_LA",
       "team": "LA",
       "playerId": "00-0039738",
@@ -21649,6 +21757,15 @@
       "category": "receiving",
       "yards": 21.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0039738",
+      "player": "B.Corum",
+      "category": "receiving",
+      "yards": 3.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -21750,12 +21867,30 @@
       "opportunities": 32
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0039738",
+      "player": "B.Corum",
+      "category": "rushing",
+      "yards": 107.0,
+      "opportunities": 19
+    },
+    {
       "gameId": "2026_10_LA_ARI",
       "team": "LA",
       "playerId": "00-0041399",
       "player": "C.Daniels",
       "category": "receiving",
       "yards": 22.0,
+      "opportunities": 2
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0041399",
+      "player": "C.Daniels",
+      "category": "receiving",
+      "yards": 0.0,
       "opportunities": 2
     },
     {
@@ -21838,6 +21973,15 @@
       "category": "receiving",
       "yards": -1.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0036244",
+      "player": "C.Parkinson",
+      "category": "receiving",
+      "yards": 29.0,
+      "opportunities": 4
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -22101,6 +22245,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0040590",
+      "player": "K.Mumpfield",
+      "category": "receiving",
+      "yards": 33.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "LA",
       "playerId": "00-0037840",
@@ -22198,6 +22351,15 @@
       "category": "receiving",
       "yards": 19.0,
       "opportunities": 5
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0037840",
+      "player": "K.Williams",
+      "category": "receiving",
+      "yards": 1.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -22299,6 +22461,24 @@
       "opportunities": 12
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0037840",
+      "player": "K.Williams",
+      "category": "rushing",
+      "yards": 14.0,
+      "opportunities": 4
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0041510",
+      "player": "M.Klare",
+      "category": "receiving",
+      "yards": 16.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "LA",
       "playerId": null,
@@ -22398,6 +22578,15 @@
       "opportunities": 24
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": null,
+      "player": "M.Stafford",
+      "category": "passing",
+      "yards": 126.0,
+      "opportunities": 25
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "LA",
       "playerId": "00-0026498",
@@ -22468,6 +22657,15 @@
       "category": "rushing",
       "yards": 0.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0026498",
+      "player": "M.Stafford",
+      "category": "rushing",
+      "yards": 12.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -22668,6 +22866,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0036849",
+      "player": "T.Atwell",
+      "category": "receiving",
+      "yards": 11.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "LA",
       "playerId": "00-0040737",
@@ -22785,6 +22992,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0033110",
+      "player": "T.Higbee",
+      "category": "receiving",
+      "yards": 33.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_02_NYG_LA",
       "team": "LA",
       "playerId": "00-0038359",
@@ -22812,6 +23028,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0038359",
+      "player": "X.Smith",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_12_GB_LA",
       "team": "LA",
       "playerId": "00-0038359",
@@ -22819,6 +23044,15 @@
       "category": "rushing",
       "yards": 11.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_13_KC_LA",
+      "team": "LA",
+      "playerId": "00-0038359",
+      "player": "X.Smith",
+      "category": "rushing",
+      "yards": 3.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_03_LAC_BUF",
