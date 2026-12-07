@@ -1,45 +1,45 @@
 {
   "season": 2026,
-  "updated": "2026-12-06T18:47:46.535661+00:00",
+  "updated": "2026-12-07T23:55:03.615189+00:00",
   "source": "nflverse",
-  "completedGames": 180,
+  "completedGames": 192,
   "note": "Completed regular-season games only. First-quarter scores use the first second-quarter scoring state. Halftime scores use the first third-quarter scoring state. Verify results against official scores.",
   "teams": {
     "LAC": {
-      "games": 11,
-      "firstQuarterPointsScored": 4.45,
-      "firstQuarterPointsAllowed": 4.73,
-      "firstHalfPointsScored": 8.0,
-      "firstHalfPointsAllowed": 14.91,
-      "finalPointsScored": 16.18,
-      "finalPointsAllowed": 27.36
+      "games": 12,
+      "firstQuarterPointsScored": 4.33,
+      "firstQuarterPointsAllowed": 4.58,
+      "firstHalfPointsScored": 7.58,
+      "firstHalfPointsAllowed": 14.75,
+      "finalPointsScored": 15.83,
+      "finalPointsAllowed": 26.75
     },
     "ARI": {
-      "games": 12,
-      "firstQuarterPointsScored": 3.83,
-      "firstQuarterPointsAllowed": 5.5,
-      "firstHalfPointsScored": 7.58,
-      "firstHalfPointsAllowed": 14.58,
-      "finalPointsScored": 17.33,
-      "finalPointsAllowed": 29.17
+      "games": 13,
+      "firstQuarterPointsScored": 4.62,
+      "firstQuarterPointsAllowed": 5.62,
+      "firstHalfPointsScored": 8.31,
+      "firstHalfPointsAllowed": 15.62,
+      "finalPointsScored": 19.0,
+      "finalPointsAllowed": 29.85
     },
     "PIT": {
-      "games": 11,
-      "firstQuarterPointsScored": 5.0,
-      "firstQuarterPointsAllowed": 4.18,
-      "firstHalfPointsScored": 11.45,
-      "firstHalfPointsAllowed": 12.64,
-      "finalPointsScored": 21.91,
-      "finalPointsAllowed": 18.73
+      "games": 12,
+      "firstQuarterPointsScored": 4.58,
+      "firstQuarterPointsAllowed": 3.83,
+      "firstHalfPointsScored": 11.08,
+      "firstHalfPointsAllowed": 11.83,
+      "finalPointsScored": 21.17,
+      "finalPointsAllowed": 18.0
     },
     "ATL": {
-      "games": 11,
-      "firstQuarterPointsScored": 4.36,
-      "firstQuarterPointsAllowed": 8.18,
-      "firstHalfPointsScored": 9.45,
-      "firstHalfPointsAllowed": 13.82,
-      "finalPointsScored": 19.55,
-      "finalPointsAllowed": 26.0
+      "games": 12,
+      "firstQuarterPointsScored": 4.17,
+      "firstQuarterPointsAllowed": 8.08,
+      "firstHalfPointsScored": 8.83,
+      "firstHalfPointsAllowed": 13.25,
+      "finalPointsScored": 18.92,
+      "finalPointsAllowed": 25.5
     },
     "IND": {
       "games": 12,
@@ -60,67 +60,67 @@
       "finalPointsAllowed": 26.67
     },
     "HOU": {
-      "games": 11,
-      "firstQuarterPointsScored": 5.45,
-      "firstQuarterPointsAllowed": 2.91,
-      "firstHalfPointsScored": 14.0,
-      "firstHalfPointsAllowed": 10.55,
-      "finalPointsScored": 25.91,
-      "finalPointsAllowed": 22.27
+      "games": 12,
+      "firstQuarterPointsScored": 5.0,
+      "firstQuarterPointsAllowed": 2.67,
+      "firstHalfPointsScored": 13.08,
+      "firstHalfPointsAllowed": 10.25,
+      "finalPointsScored": 24.58,
+      "finalPointsAllowed": 21.5
     },
     "BUF": {
-      "games": 11,
-      "firstQuarterPointsScored": 4.73,
-      "firstQuarterPointsAllowed": 3.45,
-      "firstHalfPointsScored": 15.18,
-      "firstHalfPointsAllowed": 9.36,
-      "finalPointsScored": 29.64,
-      "finalPointsAllowed": 19.82
+      "games": 12,
+      "firstQuarterPointsScored": 4.92,
+      "firstQuarterPointsAllowed": 3.75,
+      "firstHalfPointsScored": 14.75,
+      "firstHalfPointsAllowed": 10.25,
+      "finalPointsScored": 29.17,
+      "finalPointsAllowed": 20.33
     },
     "CAR": {
-      "games": 11,
-      "firstQuarterPointsScored": 4.18,
-      "firstQuarterPointsAllowed": 4.73,
-      "firstHalfPointsScored": 12.91,
-      "firstHalfPointsAllowed": 15.09,
-      "finalPointsScored": 26.55,
-      "finalPointsAllowed": 26.27
+      "games": 12,
+      "firstQuarterPointsScored": 3.83,
+      "firstQuarterPointsAllowed": 5.17,
+      "firstHalfPointsScored": 11.83,
+      "firstHalfPointsAllowed": 15.5,
+      "finalPointsScored": 25.75,
+      "finalPointsAllowed": 26.58
     },
     "CHI": {
-      "games": 11,
-      "firstQuarterPointsScored": 7.18,
-      "firstQuarterPointsAllowed": 2.36,
-      "firstHalfPointsScored": 14.64,
-      "firstHalfPointsAllowed": 10.82,
-      "finalPointsScored": 27.36,
-      "finalPointsAllowed": 21.09
+      "games": 12,
+      "firstQuarterPointsScored": 6.58,
+      "firstQuarterPointsAllowed": 2.67,
+      "firstHalfPointsScored": 14.25,
+      "firstHalfPointsAllowed": 10.67,
+      "finalPointsScored": 27.33,
+      "finalPointsAllowed": 20.08
     },
     "JAX": {
-      "games": 11,
-      "firstQuarterPointsScored": 5.27,
-      "firstQuarterPointsAllowed": 2.73,
-      "firstHalfPointsScored": 16.09,
-      "firstHalfPointsAllowed": 7.55,
-      "finalPointsScored": 29.45,
-      "finalPointsAllowed": 17.0
+      "games": 12,
+      "firstQuarterPointsScored": 5.33,
+      "firstQuarterPointsAllowed": 2.5,
+      "firstHalfPointsScored": 15.5,
+      "firstHalfPointsAllowed": 7.75,
+      "finalPointsScored": 27.75,
+      "finalPointsAllowed": 17.83
     },
     "CLE": {
-      "games": 11,
-      "firstQuarterPointsScored": 1.18,
-      "firstQuarterPointsAllowed": 7.09,
-      "firstHalfPointsScored": 8.09,
-      "firstHalfPointsAllowed": 10.91,
-      "finalPointsScored": 18.27,
-      "finalPointsAllowed": 21.45
+      "games": 12,
+      "firstQuarterPointsScored": 2.25,
+      "firstQuarterPointsAllowed": 7.08,
+      "firstHalfPointsScored": 8.58,
+      "firstHalfPointsAllowed": 10.83,
+      "finalPointsScored": 19.0,
+      "finalPointsAllowed": 20.5
     },
     "NYG": {
-      "games": 11,
-      "firstQuarterPointsScored": 5.0,
-      "firstQuarterPointsAllowed": 4.36,
-      "firstHalfPointsScored": 11.36,
-      "firstHalfPointsAllowed": 11.0,
-      "finalPointsScored": 23.64,
-      "finalPointsAllowed": 22.18
+      "games": 12,
+      "firstQuarterPointsScored": 5.42,
+      "firstQuarterPointsAllowed": 4.5,
+      "firstHalfPointsScored": 11.75,
+      "firstHalfPointsAllowed": 11.75,
+      "finalPointsScored": 23.58,
+      "finalPointsAllowed": 23.08
     },
     "DAL": {
       "games": 12,
@@ -141,31 +141,31 @@
       "finalPointsAllowed": 15.5
     },
     "DEN": {
-      "games": 11,
-      "firstQuarterPointsScored": 3.55,
-      "firstQuarterPointsAllowed": 3.45,
-      "firstHalfPointsScored": 8.91,
-      "firstHalfPointsAllowed": 10.27,
-      "finalPointsScored": 21.91,
-      "finalPointsAllowed": 21.55
+      "games": 12,
+      "firstQuarterPointsScored": 3.75,
+      "firstQuarterPointsAllowed": 3.42,
+      "firstHalfPointsScored": 9.83,
+      "firstHalfPointsAllowed": 9.67,
+      "finalPointsScored": 23.5,
+      "finalPointsAllowed": 20.58
     },
     "MIN": {
-      "games": 11,
-      "firstQuarterPointsScored": 4.82,
-      "firstQuarterPointsAllowed": 3.55,
-      "firstHalfPointsScored": 9.82,
-      "firstHalfPointsAllowed": 9.09,
-      "finalPointsScored": 19.45,
-      "finalPointsAllowed": 15.91
+      "games": 12,
+      "firstQuarterPointsScored": 5.25,
+      "firstQuarterPointsAllowed": 3.25,
+      "firstHalfPointsScored": 10.67,
+      "firstHalfPointsAllowed": 8.33,
+      "finalPointsScored": 20.33,
+      "finalPointsAllowed": 16.0
     },
     "GB": {
-      "games": 11,
-      "firstQuarterPointsScored": 6.0,
-      "firstQuarterPointsAllowed": 3.82,
-      "firstHalfPointsScored": 12.55,
-      "firstHalfPointsAllowed": 10.18,
-      "finalPointsScored": 21.73,
-      "finalPointsAllowed": 22.45
+      "games": 12,
+      "firstQuarterPointsScored": 6.08,
+      "firstQuarterPointsAllowed": 4.08,
+      "firstHalfPointsScored": 12.33,
+      "firstHalfPointsAllowed": 10.17,
+      "finalPointsScored": 22.67,
+      "finalPointsAllowed": 22.25
     },
     "LV": {
       "games": 12,
@@ -177,13 +177,13 @@
       "finalPointsAllowed": 28.33
     },
     "MIA": {
-      "games": 11,
-      "firstQuarterPointsScored": 3.09,
-      "firstQuarterPointsAllowed": 5.36,
-      "firstHalfPointsScored": 7.18,
-      "firstHalfPointsAllowed": 12.91,
-      "finalPointsScored": 15.36,
-      "finalPointsAllowed": 24.82
+      "games": 12,
+      "firstQuarterPointsScored": 3.08,
+      "firstQuarterPointsAllowed": 5.42,
+      "firstHalfPointsScored": 6.83,
+      "firstHalfPointsAllowed": 13.5,
+      "finalPointsScored": 14.92,
+      "finalPointsAllowed": 26.17
     },
     "SEA": {
       "games": 11,
@@ -195,40 +195,40 @@
       "finalPointsAllowed": 17.73
     },
     "NE": {
-      "games": 11,
-      "firstQuarterPointsScored": 4.27,
-      "firstQuarterPointsAllowed": 4.64,
-      "firstHalfPointsScored": 11.55,
-      "firstHalfPointsAllowed": 11.73,
-      "finalPointsScored": 23.27,
-      "finalPointsAllowed": 22.91
+      "games": 12,
+      "firstQuarterPointsScored": 4.5,
+      "firstQuarterPointsAllowed": 4.83,
+      "firstHalfPointsScored": 12.25,
+      "firstHalfPointsAllowed": 11.58,
+      "finalPointsScored": 23.5,
+      "finalPointsAllowed": 23.0
     },
     "DET": {
-      "games": 11,
-      "firstQuarterPointsScored": 3.0,
-      "firstQuarterPointsAllowed": 3.73,
-      "firstHalfPointsScored": 12.64,
-      "firstHalfPointsAllowed": 8.55,
-      "finalPointsScored": 29.36,
-      "finalPointsAllowed": 23.55
+      "games": 12,
+      "firstQuarterPointsScored": 3.33,
+      "firstQuarterPointsAllowed": 3.58,
+      "firstHalfPointsScored": 12.17,
+      "firstHalfPointsAllowed": 8.0,
+      "finalPointsScored": 28.58,
+      "finalPointsAllowed": 22.58
     },
     "NO": {
-      "games": 11,
-      "firstQuarterPointsScored": 1.36,
-      "firstQuarterPointsAllowed": 4.82,
-      "firstHalfPointsScored": 6.0,
-      "firstHalfPointsAllowed": 11.36,
-      "finalPointsScored": 20.36,
-      "finalPointsAllowed": 25.09
+      "games": 12,
+      "firstQuarterPointsScored": 1.83,
+      "firstQuarterPointsAllowed": 5.0,
+      "firstHalfPointsScored": 6.33,
+      "firstHalfPointsAllowed": 11.25,
+      "finalPointsScored": 20.33,
+      "finalPointsAllowed": 25.75
     },
     "TEN": {
-      "games": 11,
-      "firstQuarterPointsScored": 5.45,
-      "firstQuarterPointsAllowed": 4.91,
-      "firstHalfPointsScored": 7.18,
-      "firstHalfPointsAllowed": 16.73,
-      "finalPointsScored": 19.73,
-      "finalPointsAllowed": 29.73
+      "games": 12,
+      "firstQuarterPointsScored": 5.83,
+      "firstQuarterPointsAllowed": 4.5,
+      "firstHalfPointsScored": 7.67,
+      "firstHalfPointsAllowed": 15.58,
+      "finalPointsScored": 20.33,
+      "finalPointsAllowed": 28.92
     },
     "NYJ": {
       "games": 12,
@@ -249,49 +249,49 @@
       "finalPointsAllowed": 18.08
     },
     "SF": {
-      "games": 11,
-      "firstQuarterPointsScored": 7.91,
-      "firstQuarterPointsAllowed": 3.55,
-      "firstHalfPointsScored": 15.27,
-      "firstHalfPointsAllowed": 9.36,
-      "finalPointsScored": 30.55,
-      "finalPointsAllowed": 20.27
+      "games": 12,
+      "firstQuarterPointsScored": 7.75,
+      "firstQuarterPointsAllowed": 4.08,
+      "firstHalfPointsScored": 15.67,
+      "firstHalfPointsAllowed": 9.92,
+      "finalPointsScored": 30.75,
+      "finalPointsAllowed": 20.5
     },
     "CIN": {
-      "games": 11,
-      "firstQuarterPointsScored": 4.0,
-      "firstQuarterPointsAllowed": 5.18,
-      "firstHalfPointsScored": 13.91,
-      "firstHalfPointsAllowed": 8.73,
-      "finalPointsScored": 28.82,
-      "finalPointsAllowed": 20.36
+      "games": 12,
+      "firstQuarterPointsScored": 4.25,
+      "firstQuarterPointsAllowed": 5.92,
+      "firstHalfPointsScored": 13.58,
+      "firstHalfPointsAllowed": 9.17,
+      "finalPointsScored": 27.25,
+      "finalPointsAllowed": 20.92
     },
     "TB": {
-      "games": 11,
-      "firstQuarterPointsScored": 2.91,
-      "firstQuarterPointsAllowed": 4.64,
-      "firstHalfPointsScored": 10.73,
-      "firstHalfPointsAllowed": 10.91,
-      "finalPointsScored": 22.09,
-      "finalPointsAllowed": 22.45
+      "games": 12,
+      "firstQuarterPointsScored": 2.92,
+      "firstQuarterPointsAllowed": 4.5,
+      "firstHalfPointsScored": 10.92,
+      "firstHalfPointsAllowed": 10.25,
+      "finalPointsScored": 21.92,
+      "finalPointsAllowed": 21.58
     },
     "PHI": {
-      "games": 11,
-      "firstQuarterPointsScored": 3.73,
-      "firstQuarterPointsAllowed": 5.73,
-      "firstHalfPointsScored": 11.91,
-      "firstHalfPointsAllowed": 11.45,
-      "finalPointsScored": 18.73,
-      "finalPointsAllowed": 25.0
+      "games": 12,
+      "firstQuarterPointsScored": 4.0,
+      "firstQuarterPointsAllowed": 6.42,
+      "firstHalfPointsScored": 13.25,
+      "firstHalfPointsAllowed": 11.92,
+      "finalPointsScored": 20.33,
+      "finalPointsAllowed": 26.17
     },
     "WAS": {
-      "games": 11,
-      "firstQuarterPointsScored": 2.82,
-      "firstQuarterPointsAllowed": 3.55,
-      "firstHalfPointsScored": 9.45,
-      "firstHalfPointsAllowed": 10.36,
-      "finalPointsScored": 22.27,
-      "finalPointsAllowed": 23.64
+      "games": 12,
+      "firstQuarterPointsScored": 2.58,
+      "firstQuarterPointsAllowed": 4.08,
+      "firstHalfPointsScored": 8.92,
+      "firstHalfPointsAllowed": 10.58,
+      "finalPointsScored": 22.08,
+      "finalPointsAllowed": 23.92
     }
   }
 }
