@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-12-07T23:55:09.363694+00:00",
+  "updated": "2026-12-08T21:59:15.988313+00:00",
   "source": "nflverse play-by-play",
-  "completedGames": 192,
+  "completedGames": 193,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
   "logs": [
     {
@@ -11499,12 +11499,39 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0039530",
+      "player": "B.Spann-Ford",
+      "category": "receiving",
+      "yards": 25.0,
+      "opportunities": 3
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0039530",
+      "player": "B.Spann-Ford",
+      "category": "rushing",
+      "yards": 1.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_12_PHI_DAL",
       "team": "DAL",
       "playerId": "00-0040930",
       "player": "C.Brown",
       "category": "receiving",
       "yards": 19.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0040930",
+      "player": "C.Brown",
+      "category": "receiving",
+      "yards": 0.0,
       "opportunities": 1
     },
     {
@@ -11614,6 +11641,15 @@
       "category": "receiving",
       "yards": 134.0,
       "opportunities": 10
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0036358",
+      "player": "C.Lamb",
+      "category": "receiving",
+      "yards": 99.0,
+      "opportunities": 9
     },
     {
       "gameId": "2026_01_DAL_NYG",
@@ -11742,6 +11778,15 @@
       "opportunities": 31
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": null,
+      "player": "D.Prescott",
+      "category": "passing",
+      "yards": 193.0,
+      "opportunities": 26
+    },
+    {
       "gameId": "2026_01_DAL_NYG",
       "team": "DAL",
       "playerId": "00-0033077",
@@ -11839,6 +11884,15 @@
       "category": "rushing",
       "yards": 19.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0033077",
+      "player": "D.Prescott",
+      "category": "rushing",
+      "yards": 21.0,
+      "opportunities": 4
     },
     {
       "gameId": "2026_01_DAL_NYG",
@@ -11958,6 +12012,15 @@
       "opportunities": 9
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0037247",
+      "player": "G.Pickens",
+      "category": "receiving",
+      "yards": 23.0,
+      "opportunities": 5
+    },
+    {
       "gameId": "2026_11_TEN_DAL",
       "team": "DAL",
       "playerId": "00-0037247",
@@ -12045,6 +12108,15 @@
       "player": "H.Luepke",
       "category": "rushing",
       "yards": 9.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0038738",
+      "player": "H.Luepke",
+      "category": "rushing",
+      "yards": 4.0,
       "opportunities": 1
     },
     {
@@ -12327,6 +12399,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0036997",
+      "player": "J.Williams",
+      "category": "receiving",
+      "yards": 14.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_01_DAL_NYG",
       "team": "DAL",
       "playerId": "00-0036997",
@@ -12433,6 +12514,24 @@
       "category": "rushing",
       "yards": 101.0,
       "opportunities": 29
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0036997",
+      "player": "J.Williams",
+      "category": "rushing",
+      "yards": 32.0,
+      "opportunities": 14
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0038551",
+      "player": "K.Miller",
+      "category": "rushing",
+      "yards": 18.0,
+      "opportunities": 7
     },
     {
       "gameId": "2026_01_DAL_NYG",
@@ -12579,6 +12678,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0038547",
+      "player": "L.Schoonmaker",
+      "category": "receiving",
+      "yards": 19.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_DAL_NYG",
       "team": "DAL",
       "playerId": "00-0039410",
@@ -12678,6 +12786,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": "00-0039410",
+      "player": "R.Flournoy",
+      "category": "receiving",
+      "yards": 33.0,
+      "opportunities": 5
+    },
+    {
       "gameId": "2026_08_ARI_DAL",
       "team": "DAL",
       "playerId": "00-0039410",
@@ -12685,6 +12802,15 @@
       "category": "rushing",
       "yards": 3.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "playerId": null,
+      "player": "S.Howell",
+      "category": "passing",
+      "yards": 20.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_03_BAL_DAL",
@@ -38823,6 +38949,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0039793",
+      "player": "A.Barner",
+      "category": "receiving",
+      "yards": 34.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_02_SEA_ARI",
       "team": "SEA",
       "playerId": "00-0039793",
@@ -38847,6 +38982,15 @@
       "player": "A.Barner",
       "category": "rushing",
       "yards": 3.0,
+      "opportunities": 3
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0039793",
+      "player": "A.Barner",
+      "category": "rushing",
+      "yards": 2.0,
       "opportunities": 3
     },
     {
@@ -38965,6 +39109,15 @@
       "category": "receiving",
       "yards": 38.0,
       "opportunities": 5
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0033908",
+      "player": "C.Kupp",
+      "category": "receiving",
+      "yards": 12.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_01_NE_SEA",
@@ -39138,6 +39291,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0038797",
+      "player": "E.Wilson",
+      "category": "receiving",
+      "yards": 15.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_NE_SEA",
       "team": "SEA",
       "playerId": "00-0038797",
@@ -39199,6 +39361,15 @@
       "category": "rushing",
       "yards": 100.0,
       "opportunities": 24
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0038797",
+      "player": "E.Wilson",
+      "category": "rushing",
+      "yards": 87.0,
+      "opportunities": 14
     },
     {
       "gameId": "2026_01_NE_SEA",
@@ -39579,6 +39750,15 @@
       "opportunities": 8
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0038543",
+      "player": "J.Smith-Njigba",
+      "category": "receiving",
+      "yards": 32.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_05_SF_SEA",
       "team": "SEA",
       "playerId": "00-0038543",
@@ -39676,6 +39856,15 @@
       "category": "receiving",
       "yards": 0.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0037545",
+      "player": "R.Shaheed",
+      "category": "receiving",
+      "yards": 22.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_02_SEA_ARI",
@@ -39777,6 +39966,15 @@
       "opportunities": 36
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": null,
+      "player": "S.Darnold",
+      "category": "passing",
+      "yards": 137.0,
+      "opportunities": 15
+    },
+    {
       "gameId": "2026_03_SEA_WAS",
       "team": "SEA",
       "playerId": "00-0034869",
@@ -39838,6 +40036,15 @@
       "category": "rushing",
       "yards": 26.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0034869",
+      "player": "S.Darnold",
+      "category": "rushing",
+      "yards": 8.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_03_SEA_WAS",
@@ -39903,6 +40110,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0037745",
+      "player": "V.Jones",
+      "category": "receiving",
+      "yards": 8.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_06_SEA_DEN",
       "team": "SEA",
       "playerId": "00-0037745",
@@ -39948,6 +40164,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0039165",
+      "player": "Z.Charbonnet",
+      "category": "receiving",
+      "yards": 14.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_08_CHI_SEA",
       "team": "SEA",
       "playerId": "00-0039165",
@@ -39982,6 +40207,15 @@
       "category": "rushing",
       "yards": 58.0,
       "opportunities": 15
+    },
+    {
+      "gameId": "2026_13_DAL_SEA",
+      "team": "SEA",
+      "playerId": "00-0039165",
+      "player": "Z.Charbonnet",
+      "category": "rushing",
+      "yards": 111.0,
+      "opportunities": 23
     },
     {
       "gameId": "2026_04_DEN_SF",

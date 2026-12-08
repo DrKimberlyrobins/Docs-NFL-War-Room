@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-07T23:55:02.664503+00:00",
+  "updated": "2026-12-08T21:59:10.340247+00:00",
   "source": "nflverse",
   "definition": "Regular-season passing and rushing plays with valid EPA. Excludes nullified plays when identified. First half includes quarters 1 and 2. These are EPA-eligible play counts, not every official offensive snap. Early-season samples are small.",
   "teams": {
@@ -77,13 +77,13 @@
       "totalOpponentPlays": 779
     },
     "DAL": {
-      "games": 12,
-      "offensivePlaysPerGame": 70.42,
-      "opponentPlaysPerGame": 66.33,
-      "firstHalfOffensivePlays": 33.92,
-      "firstHalfOpponentPlays": 32.83,
-      "totalOffensivePlays": 845,
-      "totalOpponentPlays": 796
+      "games": 13,
+      "offensivePlaysPerGame": 69.31,
+      "opponentPlaysPerGame": 66.08,
+      "firstHalfOffensivePlays": 33.0,
+      "firstHalfOpponentPlays": 33.85,
+      "totalOffensivePlays": 901,
+      "totalOpponentPlays": 859
     },
     "DEN": {
       "games": 12,
@@ -248,13 +248,13 @@
       "totalOpponentPlays": 752
     },
     "SEA": {
-      "games": 11,
-      "offensivePlaysPerGame": 64.09,
-      "opponentPlaysPerGame": 61.09,
-      "firstHalfOffensivePlays": 31.45,
-      "firstHalfOpponentPlays": 31.73,
-      "totalOffensivePlays": 705,
-      "totalOpponentPlays": 672
+      "games": 12,
+      "offensivePlaysPerGame": 64.0,
+      "opponentPlaysPerGame": 60.67,
+      "firstHalfOffensivePlays": 32.67,
+      "firstHalfOpponentPlays": 30.92,
+      "totalOffensivePlays": 768,
+      "totalOpponentPlays": 728
     },
     "SF": {
       "games": 12,
