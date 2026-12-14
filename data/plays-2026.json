@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-13T02:07:17.956548+00:00",
+  "updated": "2026-12-14T02:04:03.828590+00:00",
   "source": "nflverse",
   "definition": "Regular-season passing and rushing plays with valid EPA. Excludes nullified plays when identified. First half includes quarters 1 and 2. These are EPA-eligible play counts, not every official offensive snap. Early-season samples are small.",
   "teams": {
@@ -14,22 +14,22 @@
       "totalOpponentPlays": 816
     },
     "ATL": {
-      "games": 12,
-      "offensivePlaysPerGame": 62.42,
-      "opponentPlaysPerGame": 65.5,
-      "firstHalfOffensivePlays": 30.17,
-      "firstHalfOpponentPlays": 33.5,
-      "totalOffensivePlays": 749,
-      "totalOpponentPlays": 786
+      "games": 13,
+      "offensivePlaysPerGame": 61.77,
+      "opponentPlaysPerGame": 66.08,
+      "firstHalfOffensivePlays": 29.46,
+      "firstHalfOpponentPlays": 33.85,
+      "totalOffensivePlays": 803,
+      "totalOpponentPlays": 859
     },
     "BAL": {
-      "games": 12,
-      "offensivePlaysPerGame": 62.17,
-      "opponentPlaysPerGame": 64.58,
-      "firstHalfOffensivePlays": 34.17,
-      "firstHalfOpponentPlays": 30.17,
-      "totalOffensivePlays": 746,
-      "totalOpponentPlays": 775
+      "games": 13,
+      "offensivePlaysPerGame": 61.69,
+      "opponentPlaysPerGame": 65.46,
+      "firstHalfOffensivePlays": 33.54,
+      "firstHalfOpponentPlays": 30.38,
+      "totalOffensivePlays": 802,
+      "totalOpponentPlays": 851
     },
     "BUF": {
       "games": 12,
@@ -41,40 +41,40 @@
       "totalOpponentPlays": 773
     },
     "CAR": {
-      "games": 12,
-      "offensivePlaysPerGame": 67.58,
-      "opponentPlaysPerGame": 68.5,
-      "firstHalfOffensivePlays": 30.58,
-      "firstHalfOpponentPlays": 36.67,
-      "totalOffensivePlays": 811,
-      "totalOpponentPlays": 822
+      "games": 13,
+      "offensivePlaysPerGame": 68.0,
+      "opponentPlaysPerGame": 67.54,
+      "firstHalfOffensivePlays": 31.0,
+      "firstHalfOpponentPlays": 36.38,
+      "totalOffensivePlays": 884,
+      "totalOpponentPlays": 878
     },
     "CHI": {
-      "games": 12,
-      "offensivePlaysPerGame": 70.33,
-      "opponentPlaysPerGame": 59.0,
-      "firstHalfOffensivePlays": 35.67,
-      "firstHalfOpponentPlays": 29.67,
-      "totalOffensivePlays": 844,
-      "totalOpponentPlays": 708
+      "games": 13,
+      "offensivePlaysPerGame": 69.38,
+      "opponentPlaysPerGame": 60.31,
+      "firstHalfOffensivePlays": 35.23,
+      "firstHalfOpponentPlays": 30.0,
+      "totalOffensivePlays": 902,
+      "totalOpponentPlays": 784
     },
     "CIN": {
-      "games": 12,
-      "offensivePlaysPerGame": 62.75,
-      "opponentPlaysPerGame": 64.75,
-      "firstHalfOffensivePlays": 33.25,
-      "firstHalfOpponentPlays": 31.08,
-      "totalOffensivePlays": 753,
-      "totalOpponentPlays": 777
+      "games": 13,
+      "offensivePlaysPerGame": 63.46,
+      "opponentPlaysPerGame": 64.54,
+      "firstHalfOffensivePlays": 33.62,
+      "firstHalfOpponentPlays": 31.0,
+      "totalOffensivePlays": 825,
+      "totalOpponentPlays": 839
     },
     "CLE": {
-      "games": 12,
-      "offensivePlaysPerGame": 64.0,
-      "opponentPlaysPerGame": 64.92,
-      "firstHalfOffensivePlays": 29.67,
-      "firstHalfOpponentPlays": 33.42,
-      "totalOffensivePlays": 768,
-      "totalOpponentPlays": 779
+      "games": 13,
+      "offensivePlaysPerGame": 64.69,
+      "opponentPlaysPerGame": 64.08,
+      "firstHalfOffensivePlays": 30.31,
+      "firstHalfOpponentPlays": 32.46,
+      "totalOffensivePlays": 841,
+      "totalOpponentPlays": 833
     },
     "DAL": {
       "games": 13,
@@ -86,22 +86,22 @@
       "totalOpponentPlays": 859
     },
     "DEN": {
-      "games": 12,
-      "offensivePlaysPerGame": 64.33,
-      "opponentPlaysPerGame": 67.0,
-      "firstHalfOffensivePlays": 34.33,
-      "firstHalfOpponentPlays": 30.58,
-      "totalOffensivePlays": 772,
-      "totalOpponentPlays": 804
+      "games": 13,
+      "offensivePlaysPerGame": 64.08,
+      "opponentPlaysPerGame": 67.46,
+      "firstHalfOffensivePlays": 33.85,
+      "firstHalfOpponentPlays": 31.08,
+      "totalOffensivePlays": 833,
+      "totalOpponentPlays": 877
     },
     "DET": {
-      "games": 12,
-      "offensivePlaysPerGame": 66.08,
-      "opponentPlaysPerGame": 67.75,
-      "firstHalfOffensivePlays": 34.0,
-      "firstHalfOpponentPlays": 31.83,
-      "totalOffensivePlays": 793,
-      "totalOpponentPlays": 813
+      "games": 13,
+      "offensivePlaysPerGame": 66.0,
+      "opponentPlaysPerGame": 67.77,
+      "firstHalfOffensivePlays": 33.85,
+      "firstHalfOpponentPlays": 32.15,
+      "totalOffensivePlays": 858,
+      "totalOpponentPlays": 881
     },
     "GB": {
       "games": 12,
@@ -113,22 +113,22 @@
       "totalOpponentPlays": 829
     },
     "HOU": {
-      "games": 12,
-      "offensivePlaysPerGame": 66.0,
-      "opponentPlaysPerGame": 64.08,
-      "firstHalfOffensivePlays": 33.42,
-      "firstHalfOpponentPlays": 32.0,
-      "totalOffensivePlays": 792,
-      "totalOpponentPlays": 769
+      "games": 13,
+      "offensivePlaysPerGame": 67.31,
+      "opponentPlaysPerGame": 63.46,
+      "firstHalfOffensivePlays": 33.31,
+      "firstHalfOpponentPlays": 31.69,
+      "totalOffensivePlays": 875,
+      "totalOpponentPlays": 825
     },
     "IND": {
-      "games": 12,
-      "offensivePlaysPerGame": 63.5,
-      "opponentPlaysPerGame": 61.83,
-      "firstHalfOffensivePlays": 32.5,
-      "firstHalfOpponentPlays": 30.92,
-      "totalOffensivePlays": 762,
-      "totalOpponentPlays": 742
+      "games": 13,
+      "offensivePlaysPerGame": 64.62,
+      "opponentPlaysPerGame": 60.62,
+      "firstHalfOffensivePlays": 33.31,
+      "firstHalfOpponentPlays": 30.23,
+      "totalOffensivePlays": 840,
+      "totalOpponentPlays": 788
     },
     "JAX": {
       "games": 12,
@@ -140,49 +140,49 @@
       "totalOpponentPlays": 744
     },
     "KC": {
-      "games": 12,
-      "offensivePlaysPerGame": 63.5,
-      "opponentPlaysPerGame": 64.92,
-      "firstHalfOffensivePlays": 32.25,
-      "firstHalfOpponentPlays": 32.42,
-      "totalOffensivePlays": 762,
-      "totalOpponentPlays": 779
+      "games": 13,
+      "offensivePlaysPerGame": 63.38,
+      "opponentPlaysPerGame": 65.46,
+      "firstHalfOffensivePlays": 32.08,
+      "firstHalfOpponentPlays": 32.85,
+      "totalOffensivePlays": 824,
+      "totalOpponentPlays": 851
     },
     "LA": {
-      "games": 12,
-      "offensivePlaysPerGame": 68.58,
-      "opponentPlaysPerGame": 60.75,
-      "firstHalfOffensivePlays": 32.67,
-      "firstHalfOpponentPlays": 31.33,
-      "totalOffensivePlays": 823,
-      "totalOpponentPlays": 729
+      "games": 13,
+      "offensivePlaysPerGame": 67.85,
+      "opponentPlaysPerGame": 60.77,
+      "firstHalfOffensivePlays": 32.0,
+      "firstHalfOpponentPlays": 31.31,
+      "totalOffensivePlays": 882,
+      "totalOpponentPlays": 790
     },
     "LAC": {
-      "games": 12,
-      "offensivePlaysPerGame": 64.25,
-      "opponentPlaysPerGame": 62.08,
-      "firstHalfOffensivePlays": 31.33,
-      "firstHalfOpponentPlays": 32.5,
-      "totalOffensivePlays": 771,
-      "totalOpponentPlays": 745
+      "games": 13,
+      "offensivePlaysPerGame": 63.54,
+      "opponentPlaysPerGame": 63.85,
+      "firstHalfOffensivePlays": 31.46,
+      "firstHalfOpponentPlays": 33.15,
+      "totalOffensivePlays": 826,
+      "totalOpponentPlays": 830
     },
     "LV": {
-      "games": 12,
-      "offensivePlaysPerGame": 63.17,
-      "opponentPlaysPerGame": 65.58,
-      "firstHalfOffensivePlays": 29.17,
-      "firstHalfOpponentPlays": 34.33,
-      "totalOffensivePlays": 758,
-      "totalOpponentPlays": 787
+      "games": 13,
+      "offensivePlaysPerGame": 64.85,
+      "opponentPlaysPerGame": 64.77,
+      "firstHalfOffensivePlays": 30.08,
+      "firstHalfOpponentPlays": 34.23,
+      "totalOffensivePlays": 843,
+      "totalOpponentPlays": 842
     },
     "MIA": {
-      "games": 12,
-      "offensivePlaysPerGame": 60.5,
-      "opponentPlaysPerGame": 61.33,
-      "firstHalfOffensivePlays": 30.42,
-      "firstHalfOpponentPlays": 31.0,
-      "totalOffensivePlays": 726,
-      "totalOpponentPlays": 736
+      "games": 13,
+      "offensivePlaysPerGame": 61.69,
+      "opponentPlaysPerGame": 61.08,
+      "firstHalfOffensivePlays": 30.69,
+      "firstHalfOpponentPlays": 30.92,
+      "totalOffensivePlays": 802,
+      "totalOpponentPlays": 794
     },
     "MIN": {
       "games": 13,
@@ -203,40 +203,40 @@
       "totalOpponentPlays": 825
     },
     "NO": {
-      "games": 12,
-      "offensivePlaysPerGame": 68.92,
-      "opponentPlaysPerGame": 64.58,
-      "firstHalfOffensivePlays": 30.25,
-      "firstHalfOpponentPlays": 33.67,
-      "totalOffensivePlays": 827,
-      "totalOpponentPlays": 775
+      "games": 13,
+      "offensivePlaysPerGame": 67.92,
+      "opponentPlaysPerGame": 65.23,
+      "firstHalfOffensivePlays": 30.46,
+      "firstHalfOpponentPlays": 33.85,
+      "totalOffensivePlays": 883,
+      "totalOpponentPlays": 848
     },
     "NYG": {
-      "games": 12,
-      "offensivePlaysPerGame": 65.83,
-      "opponentPlaysPerGame": 64.25,
-      "firstHalfOffensivePlays": 33.08,
-      "firstHalfOpponentPlays": 30.42,
-      "totalOffensivePlays": 790,
-      "totalOpponentPlays": 771
+      "games": 13,
+      "offensivePlaysPerGame": 65.77,
+      "opponentPlaysPerGame": 63.23,
+      "firstHalfOffensivePlays": 33.31,
+      "firstHalfOpponentPlays": 29.69,
+      "totalOffensivePlays": 855,
+      "totalOpponentPlays": 822
     },
     "NYJ": {
-      "games": 12,
-      "offensivePlaysPerGame": 60.92,
-      "opponentPlaysPerGame": 64.5,
-      "firstHalfOffensivePlays": 31.08,
-      "firstHalfOpponentPlays": 31.5,
-      "totalOffensivePlays": 731,
-      "totalOpponentPlays": 774
+      "games": 13,
+      "offensivePlaysPerGame": 61.85,
+      "opponentPlaysPerGame": 64.23,
+      "firstHalfOffensivePlays": 31.54,
+      "firstHalfOpponentPlays": 31.23,
+      "totalOffensivePlays": 804,
+      "totalOpponentPlays": 835
     },
     "PHI": {
-      "games": 12,
-      "offensivePlaysPerGame": 61.0,
-      "opponentPlaysPerGame": 69.67,
-      "firstHalfOffensivePlays": 29.92,
-      "firstHalfOpponentPlays": 34.75,
-      "totalOffensivePlays": 732,
-      "totalOpponentPlays": 836
+      "games": 13,
+      "offensivePlaysPerGame": 59.85,
+      "opponentPlaysPerGame": 70.31,
+      "firstHalfOffensivePlays": 29.31,
+      "firstHalfOpponentPlays": 35.38,
+      "totalOffensivePlays": 778,
+      "totalOpponentPlays": 914
     },
     "PIT": {
       "games": 12,
@@ -248,49 +248,49 @@
       "totalOpponentPlays": 752
     },
     "SEA": {
-      "games": 12,
-      "offensivePlaysPerGame": 64.0,
-      "opponentPlaysPerGame": 60.67,
-      "firstHalfOffensivePlays": 32.67,
-      "firstHalfOpponentPlays": 30.92,
-      "totalOffensivePlays": 768,
-      "totalOpponentPlays": 728
+      "games": 13,
+      "offensivePlaysPerGame": 63.0,
+      "opponentPlaysPerGame": 61.0,
+      "firstHalfOffensivePlays": 31.77,
+      "firstHalfOpponentPlays": 31.31,
+      "totalOffensivePlays": 819,
+      "totalOpponentPlays": 793
     },
     "SF": {
-      "games": 12,
-      "offensivePlaysPerGame": 60.83,
-      "opponentPlaysPerGame": 65.5,
+      "games": 13,
+      "offensivePlaysPerGame": 60.85,
+      "opponentPlaysPerGame": 65.0,
       "firstHalfOffensivePlays": 31.08,
-      "firstHalfOpponentPlays": 32.0,
-      "totalOffensivePlays": 730,
-      "totalOpponentPlays": 786
+      "firstHalfOpponentPlays": 31.38,
+      "totalOffensivePlays": 791,
+      "totalOpponentPlays": 845
     },
     "TB": {
-      "games": 12,
-      "offensivePlaysPerGame": 65.67,
-      "opponentPlaysPerGame": 59.17,
-      "firstHalfOffensivePlays": 33.5,
-      "firstHalfOpponentPlays": 28.08,
-      "totalOffensivePlays": 788,
-      "totalOpponentPlays": 710
+      "games": 13,
+      "offensivePlaysPerGame": 66.46,
+      "opponentPlaysPerGame": 58.92,
+      "firstHalfOffensivePlays": 33.46,
+      "firstHalfOpponentPlays": 27.92,
+      "totalOffensivePlays": 864,
+      "totalOpponentPlays": 766
     },
     "TEN": {
-      "games": 12,
-      "offensivePlaysPerGame": 61.33,
-      "opponentPlaysPerGame": 66.92,
-      "firstHalfOffensivePlays": 27.25,
-      "firstHalfOpponentPlays": 36.83,
-      "totalOffensivePlays": 736,
-      "totalOpponentPlays": 803
+      "games": 13,
+      "offensivePlaysPerGame": 61.85,
+      "opponentPlaysPerGame": 66.77,
+      "firstHalfOffensivePlays": 27.92,
+      "firstHalfOpponentPlays": 36.46,
+      "totalOffensivePlays": 804,
+      "totalOpponentPlays": 868
     },
     "WAS": {
-      "games": 12,
-      "offensivePlaysPerGame": 63.25,
-      "opponentPlaysPerGame": 65.33,
-      "firstHalfOffensivePlays": 30.25,
-      "firstHalfOpponentPlays": 33.75,
-      "totalOffensivePlays": 759,
-      "totalOpponentPlays": 784
+      "games": 13,
+      "offensivePlaysPerGame": 62.69,
+      "opponentPlaysPerGame": 66.69,
+      "firstHalfOffensivePlays": 30.08,
+      "firstHalfOpponentPlays": 33.62,
+      "totalOffensivePlays": 815,
+      "totalOpponentPlays": 867
     }
   }
 }
