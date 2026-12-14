@@ -3,6 +3,120 @@
   "season": 2026,
   "games": [
     {
+      "away": "PIT",
+      "home": "JAX",
+      "awayName": "Pittsburgh Steelers",
+      "homeName": "Jacksonville Jaguars",
+      "awayLabel": "PIT \u2014 Pittsburgh Steelers",
+      "homeLabel": "JAX \u2014 Jacksonville Jaguars",
+      "matchup": "PIT \u2014 Pittsburgh Steelers @ JAX \u2014 Jacksonville Jaguars",
+      "spread": {
+        "away": {
+          "open": 6.5,
+          "openPrice": null,
+          "current": 6.5,
+          "currentPrice": -120.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": -6.5,
+          "openPrice": -110.0,
+          "current": -6.0,
+          "currentPrice": -110.0,
+          "publicBet": null
+        }
+      },
+      "moneyline": {
+        "away": {
+          "open": null,
+          "openPrice": null,
+          "current": 234.0,
+          "currentPrice": 234.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": null,
+          "openPrice": null,
+          "current": -270.0,
+          "currentPrice": -270.0,
+          "publicBet": null
+        }
+      },
+      "total": {
+        "over": {
+          "open": 41.0,
+          "openPrice": -108.0,
+          "current": 37.5,
+          "currentPrice": -110.0,
+          "publicBet": null
+        },
+        "under": {
+          "open": 41.0,
+          "openPrice": null,
+          "current": 37.5,
+          "currentPrice": -106.0,
+          "publicBet": null
+        }
+      }
+    },
+    {
+      "away": "BUF",
+      "home": "GB",
+      "awayName": "Buffalo Bills",
+      "homeName": "Green Bay Packers",
+      "awayLabel": "BUF \u2014 Buffalo Bills",
+      "homeLabel": "GB \u2014 Green Bay Packers",
+      "matchup": "BUF \u2014 Buffalo Bills @ GB \u2014 Green Bay Packers",
+      "spread": {
+        "away": {
+          "open": -2.5,
+          "openPrice": null,
+          "current": -2.5,
+          "currentPrice": -114.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": 2.5,
+          "openPrice": -104.0,
+          "current": 2.5,
+          "currentPrice": -102.0,
+          "publicBet": null
+        }
+      },
+      "moneyline": {
+        "away": {
+          "open": null,
+          "openPrice": null,
+          "current": -144.0,
+          "currentPrice": -144.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": null,
+          "openPrice": null,
+          "current": 125.0,
+          "currentPrice": 125.0,
+          "publicBet": null
+        }
+      },
+      "total": {
+        "over": {
+          "open": 49.5,
+          "openPrice": -110.0,
+          "current": 49.5,
+          "currentPrice": -110.0,
+          "publicBet": null
+        },
+        "under": {
+          "open": 49.5,
+          "openPrice": null,
+          "current": 51.5,
+          "currentPrice": -105.0,
+          "publicBet": null
+        }
+      }
+    },
+    {
       "away": "NYG",
       "home": "SEA",
       "awayName": "New York Giants",
@@ -60,120 +174,6 @@
       }
     },
     {
-      "away": "BUF",
-      "home": "GB",
-      "awayName": "Buffalo Bills",
-      "homeName": "Green Bay Packers",
-      "awayLabel": "BUF \u2014 Buffalo Bills",
-      "homeLabel": "GB \u2014 Green Bay Packers",
-      "matchup": "BUF \u2014 Buffalo Bills @ GB \u2014 Green Bay Packers",
-      "spread": {
-        "away": {
-          "open": -2.5,
-          "openPrice": null,
-          "current": -2.5,
-          "currentPrice": -114.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": 2.5,
-          "openPrice": -104.0,
-          "current": 2.5,
-          "currentPrice": -102.0,
-          "publicBet": null
-        }
-      },
-      "moneyline": {
-        "away": {
-          "open": null,
-          "openPrice": null,
-          "current": -144.0,
-          "currentPrice": -144.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": null,
-          "openPrice": null,
-          "current": 129.0,
-          "currentPrice": 129.0,
-          "publicBet": null
-        }
-      },
-      "total": {
-        "over": {
-          "open": 49.5,
-          "openPrice": -110.0,
-          "current": 49.5,
-          "currentPrice": -110.0,
-          "publicBet": null
-        },
-        "under": {
-          "open": 49.5,
-          "openPrice": null,
-          "current": 51.5,
-          "currentPrice": -111.0,
-          "publicBet": null
-        }
-      }
-    },
-    {
-      "away": "PIT",
-      "home": "JAX",
-      "awayName": "Pittsburgh Steelers",
-      "homeName": "Jacksonville Jaguars",
-      "awayLabel": "PIT \u2014 Pittsburgh Steelers",
-      "homeLabel": "JAX \u2014 Jacksonville Jaguars",
-      "matchup": "PIT \u2014 Pittsburgh Steelers @ JAX \u2014 Jacksonville Jaguars",
-      "spread": {
-        "away": {
-          "open": 6.5,
-          "openPrice": null,
-          "current": 6.5,
-          "currentPrice": -107.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": -6.5,
-          "openPrice": -110.0,
-          "current": -6.5,
-          "currentPrice": -111.0,
-          "publicBet": null
-        }
-      },
-      "moneyline": {
-        "away": {
-          "open": null,
-          "openPrice": null,
-          "current": 250.0,
-          "currentPrice": 250.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": null,
-          "openPrice": null,
-          "current": -284.0,
-          "currentPrice": -284.0,
-          "publicBet": null
-        }
-      },
-      "total": {
-        "over": {
-          "open": 41.0,
-          "openPrice": -108.0,
-          "current": 37.5,
-          "currentPrice": -108.0,
-          "publicBet": null
-        },
-        "under": {
-          "open": 41.0,
-          "openPrice": null,
-          "current": 39.5,
-          "currentPrice": -120.0,
-          "publicBet": null
-        }
-      }
-    },
-    {
       "away": "LA",
       "home": "SF",
       "awayName": "Los Angeles Rams",
@@ -183,15 +183,15 @@
       "matchup": "LA \u2014 Los Angeles Rams @ SF \u2014 San Francisco 49ers",
       "spread": {
         "away": {
-          "open": -2.5,
+          "open": 3.5,
           "openPrice": null,
           "current": 6.5,
           "currentPrice": -120.0,
           "publicBet": null
         },
         "home": {
-          "open": 2.5,
-          "openPrice": -115.0,
+          "open": -3.5,
+          "openPrice": -111.0,
           "current": -4.5,
           "currentPrice": -116.0,
           "publicBet": null
@@ -215,14 +215,14 @@
       },
       "total": {
         "over": {
-          "open": 50.5,
-          "openPrice": -115.0,
+          "open": 46.5,
+          "openPrice": -110.0,
           "current": 46.0,
           "currentPrice": -111.0,
           "publicBet": null
         },
         "under": {
-          "open": 50.5,
+          "open": 46.5,
           "openPrice": null,
           "current": 46.5,
           "currentPrice": -108.0,
@@ -240,15 +240,15 @@
       "matchup": "LAC \u2014 Los Angeles Chargers @ LV \u2014 Las Vegas Raiders",
       "spread": {
         "away": {
-          "open": -5.5,
+          "open": 3.0,
           "openPrice": null,
           "current": 3.0,
           "currentPrice": -105.0,
           "publicBet": null
         },
         "home": {
-          "open": 5.5,
-          "openPrice": -110.0,
+          "open": -3.0,
+          "openPrice": -120.0,
           "current": -2.5,
           "currentPrice": -120.0,
           "publicBet": null
@@ -272,14 +272,14 @@
       },
       "total": {
         "over": {
-          "open": 44.5,
-          "openPrice": -115.0,
+          "open": 42.5,
+          "openPrice": -119.0,
           "current": 43.5,
           "currentPrice": -103.0,
           "publicBet": null
         },
         "under": {
-          "open": 44.5,
+          "open": 42.5,
           "openPrice": null,
           "current": 43.5,
           "currentPrice": -110.0,
@@ -297,15 +297,15 @@
       "matchup": "TB \u2014 Tampa Bay Buccaneers @ BAL \u2014 Baltimore Ravens",
       "spread": {
         "away": {
-          "open": 6.0,
+          "open": 1.5,
           "openPrice": null,
           "current": 2.5,
           "currentPrice": -111.0,
           "publicBet": null
         },
         "home": {
-          "open": -6.0,
-          "openPrice": -110.0,
+          "open": -1.5,
+          "openPrice": -117.0,
           "current": -2.0,
           "currentPrice": -111.0,
           "publicBet": null
@@ -329,14 +329,14 @@
       },
       "total": {
         "over": {
-          "open": 47.0,
-          "openPrice": -115.0,
+          "open": 44.5,
+          "openPrice": -105.0,
           "current": 43.5,
           "currentPrice": -108.0,
           "publicBet": null
         },
         "under": {
-          "open": 47.0,
+          "open": 44.5,
           "openPrice": null,
           "current": 43.5,
           "currentPrice": -104.0,
@@ -354,15 +354,15 @@
       "matchup": "NO \u2014 New Orleans Saints @ CAR \u2014 Carolina Panthers",
       "spread": {
         "away": {
-          "open": 2.5,
+          "open": 6.5,
           "openPrice": null,
           "current": 7.0,
           "currentPrice": -116.0,
           "publicBet": null
         },
         "home": {
-          "open": -2.5,
-          "openPrice": -110.0,
+          "open": -6.5,
+          "openPrice": -114.0,
           "current": -5.5,
           "currentPrice": -110.0,
           "publicBet": null
@@ -386,14 +386,14 @@
       },
       "total": {
         "over": {
-          "open": 43.5,
-          "openPrice": -115.0,
+          "open": 44.5,
+          "openPrice": -105.0,
           "current": 45.0,
           "currentPrice": -111.0,
           "publicBet": null
         },
         "under": {
-          "open": 43.5,
+          "open": 44.5,
           "openPrice": null,
           "current": 45.5,
           "currentPrice": -108.0,
@@ -419,7 +419,7 @@
         },
         "home": {
           "open": -1.5,
-          "openPrice": -110.0,
+          "openPrice": -108.0,
           "current": -3.0,
           "currentPrice": -116.0,
           "publicBet": null
@@ -443,14 +443,14 @@
       },
       "total": {
         "over": {
-          "open": 39.5,
-          "openPrice": -115.0,
+          "open": 40.5,
+          "openPrice": -107.0,
           "current": 35.5,
           "currentPrice": -115.0,
           "publicBet": null
         },
         "under": {
-          "open": 39.5,
+          "open": 40.5,
           "openPrice": null,
           "current": 37.5,
           "currentPrice": -117.0,
@@ -468,15 +468,15 @@
       "matchup": "TEN \u2014 Tennessee Titans @ DET \u2014 Detroit Lions",
       "spread": {
         "away": {
-          "open": 7.5,
+          "open": 12.5,
           "openPrice": null,
           "current": 10.0,
           "currentPrice": -108.0,
           "publicBet": null
         },
         "home": {
-          "open": -7.5,
-          "openPrice": -112.0,
+          "open": -12.5,
+          "openPrice": -110.0,
           "current": -9.5,
           "currentPrice": -110.0,
           "publicBet": null
@@ -500,14 +500,14 @@
       },
       "total": {
         "over": {
-          "open": 46.5,
-          "openPrice": -115.0,
+          "open": 55.5,
+          "openPrice": -110.0,
           "current": 53.5,
           "currentPrice": -111.0,
           "publicBet": null
         },
         "under": {
-          "open": 46.5,
+          "open": 55.5,
           "openPrice": null,
           "current": 54.5,
           "currentPrice": -115.0,
@@ -525,15 +525,15 @@
       "matchup": "CHI \u2014 Chicago Bears @ MIA \u2014 Miami Dolphins",
       "spread": {
         "away": {
-          "open": -5.5,
+          "open": -15.5,
           "openPrice": null,
           "current": -15.5,
           "currentPrice": -110.0,
           "publicBet": null
         },
         "home": {
-          "open": 5.5,
-          "openPrice": -110.0,
+          "open": 15.5,
+          "openPrice": -105.0,
           "current": 16.5,
           "currentPrice": -102.0,
           "publicBet": null
@@ -557,14 +557,14 @@
       },
       "total": {
         "over": {
-          "open": 45.5,
-          "openPrice": -115.0,
+          "open": 44.5,
+          "openPrice": -109.0,
           "current": 39.5,
           "currentPrice": -112.0,
           "publicBet": null
         },
         "under": {
-          "open": 45.5,
+          "open": 44.5,
           "openPrice": null,
           "current": 40.5,
           "currentPrice": -105.0,
@@ -582,15 +582,15 @@
       "matchup": "DEN \u2014 Denver Broncos @ NYJ \u2014 New York Jets",
       "spread": {
         "away": {
-          "open": -5.5,
+          "open": -3.5,
           "openPrice": null,
           "current": -2.5,
           "currentPrice": -120.0,
           "publicBet": null
         },
         "home": {
-          "open": 5.5,
-          "openPrice": -110.0,
+          "open": 3.5,
+          "openPrice": -112.0,
           "current": 3.0,
           "currentPrice": 100.0,
           "publicBet": null
@@ -614,14 +614,14 @@
       },
       "total": {
         "over": {
-          "open": 39.5,
-          "openPrice": -115.0,
+          "open": 42.5,
+          "openPrice": -111.0,
           "current": 42.5,
           "currentPrice": -120.0,
           "publicBet": null
         },
         "under": {
-          "open": 39.5,
+          "open": 42.5,
           "openPrice": null,
           "current": 43.5,
           "currentPrice": -108.0,
@@ -639,15 +639,15 @@
       "matchup": "IND \u2014 Indianapolis Colts @ PHI \u2014 Philadelphia Eagles",
       "spread": {
         "away": {
-          "open": 5.5,
+          "open": 3.5,
           "openPrice": null,
           "current": 3.0,
           "currentPrice": -116.0,
           "publicBet": null
         },
         "home": {
-          "open": -5.5,
-          "openPrice": -112.0,
+          "open": -3.5,
+          "openPrice": -110.0,
           "current": -2.5,
           "currentPrice": -110.0,
           "publicBet": null
@@ -671,14 +671,14 @@
       },
       "total": {
         "over": {
-          "open": 45.5,
-          "openPrice": -115.0,
+          "open": 42.5,
+          "openPrice": -110.0,
           "current": 41.5,
           "currentPrice": -105.0,
           "publicBet": null
         },
         "under": {
-          "open": 45.5,
+          "open": 42.5,
           "openPrice": null,
           "current": 42.5,
           "currentPrice": -115.0,
@@ -696,15 +696,15 @@
       "matchup": "HOU \u2014 Houston Texans @ WAS \u2014 Washington Commanders",
       "spread": {
         "away": {
-          "open": -1.5,
+          "open": -2.5,
           "openPrice": null,
           "current": -3.0,
           "currentPrice": -104.0,
           "publicBet": null
         },
         "home": {
-          "open": 1.5,
-          "openPrice": -112.0,
+          "open": 2.5,
+          "openPrice": -110.0,
           "current": 3.0,
           "currentPrice": -110.0,
           "publicBet": null
@@ -728,14 +728,14 @@
       },
       "total": {
         "over": {
-          "open": 43.5,
-          "openPrice": -115.0,
+          "open": 46.5,
+          "openPrice": -110.0,
           "current": 44.5,
           "currentPrice": -109.0,
           "publicBet": null
         },
         "under": {
-          "open": 43.5,
+          "open": 46.5,
           "openPrice": null,
           "current": 45.5,
           "currentPrice": -116.0,
@@ -761,7 +761,7 @@
         },
         "home": {
           "open": -1.5,
-          "openPrice": -110.0,
+          "openPrice": -104.0,
           "current": 2.5,
           "currentPrice": -105.0,
           "publicBet": null
@@ -786,7 +786,7 @@
       "total": {
         "over": {
           "open": 49.5,
-          "openPrice": -115.0,
+          "openPrice": -110.0,
           "current": 47.5,
           "currentPrice": -105.0,
           "publicBet": null
