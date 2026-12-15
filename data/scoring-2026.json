@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-12-14T02:04:05.030710+00:00",
+  "updated": "2026-12-15T07:49:38.016334+00:00",
   "source": "nflverse",
-  "completedGames": 206,
+  "completedGames": 208,
   "note": "Completed regular-season games only. First-quarter scores use the first second-quarter scoring state. Halftime scores use the first third-quarter scoring state. Verify results against official scores.",
   "teams": {
     "LAC": {
@@ -24,13 +24,13 @@
       "finalPointsAllowed": 29.85
     },
     "PIT": {
-      "games": 12,
-      "firstQuarterPointsScored": 4.58,
-      "firstQuarterPointsAllowed": 3.83,
-      "firstHalfPointsScored": 11.08,
-      "firstHalfPointsAllowed": 11.83,
-      "finalPointsScored": 21.17,
-      "finalPointsAllowed": 18.0
+      "games": 13,
+      "firstQuarterPointsScored": 4.46,
+      "firstQuarterPointsAllowed": 3.77,
+      "firstHalfPointsScored": 10.69,
+      "firstHalfPointsAllowed": 12.23,
+      "finalPointsScored": 20.23,
+      "finalPointsAllowed": 18.69
     },
     "ATL": {
       "games": 13,
@@ -69,13 +69,13 @@
       "finalPointsAllowed": 21.54
     },
     "BUF": {
-      "games": 12,
-      "firstQuarterPointsScored": 4.92,
-      "firstQuarterPointsAllowed": 3.75,
-      "firstHalfPointsScored": 14.75,
-      "firstHalfPointsAllowed": 10.25,
-      "finalPointsScored": 29.17,
-      "finalPointsAllowed": 20.33
+      "games": 13,
+      "firstQuarterPointsScored": 5.08,
+      "firstQuarterPointsAllowed": 4.15,
+      "firstHalfPointsScored": 14.62,
+      "firstHalfPointsAllowed": 11.23,
+      "finalPointsScored": 30.0,
+      "finalPointsAllowed": 21.62
     },
     "CAR": {
       "games": 13,
@@ -96,13 +96,13 @@
       "finalPointsAllowed": 20.31
     },
     "JAX": {
-      "games": 12,
-      "firstQuarterPointsScored": 5.33,
-      "firstQuarterPointsAllowed": 2.5,
-      "firstHalfPointsScored": 15.5,
-      "firstHalfPointsAllowed": 7.75,
-      "finalPointsScored": 27.75,
-      "finalPointsAllowed": 17.83
+      "games": 13,
+      "firstQuarterPointsScored": 5.15,
+      "firstQuarterPointsAllowed": 2.54,
+      "firstHalfPointsScored": 15.62,
+      "firstHalfPointsAllowed": 7.62,
+      "finalPointsScored": 27.69,
+      "finalPointsAllowed": 17.15
     },
     "CLE": {
       "games": 13,
@@ -159,13 +159,13 @@
       "finalPointsAllowed": 15.46
     },
     "GB": {
-      "games": 12,
-      "firstQuarterPointsScored": 6.08,
-      "firstQuarterPointsAllowed": 4.08,
-      "firstHalfPointsScored": 12.33,
-      "firstHalfPointsAllowed": 10.17,
-      "finalPointsScored": 22.67,
-      "finalPointsAllowed": 22.25
+      "games": 13,
+      "firstQuarterPointsScored": 6.31,
+      "firstQuarterPointsAllowed": 4.31,
+      "firstHalfPointsScored": 13.15,
+      "firstHalfPointsAllowed": 10.38,
+      "finalPointsScored": 23.77,
+      "finalPointsAllowed": 23.62
     },
     "LV": {
       "games": 13,
