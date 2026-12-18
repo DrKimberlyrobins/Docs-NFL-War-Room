@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-12-17T16:45:48.132928+00:00",
+  "updated": "2026-12-18T16:24:42.535362+00:00",
   "source": "nflverse play-by-play",
-  "completedGames": 208,
+  "completedGames": 209,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
   "logs": [
     {
@@ -26502,6 +26502,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0038046",
+      "player": "C.Kolar",
+      "category": "receiving",
+      "yards": 52.0,
+      "opportunities": 6
+    },
+    {
       "gameId": "2026_09_HOU_LAC",
       "team": "LAC",
       "playerId": "00-0038046",
@@ -26554,6 +26563,15 @@
       "category": "receiving",
       "yards": 14.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0038573",
+      "player": "D.Davis",
+      "category": "receiving",
+      "yards": 44.0,
+      "opportunities": 5
     },
     {
       "gameId": "2026_06_LAC_KC",
@@ -26626,6 +26644,15 @@
       "category": "receiving",
       "yards": 24.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0033885",
+      "player": "D.Njoku",
+      "category": "receiving",
+      "yards": 48.0,
+      "opportunities": 7
     },
     {
       "gameId": "2026_09_HOU_LAC",
@@ -26772,6 +26799,15 @@
       "opportunities": 30
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": null,
+      "player": "J.Herbert",
+      "category": "passing",
+      "yards": 291.0,
+      "opportunities": 51
+    },
+    {
       "gameId": "2026_04_LAC_SEA",
       "team": "LAC",
       "playerId": "00-0036355",
@@ -26889,6 +26925,15 @@
       "opportunities": 9
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0036355",
+      "player": "J.Herbert",
+      "category": "rushing",
+      "yards": 8.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_06_LAC_KC",
       "team": "LAC",
       "playerId": "00-0040184",
@@ -26923,6 +26968,15 @@
       "category": "receiving",
       "yards": 0.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0040184",
+      "player": "K.Lambert-Smith",
+      "category": "receiving",
+      "yards": 20.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_02_LV_LAC",
@@ -27024,6 +27078,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0038454",
+      "player": "K.Mitchell",
+      "category": "receiving",
+      "yards": 3.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_01_ARI_LAC",
       "team": "LAC",
       "playerId": "00-0038454",
@@ -27120,6 +27183,15 @@
       "player": "K.Mitchell",
       "category": "rushing",
       "yards": 0.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0038454",
+      "player": "K.Mitchell",
+      "category": "rushing",
+      "yards": 6.0,
       "opportunities": 1
     },
     {
@@ -27375,6 +27447,15 @@
       "opportunities": 7
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0039915",
+      "player": "L.McConkey",
+      "category": "receiving",
+      "yards": 33.0,
+      "opportunities": 5
+    },
+    {
       "gameId": "2026_03_LAC_BUF",
       "team": "LAC",
       "playerId": "00-0034272",
@@ -27510,6 +27591,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0040189",
+      "player": "O.Gadsden",
+      "category": "receiving",
+      "yards": 7.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_04_LAC_SEA",
       "team": "LAC",
       "playerId": "00-0040189",
@@ -27607,6 +27697,15 @@
       "category": "receiving",
       "yards": 7.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0040666",
+      "player": "O.Hampton",
+      "category": "receiving",
+      "yards": 22.0,
+      "opportunities": 5
     },
     {
       "gameId": "2026_01_ARI_LAC",
@@ -27726,6 +27825,15 @@
       "opportunities": 16
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0040666",
+      "player": "O.Hampton",
+      "category": "rushing",
+      "yards": 44.0,
+      "opportunities": 12
+    },
+    {
       "gameId": "2026_01_ARI_LAC",
       "team": "LAC",
       "playerId": "00-0038544",
@@ -27832,6 +27940,15 @@
       "category": "receiving",
       "yards": 136.0,
       "opportunities": 8
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "LAC",
+      "playerId": "00-0038544",
+      "player": "Q.Johnston",
+      "category": "receiving",
+      "yards": 62.0,
+      "opportunities": 9
     },
     {
       "gameId": "2026_02_LV_LAC",
@@ -43494,6 +43611,15 @@
       "opportunities": 29
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": null,
+      "player": "B.Purdy",
+      "category": "passing",
+      "yards": 327.0,
+      "opportunities": 35
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "SF",
       "playerId": "00-0037834",
@@ -43591,6 +43717,15 @@
       "category": "rushing",
       "yards": 28.0,
       "opportunities": 8
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0037834",
+      "player": "B.Purdy",
+      "category": "rushing",
+      "yards": 15.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -43710,6 +43845,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0033280",
+      "player": "C.McCaffrey",
+      "category": "receiving",
+      "yards": 113.0,
+      "opportunities": 7
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "SF",
       "playerId": "00-0033280",
@@ -43827,6 +43971,15 @@
       "opportunities": 16
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0033280",
+      "player": "C.McCaffrey",
+      "category": "rushing",
+      "yards": 39.0,
+      "opportunities": 15
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "SF",
       "playerId": "00-0032775",
@@ -43860,6 +44013,15 @@
       "player": "D.Robinson",
       "category": "receiving",
       "yards": 16.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0032775",
+      "player": "D.Robinson",
+      "category": "receiving",
+      "yards": 0.0,
       "opportunities": 1
     },
     {
@@ -43933,6 +44095,15 @@
       "category": "receiving",
       "yards": 80.0,
       "opportunities": 8
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0035719",
+      "player": "D.Samuel",
+      "category": "receiving",
+      "yards": 51.0,
+      "opportunities": 5
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -44013,6 +44184,15 @@
       "player": "D.Samuel",
       "category": "rushing",
       "yards": 2.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0035719",
+      "player": "D.Samuel",
+      "category": "rushing",
+      "yards": 4.0,
       "opportunities": 1
     },
     {
@@ -44133,6 +44313,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0033288",
+      "player": "G.Kittle",
+      "category": "receiving",
+      "yards": 38.0,
+      "opportunities": 6
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "SF",
       "playerId": "00-0032701",
@@ -44250,6 +44439,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0040177",
+      "player": "J.James",
+      "category": "rushing",
+      "yards": 20.0,
+      "opportunities": 5
+    },
+    {
       "gameId": "2026_03_ARI_SF",
       "team": "SF",
       "playerId": "00-0040172",
@@ -44313,12 +44511,30 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0040172",
+      "player": "J.Watkins",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_13_SF_NYG",
       "team": "SF",
       "playerId": "00-0040172",
       "player": "J.Watkins",
       "category": "rushing",
       "yards": 9.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0040172",
+      "player": "J.Watkins",
+      "category": "rushing",
+      "yards": 14.0,
       "opportunities": 1
     },
     {
@@ -44364,6 +44580,15 @@
       "player": "K.Allen",
       "category": "receiving",
       "yards": 29.0,
+      "opportunities": 3
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0030279",
+      "player": "K.Allen",
+      "category": "receiving",
+      "yards": 13.0,
       "opportunities": 3
     },
     {
@@ -44436,6 +44661,15 @@
       "player": "K.Black",
       "category": "receiving",
       "yards": 6.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0041052",
+      "player": "K.Black",
+      "category": "receiving",
+      "yards": 0.0,
       "opportunities": 1
     },
     {
@@ -44556,6 +44790,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0041052",
+      "player": "K.Black",
+      "category": "rushing",
+      "yards": 31.0,
+      "opportunities": 9
+    },
+    {
       "gameId": "2026_02_MIA_SF",
       "team": "SF",
       "playerId": "00-0034854",
@@ -44644,6 +44887,15 @@
       "category": "receiving",
       "yards": 11.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0029892",
+      "player": "K.Juszczyk",
+      "category": "receiving",
+      "yards": 6.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_09_LV_SF",
@@ -44826,6 +45078,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0031408",
+      "player": "M.Evans",
+      "category": "receiving",
+      "yards": 106.0,
+      "opportunities": 7
+    },
+    {
       "gameId": "2026_11_MIN_SF",
       "team": "SF",
       "playerId": null,
@@ -44878,6 +45139,15 @@
       "category": "rushing",
       "yards": 18.0,
       "opportunities": 6
+    },
+    {
+      "gameId": "2026_15_SF_LAC",
+      "team": "SF",
+      "playerId": "00-0036972",
+      "player": "M.Jones",
+      "category": "rushing",
+      "yards": -2.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_TB_CIN",

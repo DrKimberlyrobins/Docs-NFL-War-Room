@@ -1,18 +1,18 @@
 {
   "season": 2026,
-  "updated": "2026-12-17T16:45:39.906748+00:00",
+  "updated": "2026-12-18T16:24:34.664052+00:00",
   "source": "nflverse",
-  "completedGames": 208,
+  "completedGames": 209,
   "note": "Completed regular-season games only. First-quarter scores use the first second-quarter scoring state. Halftime scores use the first third-quarter scoring state. Verify results against official scores.",
   "teams": {
     "LAC": {
-      "games": 13,
-      "firstQuarterPointsScored": 5.08,
-      "firstQuarterPointsAllowed": 4.46,
-      "firstHalfPointsScored": 8.62,
-      "firstHalfPointsAllowed": 14.08,
-      "finalPointsScored": 17.77,
-      "finalPointsAllowed": 26.08
+      "games": 14,
+      "firstQuarterPointsScored": 5.21,
+      "firstQuarterPointsAllowed": 5.14,
+      "firstHalfPointsScored": 8.5,
+      "firstHalfPointsAllowed": 14.57,
+      "finalPointsScored": 18.0,
+      "finalPointsAllowed": 26.43
     },
     "ARI": {
       "games": 13,
@@ -249,13 +249,13 @@
       "finalPointsAllowed": 18.77
     },
     "SF": {
-      "games": 13,
-      "firstQuarterPointsScored": 7.69,
-      "firstQuarterPointsAllowed": 4.0,
-      "firstHalfPointsScored": 15.77,
-      "firstHalfPointsAllowed": 9.62,
-      "finalPointsScored": 30.46,
-      "finalPointsAllowed": 19.85
+      "games": 14,
+      "firstQuarterPointsScored": 8.14,
+      "firstQuarterPointsAllowed": 4.21,
+      "firstHalfPointsScored": 16.14,
+      "firstHalfPointsAllowed": 9.43,
+      "finalPointsScored": 30.5,
+      "finalPointsAllowed": 19.93
     },
     "CIN": {
       "games": 13,
