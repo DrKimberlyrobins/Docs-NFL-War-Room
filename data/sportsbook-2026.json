@@ -3,63 +3,6 @@
   "season": 2026,
   "games": [
     {
-      "away": "SF",
-      "home": "LAC",
-      "awayName": "San Francisco 49ers",
-      "homeName": "Los Angeles Chargers",
-      "awayLabel": "SF \u2014 San Francisco 49ers",
-      "homeLabel": "LAC \u2014 Los Angeles Chargers",
-      "matchup": "SF \u2014 San Francisco 49ers @ LAC \u2014 Los Angeles Chargers",
-      "spread": {
-        "away": {
-          "open": -13.5,
-          "openPrice": null,
-          "current": -9.5,
-          "currentPrice": -105.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": 13.5,
-          "openPrice": -105.0,
-          "current": 9.5,
-          "currentPrice": -105.0,
-          "publicBet": null
-        }
-      },
-      "moneyline": {
-        "away": {
-          "open": null,
-          "openPrice": null,
-          "current": -476.0,
-          "currentPrice": -476.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": null,
-          "openPrice": null,
-          "current": 400.0,
-          "currentPrice": 400.0,
-          "publicBet": null
-        }
-      },
-      "total": {
-        "over": {
-          "open": 46.5,
-          "openPrice": -115.0,
-          "current": 50.5,
-          "currentPrice": -110.0,
-          "publicBet": null
-        },
-        "under": {
-          "open": 46.5,
-          "openPrice": null,
-          "current": 50.5,
-          "currentPrice": -102.0,
-          "publicBet": null
-        }
-      }
-    },
-    {
       "away": "SEA",
       "home": "PHI",
       "awayName": "Seattle Seahawks",
@@ -322,8 +265,8 @@
         "home": {
           "open": null,
           "openPrice": null,
-          "current": -166.0,
-          "currentPrice": -166.0,
+          "current": -168.0,
+          "currentPrice": -168.0,
           "publicBet": null
         }
       },
@@ -339,7 +282,7 @@
           "open": 47.5,
           "openPrice": null,
           "current": 41.5,
-          "currentPrice": -110.0,
+          "currentPrice": -108.0,
           "publicBet": null
         }
       }
@@ -421,7 +364,7 @@
           "open": -2.5,
           "openPrice": -118.0,
           "current": -2.5,
-          "currentPrice": -114.0,
+          "currentPrice": -115.0,
           "publicBet": null
         }
       },
@@ -486,8 +429,8 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": 264.0,
-          "currentPrice": 264.0,
+          "current": 266.0,
+          "currentPrice": 266.0,
           "publicBet": null
         },
         "home": {
@@ -607,8 +550,8 @@
         "home": {
           "open": null,
           "openPrice": null,
-          "current": -249.0,
-          "currentPrice": -249.0,
+          "current": -250.0,
+          "currentPrice": -250.0,
           "publicBet": null
         }
       },
@@ -820,7 +763,7 @@
           "open": -2.5,
           "openPrice": -111.0,
           "current": -4.0,
-          "currentPrice": -111.0,
+          "currentPrice": -108.0,
           "publicBet": null
         }
       },
@@ -828,8 +771,8 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": 180.0,
-          "currentPrice": 180.0,
+          "current": 175.0,
+          "currentPrice": 175.0,
           "publicBet": null
         },
         "home": {
@@ -892,8 +835,8 @@
         "home": {
           "open": null,
           "openPrice": null,
-          "current": -595.0,
-          "currentPrice": -595.0,
+          "current": -599.0,
+          "currentPrice": -599.0,
           "publicBet": null
         }
       },
@@ -910,6 +853,63 @@
           "openPrice": null,
           "current": 37.5,
           "currentPrice": -110.0,
+          "publicBet": null
+        }
+      }
+    },
+    {
+      "away": "SF",
+      "home": "LAC",
+      "awayName": "San Francisco 49ers",
+      "homeName": "Los Angeles Chargers",
+      "awayLabel": "SF \u2014 San Francisco 49ers",
+      "homeLabel": "LAC \u2014 Los Angeles Chargers",
+      "matchup": "SF \u2014 San Francisco 49ers @ LAC \u2014 Los Angeles Chargers",
+      "spread": {
+        "away": {
+          "open": 2.5,
+          "openPrice": null,
+          "current": -9.5,
+          "currentPrice": -105.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": -2.5,
+          "openPrice": -115.0,
+          "current": 9.5,
+          "currentPrice": -105.0,
+          "publicBet": null
+        }
+      },
+      "moneyline": {
+        "away": {
+          "open": null,
+          "openPrice": null,
+          "current": -476.0,
+          "currentPrice": -476.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": null,
+          "openPrice": null,
+          "current": 420.0,
+          "currentPrice": 420.0,
+          "publicBet": null
+        }
+      },
+      "total": {
+        "over": {
+          "open": 48.0,
+          "openPrice": -115.0,
+          "current": 50.5,
+          "currentPrice": -108.0,
+          "publicBet": null
+        },
+        "under": {
+          "open": 48.0,
+          "openPrice": null,
+          "current": 50.5,
+          "currentPrice": -108.0,
           "publicBet": null
         }
       }
