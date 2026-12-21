@@ -30,15 +30,15 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": 480.0,
-          "currentPrice": 480.0,
+          "current": 540.0,
+          "currentPrice": 540.0,
           "publicBet": null
         },
         "home": {
           "open": null,
           "openPrice": null,
-          "current": -610.0,
-          "currentPrice": -610.0,
+          "current": -621.0,
+          "currentPrice": -621.0,
           "publicBet": null
         }
       },
@@ -47,14 +47,14 @@
           "open": 39.0,
           "openPrice": -110.0,
           "current": 36.5,
-          "currentPrice": -115.0,
+          "currentPrice": -111.0,
           "publicBet": null
         },
         "under": {
           "open": 39.0,
           "openPrice": null,
-          "current": 37.5,
-          "currentPrice": -119.0,
+          "current": 36.5,
+          "currentPrice": -105.0,
           "publicBet": null
         }
       }
@@ -69,15 +69,15 @@
       "matchup": "DET \u2014 Detroit Lions @ MIN \u2014 Minnesota Vikings",
       "spread": {
         "away": {
-          "open": -1.5,
+          "open": 2.5,
           "openPrice": null,
           "current": 4.0,
           "currentPrice": -114.0,
           "publicBet": null
         },
         "home": {
-          "open": 1.5,
-          "openPrice": -110.0,
+          "open": -2.5,
+          "openPrice": -111.0,
           "current": -3.5,
           "currentPrice": -101.0,
           "publicBet": null
@@ -101,14 +101,14 @@
       },
       "total": {
         "over": {
-          "open": 45.5,
-          "openPrice": -115.0,
+          "open": 46.5,
+          "openPrice": -111.0,
           "current": 46.5,
           "currentPrice": -115.0,
           "publicBet": null
         },
         "under": {
-          "open": 45.5,
+          "open": 46.5,
           "openPrice": null,
           "current": 47.5,
           "currentPrice": -106.0,
