@@ -1,20 +1,36 @@
 {
   "season": 2026,
-  "updated": "2026-12-20T15:44:24.614967+00:00",
+  "updated": "2026-12-21T19:52:57.873791+00:00",
   "source": "NFL player game logs",
   "note": "Descriptive statistics only. Missing games are not assumed to be zero. Combined yards include only games with observations in both categories. No projected probabilities are published until participation and model validation requirements are satisfied.",
   "players": [
+    {
+      "team": "ARI",
+      "playerId": "B.Gillikin",
+      "name": "B.Gillikin",
+      "categories": {
+        "passing": {
+          "recordedGames": 1,
+          "averageYards": 23.0,
+          "standardDeviation": null,
+          "lowestYards": 23.0,
+          "highestYards": 23.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        }
+      }
+    },
     {
       "team": "ARI",
       "playerId": "C.Beck",
       "name": "C.Beck",
       "categories": {
         "passing": {
-          "recordedGames": 1,
-          "averageYards": 108.0,
-          "standardDeviation": null,
+          "recordedGames": 2,
+          "averageYards": 129.5,
+          "standardDeviation": 30.41,
           "lowestYards": 108.0,
-          "highestYards": 108.0,
+          "highestYards": 151.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -26,11 +42,11 @@
       "name": "C.Beck",
       "categories": {
         "rushing": {
-          "recordedGames": 1,
-          "averageYards": 1.0,
-          "standardDeviation": null,
+          "recordedGames": 2,
+          "averageYards": 3.0,
+          "standardDeviation": 2.83,
           "lowestYards": 1.0,
-          "highestYards": 1.0,
+          "highestYards": 5.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -58,9 +74,9 @@
       "name": "E.Higgins",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 18.44,
-          "standardDeviation": 16.8,
+          "recordedGames": 10,
+          "averageYards": 18.9,
+          "standardDeviation": 15.91,
           "lowestYards": 0.0,
           "highestYards": 57.0,
           "probabilityStatus": "Requires model validation",
@@ -83,9 +99,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 2,
-          "averageYards": 8.5,
-          "standardDeviation": 7.78,
+          "recordedGames": 3,
+          "averageYards": 7.0,
+          "standardDeviation": 6.08,
           "lowestYards": 3.0,
           "highestYards": 14.0,
           "probabilityStatus": "Insufficient verified games",
@@ -172,9 +188,9 @@
       "name": "H.Wallace",
       "categories": {
         "receiving": {
-          "recordedGames": 4,
-          "averageYards": 52.25,
-          "standardDeviation": 45.63,
+          "recordedGames": 5,
+          "averageYards": 58.6,
+          "standardDeviation": 41.99,
           "lowestYards": 9.0,
           "highestYards": 114.0,
           "probabilityStatus": "Insufficient verified games",
@@ -352,9 +368,9 @@
       "name": "K.Slovis",
       "categories": {
         "passing": {
-          "recordedGames": 2,
-          "averageYards": 203.5,
-          "standardDeviation": 149.2,
+          "recordedGames": 3,
+          "averageYards": 174.67,
+          "standardDeviation": 116.72,
           "lowestYards": 98.0,
           "highestYards": 309.0,
           "probabilityStatus": "Insufficient verified games",
@@ -368,10 +384,10 @@
       "name": "K.Slovis",
       "categories": {
         "rushing": {
-          "recordedGames": 2,
-          "averageYards": 9.5,
-          "standardDeviation": 0.71,
-          "lowestYards": 9.0,
+          "recordedGames": 3,
+          "averageYards": 6.33,
+          "standardDeviation": 5.51,
+          "lowestYards": 0.0,
           "highestYards": 10.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -446,13 +462,29 @@
     },
     {
       "team": "ARI",
+      "playerId": "00-0032208",
+      "name": "P.Dorsett",
+      "categories": {
+        "receiving": {
+          "recordedGames": 1,
+          "averageYards": 0.0,
+          "standardDeviation": null,
+          "lowestYards": 0.0,
+          "highestYards": 0.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        }
+      }
+    },
+    {
+      "team": "ARI",
       "playerId": "00-0041070",
       "name": "R.Virgil",
       "categories": {
         "receiving": {
-          "recordedGames": 4,
-          "averageYards": 42.0,
-          "standardDeviation": 49.69,
+          "recordedGames": 5,
+          "averageYards": 49.4,
+          "standardDeviation": 46.1,
           "lowestYards": 0.0,
           "highestYards": 114.0,
           "probabilityStatus": "Insufficient verified games",
@@ -466,9 +498,9 @@
       "name": "S.Fehoko",
       "categories": {
         "receiving": {
-          "recordedGames": 6,
-          "averageYards": 15.83,
-          "standardDeviation": 18.26,
+          "recordedGames": 7,
+          "averageYards": 16.71,
+          "standardDeviation": 16.83,
           "lowestYards": 0.0,
           "highestYards": 49.0,
           "probabilityStatus": "Requires model validation",
@@ -500,27 +532,27 @@
       "name": "T.Allgeier",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 12.33,
-          "standardDeviation": 12.51,
+          "recordedGames": 13,
+          "averageYards": 11.85,
+          "standardDeviation": 12.1,
           "lowestYards": 0.0,
           "highestYards": 44.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 48.46,
-          "standardDeviation": 48.42,
+          "recordedGames": 14,
+          "averageYards": 48.43,
+          "standardDeviation": 46.52,
           "lowestYards": -1.0,
           "highestYards": 147.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 12,
-          "averageYards": 62.92,
-          "standardDeviation": 56.5,
+          "recordedGames": 13,
+          "averageYards": 62.23,
+          "standardDeviation": 54.15,
           "lowestYards": 9.0,
           "highestYards": 191.0,
           "probabilityStatus": "Requires model validation",
@@ -534,9 +566,9 @@
       "name": "T.McBride",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 63.08,
-          "standardDeviation": 22.41,
+          "recordedGames": 14,
+          "averageYards": 63.64,
+          "standardDeviation": 21.63,
           "lowestYards": 31.0,
           "highestYards": 111.0,
           "probabilityStatus": "Requires model validation",
@@ -618,30 +650,30 @@
       "name": "Z.Knight",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 9.4,
-          "standardDeviation": 6.39,
+          "recordedGames": 6,
+          "averageYards": 8.83,
+          "standardDeviation": 5.88,
           "lowestYards": 0.0,
           "highestYards": 18.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 8,
-          "averageYards": 34.5,
-          "standardDeviation": 25.04,
+          "recordedGames": 9,
+          "averageYards": 32.67,
+          "standardDeviation": 24.06,
           "lowestYards": 8.0,
           "highestYards": 80.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 5,
-          "averageYards": 47.4,
-          "standardDeviation": 32.9,
+          "recordedGames": 6,
+          "averageYards": 43.5,
+          "standardDeviation": 30.94,
           "lowestYards": 18.0,
           "highestYards": 98.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -652,11 +684,11 @@
       "name": "A.Dalton",
       "categories": {
         "passing": {
-          "recordedGames": 2,
-          "averageYards": 251.5,
-          "standardDeviation": 2.12,
+          "recordedGames": 3,
+          "averageYards": 270.67,
+          "standardDeviation": 33.23,
           "lowestYards": 250.0,
-          "highestYards": 253.0,
+          "highestYards": 309.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -668,10 +700,10 @@
       "name": "A.Dalton",
       "categories": {
         "rushing": {
-          "recordedGames": 1,
-          "averageYards": 3.0,
-          "standardDeviation": null,
-          "lowestYards": 3.0,
+          "recordedGames": 2,
+          "averageYards": 1.0,
+          "standardDeviation": 2.83,
+          "lowestYards": -1.0,
           "highestYards": 3.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -684,9 +716,9 @@
       "name": "A.Hooper",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 10.0,
-          "standardDeviation": 6.71,
+          "recordedGames": 10,
+          "averageYards": 9.4,
+          "standardDeviation": 6.6,
           "lowestYards": 0.0,
           "highestYards": 21.0,
           "probabilityStatus": "Requires model validation",
@@ -716,27 +748,27 @@
       "name": "B.Robinson",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 28.54,
-          "standardDeviation": 29.36,
+          "recordedGames": 14,
+          "averageYards": 29.14,
+          "standardDeviation": 28.3,
           "lowestYards": -8.0,
           "highestYards": 90.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 88.54,
-          "standardDeviation": 49.0,
+          "recordedGames": 14,
+          "averageYards": 87.07,
+          "standardDeviation": 47.4,
           "lowestYards": 18.0,
           "highestYards": 194.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 13,
-          "averageYards": 117.08,
-          "standardDeviation": 51.52,
+          "recordedGames": 14,
+          "averageYards": 116.21,
+          "standardDeviation": 49.61,
           "lowestYards": 53.0,
           "highestYards": 213.0,
           "probabilityStatus": "Requires model validation",
@@ -750,27 +782,27 @@
       "name": "Br.Robinson",
       "categories": {
         "receiving": {
-          "recordedGames": 4,
-          "averageYards": 7.5,
-          "standardDeviation": 6.76,
+          "recordedGames": 5,
+          "averageYards": 8.4,
+          "standardDeviation": 6.19,
           "lowestYards": 0.0,
           "highestYards": 16.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 6,
-          "averageYards": 35.17,
-          "standardDeviation": 23.42,
+          "recordedGames": 7,
+          "averageYards": 35.29,
+          "standardDeviation": 21.38,
           "lowestYards": 1.0,
           "highestYards": 62.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 4,
-          "averageYards": 40.0,
-          "standardDeviation": 31.27,
+          "recordedGames": 5,
+          "averageYards": 41.6,
+          "standardDeviation": 27.32,
           "lowestYards": 10.0,
           "highestYards": 67.0,
           "probabilityStatus": "Insufficient verified games",
@@ -784,9 +816,9 @@
       "name": "C.Blair",
       "categories": {
         "receiving": {
-          "recordedGames": 6,
-          "averageYards": 8.5,
-          "standardDeviation": 11.31,
+          "recordedGames": 7,
+          "averageYards": 9.14,
+          "standardDeviation": 10.46,
           "lowestYards": 0.0,
           "highestYards": 26.0,
           "probabilityStatus": "Requires model validation",
@@ -832,9 +864,9 @@
       "name": "C.Woerner",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
+          "recordedGames": 9,
           "averageYards": 6.0,
-          "standardDeviation": 6.41,
+          "standardDeviation": 6.0,
           "lowestYards": 0.0,
           "highestYards": 15.0,
           "probabilityStatus": "Requires model validation",
@@ -866,10 +898,10 @@
       "name": "D.London",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 86.38,
-          "standardDeviation": 47.66,
-          "lowestYards": 8.0,
+          "recordedGames": 14,
+          "averageYards": 80.21,
+          "standardDeviation": 51.28,
+          "lowestYards": 0.0,
           "highestYards": 194.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -900,9 +932,9 @@
       "name": "J.Dotson",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 38.45,
-          "standardDeviation": 33.28,
+          "recordedGames": 12,
+          "averageYards": 41.92,
+          "standardDeviation": 33.92,
           "lowestYards": 6.0,
           "highestYards": 95.0,
           "probabilityStatus": "Requires model validation",
@@ -989,12 +1021,12 @@
       "name": "K.Herbert",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 12.0,
-          "standardDeviation": 11.66,
+          "recordedGames": 6,
+          "averageYards": 13.17,
+          "standardDeviation": 10.82,
           "lowestYards": 2.0,
           "highestYards": 29.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
@@ -1023,9 +1055,9 @@
       "name": "K.Pitts",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 27.77,
-          "standardDeviation": 19.21,
+          "recordedGames": 14,
+          "averageYards": 29.86,
+          "standardDeviation": 20.04,
           "lowestYards": 0.0,
           "highestYards": 60.0,
           "probabilityStatus": "Requires model validation",
@@ -1119,11 +1151,11 @@
       "name": "Z.Branch",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 12.5,
-          "standardDeviation": 4.81,
+          "recordedGames": 9,
+          "averageYards": 20.11,
+          "standardDeviation": 23.27,
           "lowestYards": 7.0,
-          "highestYards": 22.0,
+          "highestYards": 81.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
@@ -1185,27 +1217,27 @@
       "name": "D.Henry",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 8.75,
-          "standardDeviation": 7.57,
+          "recordedGames": 13,
+          "averageYards": 8.38,
+          "standardDeviation": 7.37,
           "lowestYards": 0.0,
           "highestYards": 19.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 69.38,
-          "standardDeviation": 34.61,
+          "recordedGames": 14,
+          "averageYards": 67.29,
+          "standardDeviation": 34.17,
           "lowestYards": 10.0,
           "highestYards": 144.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 12,
-          "averageYards": 79.17,
-          "standardDeviation": 40.32,
+          "recordedGames": 13,
+          "averageYards": 76.46,
+          "standardDeviation": 39.82,
           "lowestYards": 20.0,
           "highestYards": 163.0,
           "probabilityStatus": "Requires model validation",
@@ -1301,10 +1333,10 @@
       "name": "J.Brissett",
       "categories": {
         "passing": {
-          "recordedGames": 4,
-          "averageYards": 292.5,
-          "standardDeviation": 38.13,
-          "lowestYards": 251.0,
+          "recordedGames": 5,
+          "averageYards": 270.2,
+          "standardDeviation": 59.81,
+          "lowestYards": 181.0,
           "highestYards": 340.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -1317,9 +1349,9 @@
       "name": "J.Brissett",
       "categories": {
         "rushing": {
-          "recordedGames": 4,
-          "averageYards": 1.75,
-          "standardDeviation": 5.56,
+          "recordedGames": 5,
+          "averageYards": 1.6,
+          "standardDeviation": 4.83,
           "lowestYards": -6.0,
           "highestYards": 7.0,
           "probabilityStatus": "Insufficient verified games",
@@ -1381,27 +1413,27 @@
       "name": "J.Hill",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 17.58,
-          "standardDeviation": 9.22,
+          "recordedGames": 13,
+          "averageYards": 19.23,
+          "standardDeviation": 10.64,
           "lowestYards": 5.0,
-          "highestYards": 34.0,
+          "highestYards": 39.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 12,
-          "averageYards": 36.5,
-          "standardDeviation": 32.77,
+          "recordedGames": 13,
+          "averageYards": 36.08,
+          "standardDeviation": 31.41,
           "lowestYards": 3.0,
           "highestYards": 85.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 11,
-          "averageYards": 55.18,
-          "standardDeviation": 31.28,
+          "recordedGames": 12,
+          "averageYards": 56.42,
+          "standardDeviation": 30.13,
           "lowestYards": 18.0,
           "highestYards": 99.0,
           "probabilityStatus": "Requires model validation",
@@ -1415,9 +1447,9 @@
       "name": "J.Lane",
       "categories": {
         "receiving": {
-          "recordedGames": 6,
-          "averageYards": 38.33,
-          "standardDeviation": 27.64,
+          "recordedGames": 7,
+          "averageYards": 41.86,
+          "standardDeviation": 26.9,
           "lowestYards": 11.0,
           "highestYards": 80.0,
           "probabilityStatus": "Requires model validation",
@@ -1479,9 +1511,9 @@
       "name": "M.Andrews",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 28.62,
-          "standardDeviation": 20.47,
+          "recordedGames": 14,
+          "averageYards": 28.21,
+          "standardDeviation": 19.73,
           "lowestYards": 4.0,
           "highestYards": 82.0,
           "probabilityStatus": "Requires model validation",
@@ -1513,9 +1545,9 @@
       "name": "M.Hibner",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 21.38,
-          "standardDeviation": 16.67,
+          "recordedGames": 9,
+          "averageYards": 19.89,
+          "standardDeviation": 16.22,
           "lowestYards": 0.0,
           "highestYards": 47.0,
           "probabilityStatus": "Requires model validation",
@@ -1545,9 +1577,9 @@
       "name": "R.Bateman",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 33.58,
-          "standardDeviation": 29.23,
+          "recordedGames": 13,
+          "averageYards": 31.0,
+          "standardDeviation": 29.5,
           "lowestYards": 0.0,
           "highestYards": 88.0,
           "probabilityStatus": "Requires model validation",
@@ -1609,9 +1641,9 @@
       "name": "Z.Flowers",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 83.25,
-          "standardDeviation": 46.79,
+          "recordedGames": 13,
+          "averageYards": 80.23,
+          "standardDeviation": 46.1,
           "lowestYards": 0.0,
           "highestYards": 150.0,
           "probabilityStatus": "Requires model validation",
@@ -2132,9 +2164,9 @@
       "name": "B.Tremayne",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 16.5,
-          "standardDeviation": 29.01,
+          "recordedGames": 9,
+          "averageYards": 15.33,
+          "standardDeviation": 27.36,
           "lowestYards": 0.0,
           "highestYards": 83.0,
           "probabilityStatus": "Requires model validation",
@@ -2148,9 +2180,9 @@
       "name": "B.Young",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 270.92,
-          "standardDeviation": 54.86,
+          "recordedGames": 14,
+          "averageYards": 275.86,
+          "standardDeviation": 55.84,
           "lowestYards": 163.0,
           "highestYards": 361.0,
           "probabilityStatus": "Requires model validation",
@@ -2164,9 +2196,9 @@
       "name": "B.Young",
       "categories": {
         "rushing": {
-          "recordedGames": 9,
-          "averageYards": 4.78,
-          "standardDeviation": 5.47,
+          "recordedGames": 10,
+          "averageYards": 5.2,
+          "standardDeviation": 5.33,
           "lowestYards": -3.0,
           "highestYards": 13.0,
           "probabilityStatus": "Requires model validation",
@@ -2180,27 +2212,27 @@
       "name": "C.Hubbard",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 27.58,
-          "standardDeviation": 20.75,
+          "recordedGames": 13,
+          "averageYards": 26.23,
+          "standardDeviation": 20.46,
           "lowestYards": 1.0,
           "highestYards": 80.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 96.46,
-          "standardDeviation": 49.24,
+          "recordedGames": 14,
+          "averageYards": 96.71,
+          "standardDeviation": 47.31,
           "lowestYards": 33.0,
           "highestYards": 198.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 12,
-          "averageYards": 122.08,
-          "standardDeviation": 50.13,
+          "recordedGames": 13,
+          "averageYards": 121.15,
+          "standardDeviation": 48.11,
           "lowestYards": 60.0,
           "highestYards": 220.0,
           "probabilityStatus": "Requires model validation",
@@ -2255,11 +2287,11 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 4,
-          "averageYards": 17.25,
-          "standardDeviation": 12.95,
+          "recordedGames": 5,
+          "averageYards": 22.8,
+          "standardDeviation": 16.72,
           "lowestYards": 4.0,
-          "highestYards": 35.0,
+          "highestYards": 45.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
@@ -2280,9 +2312,9 @@
       "name": "J.Coker",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 58.42,
-          "standardDeviation": 53.07,
+          "recordedGames": 13,
+          "averageYards": 55.31,
+          "standardDeviation": 52.03,
           "lowestYards": 0.0,
           "highestYards": 162.0,
           "probabilityStatus": "Requires model validation",
@@ -2314,11 +2346,11 @@
       "name": "J.Metchie",
       "categories": {
         "receiving": {
-          "recordedGames": 10,
-          "averageYards": 19.0,
-          "standardDeviation": 12.28,
+          "recordedGames": 11,
+          "averageYards": 24.82,
+          "standardDeviation": 22.54,
           "lowestYards": 4.0,
-          "highestYards": 40.0,
+          "highestYards": 83.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
@@ -2378,9 +2410,9 @@
       "name": "K.Pickett",
       "categories": {
         "passing": {
-          "recordedGames": 2,
-          "averageYards": 23.5,
-          "standardDeviation": 33.23,
+          "recordedGames": 3,
+          "averageYards": 21.33,
+          "standardDeviation": 23.8,
           "lowestYards": 0.0,
           "highestYards": 47.0,
           "probabilityStatus": "Insufficient verified games",
@@ -2394,9 +2426,9 @@
       "name": "K.Pickett",
       "categories": {
         "rushing": {
-          "recordedGames": 3,
-          "averageYards": 11.67,
-          "standardDeviation": 14.29,
+          "recordedGames": 4,
+          "averageYards": 8.25,
+          "standardDeviation": 13.52,
           "lowestYards": -4.0,
           "highestYards": 24.0,
           "probabilityStatus": "Insufficient verified games",
@@ -2410,9 +2442,9 @@
       "name": "M.Evans",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 18.92,
-          "standardDeviation": 14.34,
+          "recordedGames": 14,
+          "averageYards": 18.93,
+          "standardDeviation": 13.78,
           "lowestYards": 0.0,
           "highestYards": 44.0,
           "probabilityStatus": "Requires model validation",
@@ -2453,9 +2485,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 7,
-          "averageYards": 6.0,
-          "standardDeviation": 10.91,
+          "recordedGames": 8,
+          "averageYards": 5.38,
+          "standardDeviation": 10.25,
           "lowestYards": -3.0,
           "highestYards": 29.0,
           "probabilityStatus": "Requires model validation",
@@ -2478,9 +2510,9 @@
       "name": "T.McMillan",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 74.85,
-          "standardDeviation": 42.55,
+          "recordedGames": 14,
+          "averageYards": 81.71,
+          "standardDeviation": 48.28,
           "lowestYards": 17.0,
           "highestYards": 192.0,
           "probabilityStatus": "Requires model validation",
@@ -2494,9 +2526,9 @@
       "name": "T.Tremble",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 29.0,
-          "standardDeviation": 23.22,
+          "recordedGames": 14,
+          "averageYards": 30.5,
+          "standardDeviation": 23.01,
           "lowestYards": 4.0,
           "highestYards": 87.0,
           "probabilityStatus": "Requires model validation",
@@ -3006,9 +3038,9 @@
       "name": "A.Iosivas",
       "categories": {
         "receiving": {
-          "recordedGames": 4,
-          "averageYards": 28.75,
-          "standardDeviation": 22.46,
+          "recordedGames": 5,
+          "averageYards": 25.4,
+          "standardDeviation": 20.84,
           "lowestYards": 7.0,
           "highestYards": 51.0,
           "probabilityStatus": "Insufficient verified games",
@@ -3022,27 +3054,27 @@
       "name": "C.Brown",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 26.62,
-          "standardDeviation": 18.98,
+          "recordedGames": 14,
+          "averageYards": 24.93,
+          "standardDeviation": 19.3,
           "lowestYards": 2.0,
           "highestYards": 71.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 44.62,
-          "standardDeviation": 23.4,
+          "recordedGames": 14,
+          "averageYards": 47.71,
+          "standardDeviation": 25.3,
           "lowestYards": 6.0,
-          "highestYards": 80.0,
+          "highestYards": 88.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 13,
-          "averageYards": 71.23,
-          "standardDeviation": 22.57,
+          "recordedGames": 14,
+          "averageYards": 72.64,
+          "standardDeviation": 22.32,
           "lowestYards": 30.0,
           "highestYards": 110.0,
           "probabilityStatus": "Requires model validation",
@@ -3056,12 +3088,30 @@
       "name": "C.Young",
       "categories": {
         "receiving": {
-          "recordedGames": 6,
-          "averageYards": 6.33,
-          "standardDeviation": 8.48,
+          "recordedGames": 7,
+          "averageYards": 7.0,
+          "standardDeviation": 7.94,
           "lowestYards": 1.0,
           "highestYards": 23.0,
           "probabilityStatus": "Requires model validation",
+          "projectedProbability": null
+        },
+        "rushing": {
+          "recordedGames": 1,
+          "averageYards": 11.0,
+          "standardDeviation": null,
+          "lowestYards": 11.0,
+          "highestYards": 11.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
+        "combinedRushingReceiving": {
+          "recordedGames": 1,
+          "averageYards": 22.0,
+          "standardDeviation": null,
+          "lowestYards": 22.0,
+          "highestYards": 22.0,
+          "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
       }
@@ -3072,9 +3122,9 @@
       "name": "D.Meyers",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 22.58,
-          "standardDeviation": 23.45,
+          "recordedGames": 13,
+          "averageYards": 21.69,
+          "standardDeviation": 22.68,
           "lowestYards": 0.0,
           "highestYards": 82.0,
           "probabilityStatus": "Requires model validation",
@@ -3106,9 +3156,9 @@
       "name": "D.Sample",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 12.0,
-          "standardDeviation": 9.29,
+          "recordedGames": 9,
+          "averageYards": 11.11,
+          "standardDeviation": 9.09,
           "lowestYards": 0.0,
           "highestYards": 24.0,
           "probabilityStatus": "Requires model validation",
@@ -3138,9 +3188,9 @@
       "name": "J.Burrow",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 289.15,
-          "standardDeviation": 95.43,
+          "recordedGames": 14,
+          "averageYards": 286.86,
+          "standardDeviation": 92.09,
           "lowestYards": 141.0,
           "highestYards": 462.0,
           "probabilityStatus": "Requires model validation",
@@ -3154,9 +3204,9 @@
       "name": "J.Burrow",
       "categories": {
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 10.69,
-          "standardDeviation": 10.01,
+          "recordedGames": 14,
+          "averageYards": 9.86,
+          "standardDeviation": 10.11,
           "lowestYards": -1.0,
           "highestYards": 35.0,
           "probabilityStatus": "Requires model validation",
@@ -3170,9 +3220,9 @@
       "name": "J.Chase",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 90.46,
-          "standardDeviation": 67.04,
+          "recordedGames": 14,
+          "averageYards": 92.64,
+          "standardDeviation": 64.92,
           "lowestYards": 12.0,
           "highestYards": 231.0,
           "probabilityStatus": "Requires model validation",
@@ -3186,10 +3236,10 @@
       "name": "J.Endries",
       "categories": {
         "receiving": {
-          "recordedGames": 7,
-          "averageYards": 15.0,
-          "standardDeviation": 17.24,
-          "lowestYards": 1.0,
+          "recordedGames": 8,
+          "averageYards": 13.12,
+          "standardDeviation": 16.82,
+          "lowestYards": 0.0,
           "highestYards": 45.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -3202,11 +3252,27 @@
       "name": "J.Flacco",
       "categories": {
         "passing": {
-          "recordedGames": 1,
-          "averageYards": 23.0,
-          "standardDeviation": null,
-          "lowestYards": 23.0,
+          "recordedGames": 2,
+          "averageYards": 17.5,
+          "standardDeviation": 7.78,
+          "lowestYards": 12.0,
           "highestYards": 23.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        }
+      }
+    },
+    {
+      "team": "CIN",
+      "playerId": "00-0026158",
+      "name": "J.Flacco",
+      "categories": {
+        "rushing": {
+          "recordedGames": 1,
+          "averageYards": 0.0,
+          "standardDeviation": null,
+          "lowestYards": 0.0,
+          "highestYards": 0.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -3218,10 +3284,10 @@
       "name": "M.Gesicki",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 33.33,
-          "standardDeviation": 29.33,
-          "lowestYards": 4.0,
+          "recordedGames": 13,
+          "averageYards": 30.77,
+          "standardDeviation": 29.57,
+          "lowestYards": 0.0,
           "highestYards": 78.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -3250,27 +3316,27 @@
       "name": "S.Perine",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 19.22,
-          "standardDeviation": 21.66,
+          "recordedGames": 10,
+          "averageYards": 18.4,
+          "standardDeviation": 20.58,
           "lowestYards": 0.0,
           "highestYards": 71.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 24.15,
-          "standardDeviation": 20.94,
-          "lowestYards": 6.0,
+          "recordedGames": 14,
+          "averageYards": 22.79,
+          "standardDeviation": 20.76,
+          "lowestYards": 5.0,
           "highestYards": 68.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 9,
-          "averageYards": 38.56,
-          "standardDeviation": 30.96,
+          "recordedGames": 10,
+          "averageYards": 36.3,
+          "standardDeviation": 30.04,
           "lowestYards": 7.0,
           "highestYards": 97.0,
           "probabilityStatus": "Requires model validation",
@@ -3284,10 +3350,10 @@
       "name": "T.Brooks",
       "categories": {
         "rushing": {
-          "recordedGames": 3,
-          "averageYards": 12.0,
-          "standardDeviation": 6.0,
-          "lowestYards": 6.0,
+          "recordedGames": 4,
+          "averageYards": 9.75,
+          "standardDeviation": 6.65,
+          "lowestYards": 3.0,
           "highestYards": 18.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -3300,9 +3366,9 @@
       "name": "T.Higgins",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 83.0,
-          "standardDeviation": 50.23,
+          "recordedGames": 12,
+          "averageYards": 84.08,
+          "standardDeviation": 48.04,
           "lowestYards": 22.0,
           "highestYards": 157.0,
           "probabilityStatus": "Requires model validation",
@@ -3396,9 +3462,9 @@
       "name": "D.Boston",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 46.17,
-          "standardDeviation": 32.1,
+          "recordedGames": 13,
+          "averageYards": 43.85,
+          "standardDeviation": 31.85,
           "lowestYards": 12.0,
           "highestYards": 98.0,
           "probabilityStatus": "Requires model validation",
@@ -3412,27 +3478,27 @@
       "name": "D.Sampson",
       "categories": {
         "receiving": {
-          "recordedGames": 7,
-          "averageYards": 33.43,
-          "standardDeviation": 19.61,
+          "recordedGames": 8,
+          "averageYards": 31.0,
+          "standardDeviation": 19.41,
           "lowestYards": 6.0,
           "highestYards": 62.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 7,
-          "averageYards": 22.86,
-          "standardDeviation": 16.66,
+          "recordedGames": 8,
+          "averageYards": 26.0,
+          "standardDeviation": 17.8,
           "lowestYards": 6.0,
-          "highestYards": 45.0,
+          "highestYards": 48.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 7,
-          "averageYards": 56.29,
-          "standardDeviation": 26.8,
+          "recordedGames": 8,
+          "averageYards": 57.0,
+          "standardDeviation": 24.89,
           "lowestYards": 31.0,
           "highestYards": 101.0,
           "probabilityStatus": "Requires model validation",
@@ -3478,9 +3544,9 @@
       "name": "H.Fannin",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 54.0,
-          "standardDeviation": 40.17,
+          "recordedGames": 14,
+          "averageYards": 58.29,
+          "standardDeviation": 41.8,
           "lowestYards": 4.0,
           "highestYards": 154.0,
           "probabilityStatus": "Requires model validation",
@@ -3528,9 +3594,9 @@
       "name": "J.Jeudy",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 31.58,
-          "standardDeviation": 26.42,
+          "recordedGames": 13,
+          "averageYards": 30.23,
+          "standardDeviation": 25.76,
           "lowestYards": 0.0,
           "highestYards": 74.0,
           "probabilityStatus": "Requires model validation",
@@ -3578,9 +3644,9 @@
       "name": "K.Concepcion",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 52.54,
-          "standardDeviation": 35.52,
+          "recordedGames": 14,
+          "averageYards": 51.36,
+          "standardDeviation": 34.41,
           "lowestYards": 5.0,
           "highestYards": 129.0,
           "probabilityStatus": "Requires model validation",
@@ -3696,30 +3762,30 @@
       "name": "R.Sanders",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 14.8,
-          "standardDeviation": 14.01,
+          "recordedGames": 6,
+          "averageYards": 14.67,
+          "standardDeviation": 12.53,
           "lowestYards": 1.0,
           "highestYards": 34.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 7,
-          "averageYards": 23.29,
-          "standardDeviation": 37.31,
+          "recordedGames": 8,
+          "averageYards": 23.88,
+          "standardDeviation": 34.59,
           "lowestYards": 1.0,
           "highestYards": 107.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 5,
-          "averageYards": 23.4,
-          "standardDeviation": 16.47,
+          "recordedGames": 6,
+          "averageYards": 26.5,
+          "standardDeviation": 16.57,
           "lowestYards": 11.0,
           "highestYards": 51.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -3730,9 +3796,9 @@
       "name": "S.Sanders",
       "categories": {
         "passing": {
-          "recordedGames": 6,
-          "averageYards": 123.83,
-          "standardDeviation": 137.92,
+          "recordedGames": 7,
+          "averageYards": 135.86,
+          "standardDeviation": 129.86,
           "lowestYards": 0.0,
           "highestYards": 297.0,
           "probabilityStatus": "Requires model validation",
@@ -3746,10 +3812,10 @@
       "name": "S.Sanders",
       "categories": {
         "rushing": {
-          "recordedGames": 3,
-          "averageYards": 42.0,
-          "standardDeviation": 28.69,
-          "lowestYards": 23.0,
+          "recordedGames": 4,
+          "averageYards": 37.0,
+          "standardDeviation": 25.47,
+          "lowestYards": 22.0,
           "highestYards": 75.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -3778,9 +3844,9 @@
       "name": "B.Spann-Ford",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 16.75,
-          "standardDeviation": 11.47,
+          "recordedGames": 13,
+          "averageYards": 17.38,
+          "standardDeviation": 11.22,
           "lowestYards": 0.0,
           "highestYards": 35.0,
           "probabilityStatus": "Requires model validation",
@@ -3828,9 +3894,9 @@
       "name": "C.Lamb",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 103.15,
-          "standardDeviation": 55.9,
+          "recordedGames": 14,
+          "averageYards": 97.29,
+          "standardDeviation": 58.02,
           "lowestYards": 9.0,
           "highestYards": 195.0,
           "probabilityStatus": "Requires model validation",
@@ -3862,9 +3928,9 @@
       "name": "D.Prescott",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 271.77,
-          "standardDeviation": 60.22,
+          "recordedGames": 14,
+          "averageYards": 265.29,
+          "standardDeviation": 62.74,
           "lowestYards": 175.0,
           "highestYards": 343.0,
           "probabilityStatus": "Requires model validation",
@@ -3878,11 +3944,11 @@
       "name": "D.Prescott",
       "categories": {
         "rushing": {
-          "recordedGames": 12,
-          "averageYards": 13.17,
-          "standardDeviation": 7.67,
+          "recordedGames": 13,
+          "averageYards": 15.85,
+          "standardDeviation": 12.14,
           "lowestYards": 1.0,
-          "highestYards": 26.0,
+          "highestYards": 48.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
@@ -3910,9 +3976,9 @@
       "name": "G.Pickens",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 72.5,
-          "standardDeviation": 38.0,
+          "recordedGames": 13,
+          "averageYards": 73.85,
+          "standardDeviation": 36.71,
           "lowestYards": 23.0,
           "highestYards": 145.0,
           "probabilityStatus": "Requires model validation",
@@ -4021,10 +4087,10 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 2,
-          "averageYards": 26.5,
-          "standardDeviation": 7.78,
-          "lowestYards": 21.0,
+          "recordedGames": 3,
+          "averageYards": 17.67,
+          "standardDeviation": 16.26,
+          "lowestYards": 0.0,
           "highestYards": 32.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -4110,27 +4176,27 @@
       "name": "J.Williams",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 15.92,
-          "standardDeviation": 9.34,
+          "recordedGames": 13,
+          "averageYards": 15.69,
+          "standardDeviation": 8.98,
           "lowestYards": 1.0,
           "highestYards": 31.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 68.62,
-          "standardDeviation": 36.03,
+          "recordedGames": 14,
+          "averageYards": 68.36,
+          "standardDeviation": 34.63,
           "lowestYards": 30.0,
           "highestYards": 155.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 12,
-          "averageYards": 77.33,
-          "standardDeviation": 27.64,
+          "recordedGames": 13,
+          "averageYards": 77.38,
+          "standardDeviation": 26.46,
           "lowestYards": 46.0,
           "highestYards": 124.0,
           "probabilityStatus": "Requires model validation",
@@ -4169,12 +4235,12 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 5,
-          "averageYards": 14.0,
-          "standardDeviation": 15.52,
+          "recordedGames": 6,
+          "averageYards": 12.0,
+          "standardDeviation": 14.72,
           "lowestYards": 1.0,
           "highestYards": 41.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
@@ -4210,9 +4276,9 @@
       "name": "R.Flournoy",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 42.5,
-          "standardDeviation": 23.92,
+          "recordedGames": 13,
+          "averageYards": 41.69,
+          "standardDeviation": 23.09,
           "lowestYards": 11.0,
           "highestYards": 90.0,
           "probabilityStatus": "Requires model validation",
@@ -4303,11 +4369,11 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 4,
-          "averageYards": 3.25,
-          "standardDeviation": 0.5,
+          "recordedGames": 5,
+          "averageYards": 3.8,
+          "standardDeviation": 1.3,
           "lowestYards": 3.0,
-          "highestYards": 4.0,
+          "highestYards": 6.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -4319,11 +4385,11 @@
       "name": "A.Trautman",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 11.33,
-          "standardDeviation": 12.25,
+          "recordedGames": 10,
+          "averageYards": 15.5,
+          "standardDeviation": 17.52,
           "lowestYards": 0.0,
-          "highestYards": 30.0,
+          "highestYards": 53.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
@@ -4335,11 +4401,11 @@
       "name": "B.Nix",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 207.38,
-          "standardDeviation": 62.62,
+          "recordedGames": 14,
+          "averageYards": 215.86,
+          "standardDeviation": 68.0,
           "lowestYards": 107.0,
-          "highestYards": 314.0,
+          "highestYards": 326.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
@@ -4351,10 +4417,10 @@
       "name": "B.Nix",
       "categories": {
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 10.38,
-          "standardDeviation": 19.04,
-          "lowestYards": 1.0,
+          "recordedGames": 14,
+          "averageYards": 9.64,
+          "standardDeviation": 18.5,
+          "lowestYards": 0.0,
           "highestYards": 73.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -4383,9 +4449,9 @@
       "name": "C.Sutton",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 23.75,
-          "standardDeviation": 18.82,
+          "recordedGames": 13,
+          "averageYards": 23.92,
+          "standardDeviation": 18.03,
           "lowestYards": 0.0,
           "highestYards": 53.0,
           "probabilityStatus": "Requires model validation",
@@ -4399,9 +4465,9 @@
       "name": "E.Engram",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 22.5,
-          "standardDeviation": 24.48,
+          "recordedGames": 13,
+          "averageYards": 23.08,
+          "standardDeviation": 23.53,
           "lowestYards": 0.0,
           "highestYards": 74.0,
           "probabilityStatus": "Requires model validation",
@@ -4424,27 +4490,27 @@
       "name": "J.Coleman",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 24.38,
-          "standardDeviation": 21.42,
+          "recordedGames": 9,
+          "averageYards": 25.44,
+          "standardDeviation": 20.29,
           "lowestYards": 0.0,
           "highestYards": 63.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 8,
-          "averageYards": 57.12,
-          "standardDeviation": 28.98,
+          "recordedGames": 9,
+          "averageYards": 56.11,
+          "standardDeviation": 27.28,
           "lowestYards": 26.0,
           "highestYards": 111.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 8,
-          "averageYards": 81.5,
-          "standardDeviation": 28.14,
+          "recordedGames": 9,
+          "averageYards": 81.56,
+          "standardDeviation": 26.32,
           "lowestYards": 39.0,
           "highestYards": 129.0,
           "probabilityStatus": "Requires model validation",
@@ -4524,9 +4590,9 @@
       "name": "J.Waddle",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 42.46,
-          "standardDeviation": 34.03,
+          "recordedGames": 14,
+          "averageYards": 40.43,
+          "standardDeviation": 33.57,
           "lowestYards": 2.0,
           "highestYards": 138.0,
           "probabilityStatus": "Requires model validation",
@@ -4642,9 +4708,9 @@
       "name": "P.Bryant",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 50.78,
-          "standardDeviation": 31.81,
+          "recordedGames": 10,
+          "averageYards": 54.1,
+          "standardDeviation": 31.78,
           "lowestYards": 0.0,
           "highestYards": 115.0,
           "probabilityStatus": "Requires model validation",
@@ -4676,27 +4742,27 @@
       "name": "R.Harvey",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 41.5,
-          "standardDeviation": 22.96,
+          "recordedGames": 9,
+          "averageYards": 41.22,
+          "standardDeviation": 21.49,
           "lowestYards": 0.0,
           "highestYards": 68.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 8,
-          "averageYards": 14.88,
-          "standardDeviation": 7.92,
+          "recordedGames": 9,
+          "averageYards": 15.22,
+          "standardDeviation": 7.48,
           "lowestYards": 6.0,
           "highestYards": 25.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 8,
-          "averageYards": 56.38,
-          "standardDeviation": 26.23,
+          "recordedGames": 9,
+          "averageYards": 56.44,
+          "standardDeviation": 24.54,
           "lowestYards": 7.0,
           "highestYards": 93.0,
           "probabilityStatus": "Requires model validation",
@@ -4744,11 +4810,11 @@
       "name": "T.Franklin",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 12.67,
-          "standardDeviation": 13.62,
+          "recordedGames": 13,
+          "averageYards": 15.23,
+          "standardDeviation": 15.99,
           "lowestYards": 0.0,
-          "highestYards": 37.0,
+          "highestYards": 46.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
@@ -4778,9 +4844,9 @@
       "name": "A.St. Brown",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 83.92,
-          "standardDeviation": 42.07,
+          "recordedGames": 14,
+          "averageYards": 80.36,
+          "standardDeviation": 42.56,
           "lowestYards": 19.0,
           "highestYards": 153.0,
           "probabilityStatus": "Requires model validation",
@@ -4878,9 +4944,9 @@
       "name": "I.TeSlaa",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 22.08,
-          "standardDeviation": 30.44,
+          "recordedGames": 13,
+          "averageYards": 21.0,
+          "standardDeviation": 29.41,
           "lowestYards": 0.0,
           "highestYards": 95.0,
           "probabilityStatus": "Requires model validation",
@@ -4942,27 +5008,27 @@
       "name": "J.Gibbs",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 44.0,
-          "standardDeviation": 30.8,
+          "recordedGames": 13,
+          "averageYards": 42.08,
+          "standardDeviation": 30.29,
           "lowestYards": 0.0,
           "highestYards": 99.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 12,
-          "averageYards": 111.42,
-          "standardDeviation": 53.37,
+          "recordedGames": 13,
+          "averageYards": 113.08,
+          "standardDeviation": 51.44,
           "lowestYards": 34.0,
           "highestYards": 205.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 12,
-          "averageYards": 155.42,
-          "standardDeviation": 60.37,
+          "recordedGames": 13,
+          "averageYards": 155.15,
+          "standardDeviation": 57.81,
           "lowestYards": 68.0,
           "highestYards": 252.0,
           "probabilityStatus": "Requires model validation",
@@ -4976,10 +5042,10 @@
       "name": "J.Goff",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 274.85,
-          "standardDeviation": 64.9,
-          "lowestYards": 170.0,
+          "recordedGames": 14,
+          "averageYards": 267.14,
+          "standardDeviation": 68.7,
+          "lowestYards": 167.0,
           "highestYards": 412.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -4992,9 +5058,9 @@
       "name": "J.Goff",
       "categories": {
         "rushing": {
-          "recordedGames": 12,
-          "averageYards": 4.92,
-          "standardDeviation": 4.21,
+          "recordedGames": 13,
+          "averageYards": 4.46,
+          "standardDeviation": 4.35,
           "lowestYards": -1.0,
           "highestYards": 12.0,
           "probabilityStatus": "Requires model validation",
@@ -5033,9 +5099,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 2,
-          "averageYards": 5.0,
-          "standardDeviation": 5.66,
+          "recordedGames": 3,
+          "averageYards": 4.33,
+          "standardDeviation": 4.16,
           "lowestYards": 1.0,
           "highestYards": 9.0,
           "probabilityStatus": "Insufficient verified games",
@@ -5058,9 +5124,9 @@
       "name": "J.Williams",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 63.85,
-          "standardDeviation": 31.77,
+          "recordedGames": 14,
+          "averageYards": 64.86,
+          "standardDeviation": 30.76,
           "lowestYards": 28.0,
           "highestYards": 132.0,
           "probabilityStatus": "Requires model validation",
@@ -5108,10 +5174,10 @@
       "name": "S.LaPorta",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 44.0,
-          "standardDeviation": 23.03,
-          "lowestYards": 16.0,
+          "recordedGames": 14,
+          "averageYards": 41.79,
+          "standardDeviation": 23.62,
+          "lowestYards": 13.0,
           "highestYards": 88.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -5176,9 +5242,9 @@
       "name": "T.Conklin",
       "categories": {
         "receiving": {
-          "recordedGames": 6,
-          "averageYards": 8.17,
-          "standardDeviation": 6.18,
+          "recordedGames": 7,
+          "averageYards": 9.14,
+          "standardDeviation": 6.2,
           "lowestYards": 0.0,
           "highestYards": 18.0,
           "probabilityStatus": "Requires model validation",
@@ -5208,9 +5274,9 @@
       "name": "B.Melton",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 8.62,
-          "standardDeviation": 8.83,
+          "recordedGames": 9,
+          "averageYards": 8.22,
+          "standardDeviation": 8.35,
           "lowestYards": 0.0,
           "highestYards": 20.0,
           "probabilityStatus": "Requires model validation",
@@ -5242,29 +5308,29 @@
       "name": "C.Brooks",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 10.75,
-          "standardDeviation": 10.36,
+          "recordedGames": 9,
+          "averageYards": 12.78,
+          "standardDeviation": 11.44,
           "lowestYards": 0.0,
           "highestYards": 29.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 7,
-          "averageYards": 13.0,
-          "standardDeviation": 11.73,
+          "recordedGames": 8,
+          "averageYards": 14.5,
+          "standardDeviation": 11.66,
           "lowestYards": 1.0,
           "highestYards": 30.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 7,
-          "averageYards": 24.71,
-          "standardDeviation": 11.34,
+          "recordedGames": 8,
+          "averageYards": 28.38,
+          "standardDeviation": 14.74,
           "lowestYards": 3.0,
-          "highestYards": 36.0,
+          "highestYards": 54.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
@@ -5292,9 +5358,9 @@
       "name": "C.Watson",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 87.08,
-          "standardDeviation": 45.14,
+          "recordedGames": 14,
+          "averageYards": 84.86,
+          "standardDeviation": 44.16,
           "lowestYards": 37.0,
           "highestYards": 171.0,
           "probabilityStatus": "Requires model validation",
@@ -5308,29 +5374,29 @@
       "name": "J.Jacobs",
       "categories": {
         "receiving": {
-          "recordedGames": 4,
-          "averageYards": 22.75,
-          "standardDeviation": 21.7,
+          "recordedGames": 5,
+          "averageYards": 22.8,
+          "standardDeviation": 18.79,
           "lowestYards": 8.0,
           "highestYards": 55.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 5,
-          "averageYards": 45.0,
-          "standardDeviation": 28.52,
+          "recordedGames": 6,
+          "averageYards": 51.17,
+          "standardDeviation": 29.65,
           "lowestYards": 5.0,
-          "highestYards": 76.0,
-          "probabilityStatus": "Insufficient verified games",
+          "highestYards": 82.0,
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 4,
-          "averageYards": 77.75,
-          "standardDeviation": 18.39,
+          "recordedGames": 5,
+          "averageYards": 83.2,
+          "standardDeviation": 20.05,
           "lowestYards": 52.0,
-          "highestYards": 91.0,
+          "highestYards": 105.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -5342,9 +5408,9 @@
       "name": "J.Love",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 281.69,
-          "standardDeviation": 75.35,
+          "recordedGames": 14,
+          "averageYards": 276.93,
+          "standardDeviation": 74.55,
           "lowestYards": 145.0,
           "highestYards": 387.0,
           "probabilityStatus": "Requires model validation",
@@ -5358,11 +5424,11 @@
       "name": "J.Love",
       "categories": {
         "rushing": {
-          "recordedGames": 9,
-          "averageYards": 3.33,
-          "standardDeviation": 6.73,
+          "recordedGames": 10,
+          "averageYards": 7.7,
+          "standardDeviation": 15.2,
           "lowestYards": -8.0,
-          "highestYards": 13.0,
+          "highestYards": 47.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
@@ -5390,12 +5456,12 @@
       "name": "J.Smith",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 18.8,
-          "standardDeviation": 18.91,
+          "recordedGames": 6,
+          "averageYards": 17.83,
+          "standardDeviation": 17.08,
           "lowestYards": 0.0,
           "highestYards": 50.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -5422,28 +5488,28 @@
       "name": "K.Johnson",
       "categories": {
         "receiving": {
-          "recordedGames": 2,
-          "averageYards": 14.5,
-          "standardDeviation": 6.36,
-          "lowestYards": 10.0,
+          "recordedGames": 3,
+          "averageYards": 9.67,
+          "standardDeviation": 9.5,
+          "lowestYards": 0.0,
           "highestYards": 19.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 9,
-          "averageYards": 26.56,
-          "standardDeviation": 21.96,
+          "recordedGames": 10,
+          "averageYards": 24.2,
+          "standardDeviation": 22.0,
           "lowestYards": -2.0,
           "highestYards": 68.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 2,
-          "averageYards": 24.0,
-          "standardDeviation": 11.31,
-          "lowestYards": 16.0,
+          "recordedGames": 3,
+          "averageYards": 17.0,
+          "standardDeviation": 14.53,
+          "lowestYards": 3.0,
           "highestYards": 32.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -5456,29 +5522,29 @@
       "name": "M.Golden",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 86.31,
-          "standardDeviation": 41.18,
+          "recordedGames": 14,
+          "averageYards": 82.86,
+          "standardDeviation": 41.62,
           "lowestYards": 21.0,
           "highestYards": 164.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 1,
+          "recordedGames": 2,
           "averageYards": 6.0,
-          "standardDeviation": null,
+          "standardDeviation": 0.0,
           "lowestYards": 6.0,
           "highestYards": 6.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 1,
-          "averageYards": 27.0,
-          "standardDeviation": null,
+          "recordedGames": 2,
+          "averageYards": 35.5,
+          "standardDeviation": 12.02,
           "lowestYards": 27.0,
-          "highestYards": 27.0,
+          "highestYards": 44.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -5590,11 +5656,11 @@
       "name": "S.Williams",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 24.0,
-          "standardDeviation": 14.78,
+          "recordedGames": 9,
+          "averageYards": 28.22,
+          "standardDeviation": 18.75,
           "lowestYards": 3.0,
-          "highestYards": 47.0,
+          "highestYards": 62.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
@@ -5658,11 +5724,11 @@
       "name": "T.Taylor",
       "categories": {
         "passing": {
-          "recordedGames": 1,
-          "averageYards": 3.0,
-          "standardDeviation": null,
+          "recordedGames": 2,
+          "averageYards": 7.0,
+          "standardDeviation": 5.66,
           "lowestYards": 3.0,
-          "highestYards": 3.0,
+          "highestYards": 11.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -5674,11 +5740,11 @@
       "name": "T.Taylor",
       "categories": {
         "rushing": {
-          "recordedGames": 1,
-          "averageYards": -2.0,
-          "standardDeviation": null,
+          "recordedGames": 2,
+          "averageYards": -1.0,
+          "standardDeviation": 1.41,
           "lowestYards": -2.0,
-          "highestYards": -2.0,
+          "highestYards": 0.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -5690,9 +5756,9 @@
       "name": "B.Jordan",
       "categories": {
         "receiving": {
-          "recordedGames": 2,
-          "averageYards": 6.0,
-          "standardDeviation": 9.9,
+          "recordedGames": 3,
+          "averageYards": 4.0,
+          "standardDeviation": 7.81,
           "lowestYards": -1.0,
           "highestYards": 13.0,
           "probabilityStatus": "Insufficient verified games",
@@ -5740,9 +5806,9 @@
       "name": "C.Stroud",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 268.77,
-          "standardDeviation": 75.42,
+          "recordedGames": 14,
+          "averageYards": 266.36,
+          "standardDeviation": 73.03,
           "lowestYards": 153.0,
           "highestYards": 384.0,
           "probabilityStatus": "Requires model validation",
@@ -5756,9 +5822,9 @@
       "name": "C.Stroud",
       "categories": {
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 14.46,
-          "standardDeviation": 9.33,
+          "recordedGames": 14,
+          "averageYards": 14.5,
+          "standardDeviation": 8.97,
           "lowestYards": 3.0,
           "highestYards": 29.0,
           "probabilityStatus": "Requires model validation",
@@ -5872,9 +5938,9 @@
       "name": "D.Schultz",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 34.46,
-          "standardDeviation": 34.22,
+          "recordedGames": 14,
+          "averageYards": 34.57,
+          "standardDeviation": 32.88,
           "lowestYards": 5.0,
           "highestYards": 140.0,
           "probabilityStatus": "Requires model validation",
@@ -5938,28 +6004,28 @@
       "name": "J.Jordan",
       "categories": {
         "receiving": {
-          "recordedGames": 2,
-          "averageYards": 7.0,
-          "standardDeviation": 0.0,
-          "lowestYards": 7.0,
+          "recordedGames": 3,
+          "averageYards": 5.67,
+          "standardDeviation": 2.31,
+          "lowestYards": 3.0,
           "highestYards": 7.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 2,
-          "averageYards": 36.0,
-          "standardDeviation": 9.9,
-          "lowestYards": 29.0,
+          "recordedGames": 3,
+          "averageYards": 26.33,
+          "standardDeviation": 18.15,
+          "lowestYards": 7.0,
           "highestYards": 43.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 2,
-          "averageYards": 43.0,
-          "standardDeviation": 9.9,
-          "lowestYards": 36.0,
+          "recordedGames": 3,
+          "averageYards": 32.0,
+          "standardDeviation": 20.3,
+          "lowestYards": 10.0,
           "highestYards": 50.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -6086,9 +6152,9 @@
       "name": "M.Harrison",
       "categories": {
         "receiving": {
-          "recordedGames": 6,
-          "averageYards": 34.83,
-          "standardDeviation": 20.14,
+          "recordedGames": 7,
+          "averageYards": 38.14,
+          "standardDeviation": 20.37,
           "lowestYards": 6.0,
           "highestYards": 63.0,
           "probabilityStatus": "Requires model validation",
@@ -6118,9 +6184,9 @@
       "name": "N.Collins",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 66.91,
-          "standardDeviation": 34.2,
+          "recordedGames": 12,
+          "averageYards": 64.42,
+          "standardDeviation": 33.73,
           "lowestYards": 6.0,
           "highestYards": 118.0,
           "probabilityStatus": "Requires model validation",
@@ -6168,9 +6234,9 @@
       "name": "T.Dell",
       "categories": {
         "receiving": {
-          "recordedGames": 7,
-          "averageYards": 45.0,
-          "standardDeviation": 30.25,
+          "recordedGames": 8,
+          "averageYards": 47.88,
+          "standardDeviation": 29.16,
           "lowestYards": 21.0,
           "highestYards": 105.0,
           "probabilityStatus": "Requires model validation",
@@ -6218,28 +6284,28 @@
       "name": "W.Marks",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 14.75,
-          "standardDeviation": 11.38,
+          "recordedGames": 13,
+          "averageYards": 14.31,
+          "standardDeviation": 11.01,
           "lowestYards": -2.0,
           "highestYards": 35.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 12,
-          "averageYards": 40.75,
-          "standardDeviation": 21.62,
-          "lowestYards": 8.0,
+          "recordedGames": 13,
+          "averageYards": 38.15,
+          "standardDeviation": 22.72,
+          "lowestYards": 7.0,
           "highestYards": 70.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 12,
-          "averageYards": 55.5,
-          "standardDeviation": 22.65,
-          "lowestYards": 21.0,
+          "recordedGames": 13,
+          "averageYards": 52.46,
+          "standardDeviation": 24.3,
+          "lowestYards": 16.0,
           "highestYards": 85.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -6252,9 +6318,9 @@
       "name": "X.Hutchinson",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 38.38,
-          "standardDeviation": 22.66,
+          "recordedGames": 14,
+          "averageYards": 37.36,
+          "standardDeviation": 22.11,
           "lowestYards": 10.0,
           "highestYards": 83.0,
           "probabilityStatus": "Requires model validation",
@@ -6286,9 +6352,9 @@
       "name": "A.Dulin",
       "categories": {
         "receiving": {
-          "recordedGames": 7,
-          "averageYards": 21.86,
-          "standardDeviation": 20.01,
+          "recordedGames": 8,
+          "averageYards": 20.0,
+          "standardDeviation": 19.26,
           "lowestYards": 0.0,
           "highestYards": 55.0,
           "probabilityStatus": "Requires model validation",
@@ -6320,11 +6386,29 @@
       "name": "A.Gould",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 35.4,
-          "standardDeviation": 18.54,
+          "recordedGames": 6,
+          "averageYards": 33.83,
+          "standardDeviation": 17.02,
           "lowestYards": 16.0,
           "highestYards": 61.0,
+          "probabilityStatus": "Requires model validation",
+          "projectedProbability": null
+        },
+        "rushing": {
+          "recordedGames": 1,
+          "averageYards": 4.0,
+          "standardDeviation": null,
+          "lowestYards": 4.0,
+          "highestYards": 4.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
+        "combinedRushingReceiving": {
+          "recordedGames": 1,
+          "averageYards": 30.0,
+          "standardDeviation": null,
+          "lowestYards": 30.0,
+          "highestYards": 30.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -6368,9 +6452,9 @@
       "name": "A.Richardson",
       "categories": {
         "passing": {
-          "recordedGames": 4,
-          "averageYards": 104.0,
-          "standardDeviation": 115.62,
+          "recordedGames": 5,
+          "averageYards": 112.2,
+          "standardDeviation": 101.79,
           "lowestYards": 0.0,
           "highestYards": 210.0,
           "probabilityStatus": "Insufficient verified games",
@@ -6393,9 +6477,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 4,
-          "averageYards": 30.0,
-          "standardDeviation": 31.36,
+          "recordedGames": 5,
+          "averageYards": 33.2,
+          "standardDeviation": 28.08,
           "lowestYards": 2.0,
           "highestYards": 61.0,
           "probabilityStatus": "Insufficient verified games",
@@ -6434,9 +6518,9 @@
       "name": "D.Burks",
       "categories": {
         "receiving": {
-          "recordedGames": 10,
-          "averageYards": 9.0,
-          "standardDeviation": 12.87,
+          "recordedGames": 11,
+          "averageYards": 8.64,
+          "standardDeviation": 12.27,
           "lowestYards": 0.0,
           "highestYards": 41.0,
           "probabilityStatus": "Requires model validation",
@@ -6568,27 +6652,27 @@
       "name": "J.Taylor",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 24.62,
-          "standardDeviation": 16.71,
+          "recordedGames": 14,
+          "averageYards": 25.0,
+          "standardDeviation": 16.12,
           "lowestYards": 2.0,
           "highestYards": 57.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 76.92,
-          "standardDeviation": 33.9,
-          "lowestYards": 21.0,
+          "recordedGames": 14,
+          "averageYards": 72.57,
+          "standardDeviation": 36.42,
+          "lowestYards": 16.0,
           "highestYards": 133.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 13,
-          "averageYards": 101.54,
-          "standardDeviation": 42.97,
+          "recordedGames": 14,
+          "averageYards": 97.57,
+          "standardDeviation": 43.88,
           "lowestYards": 27.0,
           "highestYards": 179.0,
           "probabilityStatus": "Requires model validation",
@@ -6618,9 +6702,9 @@
       "name": "L.Treadwell",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 23.62,
-          "standardDeviation": 19.94,
+          "recordedGames": 14,
+          "averageYards": 22.79,
+          "standardDeviation": 19.41,
           "lowestYards": 0.0,
           "highestYards": 61.0,
           "probabilityStatus": "Requires model validation",
@@ -6707,9 +6791,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 10,
-          "averageYards": 29.2,
-          "standardDeviation": 22.55,
+          "recordedGames": 11,
+          "averageYards": 31.55,
+          "standardDeviation": 22.76,
           "lowestYards": 0.0,
           "highestYards": 77.0,
           "probabilityStatus": "Requires model validation",
@@ -6732,9 +6816,9 @@
       "name": "T.Warren",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 35.91,
-          "standardDeviation": 24.27,
+          "recordedGames": 12,
+          "averageYards": 38.33,
+          "standardDeviation": 24.62,
           "lowestYards": 1.0,
           "highestYards": 83.0,
           "probabilityStatus": "Requires model validation",
@@ -6816,9 +6900,9 @@
       "name": "B.Strange",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 36.58,
-          "standardDeviation": 27.92,
+          "recordedGames": 13,
+          "averageYards": 35.31,
+          "standardDeviation": 27.13,
           "lowestYards": 0.0,
           "highestYards": 95.0,
           "probabilityStatus": "Requires model validation",
@@ -6832,27 +6916,27 @@
       "name": "B.Tuten",
       "categories": {
         "receiving": {
-          "recordedGames": 10,
-          "averageYards": 22.6,
-          "standardDeviation": 18.04,
+          "recordedGames": 11,
+          "averageYards": 20.45,
+          "standardDeviation": 18.53,
           "lowestYards": -3.0,
           "highestYards": 55.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 11,
-          "averageYards": 65.55,
-          "standardDeviation": 23.27,
+          "recordedGames": 12,
+          "averageYards": 65.92,
+          "standardDeviation": 22.23,
           "lowestYards": 29.0,
           "highestYards": 104.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 10,
-          "averageYards": 91.8,
-          "standardDeviation": 29.02,
+          "recordedGames": 11,
+          "averageYards": 89.73,
+          "standardDeviation": 28.38,
           "lowestYards": 53.0,
           "highestYards": 159.0,
           "probabilityStatus": "Requires model validation",
@@ -6866,9 +6950,9 @@
       "name": "Bri.Thomas",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 15.08,
-          "standardDeviation": 14.4,
+          "recordedGames": 13,
+          "averageYards": 13.92,
+          "standardDeviation": 14.41,
           "lowestYards": 0.0,
           "highestYards": 40.0,
           "probabilityStatus": "Requires model validation",
@@ -6891,9 +6975,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 12,
-          "averageYards": 26.33,
-          "standardDeviation": 15.39,
+          "recordedGames": 13,
+          "averageYards": 25.46,
+          "standardDeviation": 15.06,
           "lowestYards": 5.0,
           "highestYards": 55.0,
           "probabilityStatus": "Requires model validation",
@@ -6932,9 +7016,9 @@
       "name": "J.Cameron",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 32.36,
-          "standardDeviation": 22.55,
+          "recordedGames": 12,
+          "averageYards": 31.75,
+          "standardDeviation": 21.61,
           "lowestYards": 0.0,
           "highestYards": 67.0,
           "probabilityStatus": "Requires model validation",
@@ -6947,12 +7031,30 @@
       "playerId": "00-0036158",
       "name": "J.Dobbins",
       "categories": {
-        "rushing": {
+        "receiving": {
           "recordedGames": 1,
-          "averageYards": 47.0,
+          "averageYards": 3.0,
           "standardDeviation": null,
+          "lowestYards": 3.0,
+          "highestYards": 3.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
+        "rushing": {
+          "recordedGames": 2,
+          "averageYards": 50.0,
+          "standardDeviation": 4.24,
           "lowestYards": 47.0,
-          "highestYards": 47.0,
+          "highestYards": 53.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
+        "combinedRushingReceiving": {
+          "recordedGames": 1,
+          "averageYards": 56.0,
+          "standardDeviation": null,
+          "lowestYards": 56.0,
+          "highestYards": 56.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -6964,10 +7066,10 @@
       "name": "J.Meyers",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 55.69,
-          "standardDeviation": 24.02,
-          "lowestYards": 24.0,
+          "recordedGames": 14,
+          "averageYards": 51.71,
+          "standardDeviation": 27.46,
+          "lowestYards": 0.0,
           "highestYards": 88.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -7032,9 +7134,9 @@
       "name": "N.Boerkircher",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 16.91,
-          "standardDeviation": 16.88,
+          "recordedGames": 12,
+          "averageYards": 15.5,
+          "standardDeviation": 16.82,
           "lowestYards": 0.0,
           "highestYards": 61.0,
           "probabilityStatus": "Requires model validation",
@@ -7064,9 +7166,9 @@
       "name": "P.Washington",
       "categories": {
         "receiving": {
-          "recordedGames": 10,
-          "averageYards": 74.8,
-          "standardDeviation": 46.37,
+          "recordedGames": 11,
+          "averageYards": 71.0,
+          "standardDeviation": 45.76,
           "lowestYards": 7.0,
           "highestYards": 152.0,
           "probabilityStatus": "Requires model validation",
@@ -7098,11 +7200,27 @@
       "name": "Q.Ewers",
       "categories": {
         "passing": {
-          "recordedGames": 1,
-          "averageYards": 8.0,
-          "standardDeviation": null,
+          "recordedGames": 2,
+          "averageYards": 44.0,
+          "standardDeviation": 50.91,
           "lowestYards": 8.0,
-          "highestYards": 8.0,
+          "highestYards": 80.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        }
+      }
+    },
+    {
+      "team": "JAX",
+      "playerId": "00-0040234",
+      "name": "Q.Ewers",
+      "categories": {
+        "rushing": {
+          "recordedGames": 1,
+          "averageYards": 7.0,
+          "standardDeviation": null,
+          "lowestYards": 7.0,
+          "highestYards": 7.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -7139,12 +7257,12 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 5,
-          "averageYards": 5.8,
-          "standardDeviation": 3.03,
+          "recordedGames": 6,
+          "averageYards": 7.5,
+          "standardDeviation": 4.97,
           "lowestYards": 3.0,
-          "highestYards": 9.0,
-          "probabilityStatus": "Insufficient verified games",
+          "highestYards": 16.0,
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
@@ -7618,27 +7736,27 @@
       "name": "B.Corum",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 13.33,
-          "standardDeviation": 14.82,
+          "recordedGames": 13,
+          "averageYards": 12.69,
+          "standardDeviation": 14.38,
           "lowestYards": 0.0,
           "highestYards": 53.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 71.62,
-          "standardDeviation": 46.84,
+          "recordedGames": 14,
+          "averageYards": 77.14,
+          "standardDeviation": 49.53,
           "lowestYards": 14.0,
           "highestYards": 184.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 12,
-          "averageYards": 86.42,
-          "standardDeviation": 50.27,
+          "recordedGames": 13,
+          "averageYards": 91.62,
+          "standardDeviation": 51.65,
           "lowestYards": 15.0,
           "highestYards": 205.0,
           "probabilityStatus": "Requires model validation",
@@ -7652,9 +7770,9 @@
       "name": "C.Daniels",
       "categories": {
         "receiving": {
-          "recordedGames": 3,
-          "averageYards": 14.0,
-          "standardDeviation": 12.17,
+          "recordedGames": 4,
+          "averageYards": 13.5,
+          "standardDeviation": 9.98,
           "lowestYards": 0.0,
           "highestYards": 22.0,
           "probabilityStatus": "Insufficient verified games",
@@ -7668,11 +7786,11 @@
       "name": "C.Parkinson",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 18.0,
-          "standardDeviation": 17.18,
+          "recordedGames": 12,
+          "averageYards": 22.42,
+          "standardDeviation": 22.42,
           "lowestYards": -1.0,
-          "highestYards": 48.0,
+          "highestYards": 71.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
@@ -7741,12 +7859,30 @@
       "name": "K.Mumpfield",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 32.67,
-          "standardDeviation": 32.34,
+          "recordedGames": 13,
+          "averageYards": 33.62,
+          "standardDeviation": 31.15,
           "lowestYards": 0.0,
           "highestYards": 93.0,
           "probabilityStatus": "Requires model validation",
+          "projectedProbability": null
+        },
+        "rushing": {
+          "recordedGames": 1,
+          "averageYards": 4.0,
+          "standardDeviation": null,
+          "lowestYards": 4.0,
+          "highestYards": 4.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
+        "combinedRushingReceiving": {
+          "recordedGames": 1,
+          "averageYards": 49.0,
+          "standardDeviation": null,
+          "lowestYards": 49.0,
+          "highestYards": 49.0,
+          "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
       }
@@ -7757,27 +7893,27 @@
       "name": "K.Williams",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 23.92,
-          "standardDeviation": 22.27,
+          "recordedGames": 13,
+          "averageYards": 23.23,
+          "standardDeviation": 21.46,
           "lowestYards": 1.0,
           "highestYards": 70.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 54.69,
-          "standardDeviation": 25.97,
+          "recordedGames": 14,
+          "averageYards": 53.21,
+          "standardDeviation": 25.56,
           "lowestYards": 14.0,
           "highestYards": 99.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 12,
-          "averageYards": 80.25,
-          "standardDeviation": 43.18,
+          "recordedGames": 13,
+          "averageYards": 77.85,
+          "standardDeviation": 42.24,
           "lowestYards": 15.0,
           "highestYards": 158.0,
           "probabilityStatus": "Requires model validation",
@@ -7791,11 +7927,11 @@
       "name": "M.Klare",
       "categories": {
         "receiving": {
-          "recordedGames": 2,
-          "averageYards": 13.5,
-          "standardDeviation": 3.54,
+          "recordedGames": 3,
+          "averageYards": 17.33,
+          "standardDeviation": 7.09,
           "lowestYards": 11.0,
-          "highestYards": 16.0,
+          "highestYards": 25.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -7807,9 +7943,9 @@
       "name": "M.Stafford",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 240.38,
-          "standardDeviation": 89.51,
+          "recordedGames": 14,
+          "averageYards": 236.07,
+          "standardDeviation": 87.5,
           "lowestYards": 126.0,
           "highestYards": 390.0,
           "probabilityStatus": "Requires model validation",
@@ -7823,9 +7959,9 @@
       "name": "M.Stafford",
       "categories": {
         "rushing": {
-          "recordedGames": 10,
-          "averageYards": 2.5,
-          "standardDeviation": 6.52,
+          "recordedGames": 11,
+          "averageYards": 2.09,
+          "standardDeviation": 6.33,
           "lowestYards": -4.0,
           "highestYards": 13.0,
           "probabilityStatus": "Requires model validation",
@@ -7939,10 +8075,10 @@
       "name": "T.Atwell",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 23.62,
-          "standardDeviation": 18.21,
-          "lowestYards": 4.0,
+          "recordedGames": 9,
+          "averageYards": 21.0,
+          "standardDeviation": 18.77,
+          "lowestYards": 0.0,
           "highestYards": 52.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -7971,10 +8107,10 @@
       "name": "T.Higbee",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 32.33,
-          "standardDeviation": 24.88,
-          "lowestYards": 12.0,
+          "recordedGames": 13,
+          "averageYards": 30.15,
+          "standardDeviation": 25.08,
+          "lowestYards": 4.0,
           "highestYards": 83.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -7987,27 +8123,27 @@
       "name": "X.Smith",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 11.2,
-          "standardDeviation": 16.83,
+          "recordedGames": 6,
+          "averageYards": 9.83,
+          "standardDeviation": 15.42,
           "lowestYards": 0.0,
           "highestYards": 40.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 2,
-          "averageYards": 7.0,
-          "standardDeviation": 5.66,
+          "recordedGames": 3,
+          "averageYards": 6.33,
+          "standardDeviation": 4.16,
           "lowestYards": 3.0,
           "highestYards": 11.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 2,
-          "averageYards": 9.0,
-          "standardDeviation": 8.49,
+          "recordedGames": 3,
+          "averageYards": 8.67,
+          "standardDeviation": 6.03,
           "lowestYards": 3.0,
           "highestYards": 15.0,
           "probabilityStatus": "Insufficient verified games",
@@ -8524,27 +8660,27 @@
       "name": "A.Jeanty",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 46.31,
-          "standardDeviation": 24.86,
+          "recordedGames": 14,
+          "averageYards": 49.14,
+          "standardDeviation": 26.14,
           "lowestYards": -5.0,
           "highestYards": 90.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 42.69,
-          "standardDeviation": 27.24,
+          "recordedGames": 14,
+          "averageYards": 42.43,
+          "standardDeviation": 26.19,
           "lowestYards": 9.0,
           "highestYards": 102.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 13,
-          "averageYards": 89.0,
-          "standardDeviation": 39.94,
+          "recordedGames": 14,
+          "averageYards": 91.57,
+          "standardDeviation": 39.56,
           "lowestYards": 20.0,
           "highestYards": 169.0,
           "probabilityStatus": "Requires model validation",
@@ -8574,9 +8710,9 @@
       "name": "B.Bowers",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 81.22,
-          "standardDeviation": 31.51,
+          "recordedGames": 10,
+          "averageYards": 84.1,
+          "standardDeviation": 31.07,
           "lowestYards": 18.0,
           "highestYards": 116.0,
           "probabilityStatus": "Requires model validation",
@@ -8724,12 +8860,12 @@
       "name": "F.Mendoza",
       "categories": {
         "passing": {
-          "recordedGames": 5,
-          "averageYards": 168.6,
-          "standardDeviation": 81.71,
+          "recordedGames": 6,
+          "averageYards": 177.83,
+          "standardDeviation": 76.51,
           "lowestYards": 48.0,
           "highestYards": 267.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -8740,12 +8876,12 @@
       "name": "F.Mendoza",
       "categories": {
         "rushing": {
-          "recordedGames": 5,
-          "averageYards": 15.2,
-          "standardDeviation": 8.41,
+          "recordedGames": 6,
+          "averageYards": 24.33,
+          "standardDeviation": 23.6,
           "lowestYards": 3.0,
-          "highestYards": 22.0,
-          "probabilityStatus": "Insufficient verified games",
+          "highestYards": 70.0,
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -8870,9 +9006,9 @@
       "name": "M.Mayer",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 39.08,
-          "standardDeviation": 28.88,
+          "recordedGames": 14,
+          "averageYards": 37.57,
+          "standardDeviation": 28.32,
           "lowestYards": 2.0,
           "highestYards": 95.0,
           "probabilityStatus": "Requires model validation",
@@ -8913,9 +9049,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 32.08,
-          "standardDeviation": 24.35,
+          "recordedGames": 14,
+          "averageYards": 34.36,
+          "standardDeviation": 24.9,
           "lowestYards": -3.0,
           "highestYards": 83.0,
           "probabilityStatus": "Requires model validation",
@@ -8938,28 +9074,28 @@
       "name": "T.Tucker",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 53.77,
-          "standardDeviation": 37.13,
+          "recordedGames": 14,
+          "averageYards": 50.64,
+          "standardDeviation": 37.54,
           "lowestYards": 0.0,
           "highestYards": 119.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 1,
-          "averageYards": -6.0,
-          "standardDeviation": null,
+          "recordedGames": 2,
+          "averageYards": -0.5,
+          "standardDeviation": 7.78,
           "lowestYards": -6.0,
-          "highestYards": -6.0,
+          "highestYards": 5.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 1,
-          "averageYards": 35.0,
-          "standardDeviation": null,
-          "lowestYards": 35.0,
+          "recordedGames": 2,
+          "averageYards": 25.0,
+          "standardDeviation": 14.14,
+          "lowestYards": 15.0,
           "highestYards": 35.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -9004,9 +9140,9 @@
       "name": "C.Bell",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 20.75,
-          "standardDeviation": 20.36,
+          "recordedGames": 13,
+          "averageYards": 20.62,
+          "standardDeviation": 19.5,
           "lowestYards": 0.0,
           "highestYards": 67.0,
           "probabilityStatus": "Requires model validation",
@@ -9038,9 +9174,9 @@
       "name": "C.Douglas",
       "categories": {
         "receiving": {
-          "recordedGames": 10,
-          "averageYards": 55.0,
-          "standardDeviation": 23.56,
+          "recordedGames": 11,
+          "averageYards": 52.36,
+          "standardDeviation": 24.0,
           "lowestYards": 19.0,
           "highestYards": 94.0,
           "probabilityStatus": "Requires model validation",
@@ -9054,10 +9190,10 @@
       "name": "C.Washington",
       "categories": {
         "receiving": {
-          "recordedGames": 2,
-          "averageYards": 7.5,
-          "standardDeviation": 0.71,
-          "lowestYards": 7.0,
+          "recordedGames": 3,
+          "averageYards": 5.0,
+          "standardDeviation": 4.36,
+          "lowestYards": 0.0,
           "highestYards": 8.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -9120,9 +9256,9 @@
       "name": "G.Dulcich",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 32.0,
-          "standardDeviation": 23.67,
+          "recordedGames": 13,
+          "averageYards": 31.23,
+          "standardDeviation": 22.83,
           "lowestYards": 0.0,
           "highestYards": 86.0,
           "probabilityStatus": "Requires model validation",
@@ -9152,9 +9288,9 @@
       "name": "J.Tolbert",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 21.75,
-          "standardDeviation": 23.77,
+          "recordedGames": 9,
+          "averageYards": 19.33,
+          "standardDeviation": 23.38,
           "lowestYards": 0.0,
           "highestYards": 66.0,
           "probabilityStatus": "Requires model validation",
@@ -9177,11 +9313,11 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 11,
-          "averageYards": 6.45,
-          "standardDeviation": 6.85,
+          "recordedGames": 12,
+          "averageYards": 8.92,
+          "standardDeviation": 10.74,
           "lowestYards": -2.0,
-          "highestYards": 21.0,
+          "highestYards": 36.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
@@ -9211,9 +9347,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 4,
-          "averageYards": 18.5,
-          "standardDeviation": 26.19,
+          "recordedGames": 5,
+          "averageYards": 16.2,
+          "standardDeviation": 23.25,
           "lowestYards": -1.0,
           "highestYards": 55.0,
           "probabilityStatus": "Insufficient verified games",
@@ -9236,9 +9372,9 @@
       "name": "K.Coleman",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 16.09,
-          "standardDeviation": 23.42,
+          "recordedGames": 12,
+          "averageYards": 18.33,
+          "standardDeviation": 23.64,
           "lowestYards": 0.0,
           "highestYards": 70.0,
           "probabilityStatus": "Requires model validation",
@@ -9352,9 +9488,9 @@
       "name": "M.Willis",
       "categories": {
         "passing": {
-          "recordedGames": 8,
-          "averageYards": 174.5,
-          "standardDeviation": 50.53,
+          "recordedGames": 9,
+          "averageYards": 167.33,
+          "standardDeviation": 51.92,
           "lowestYards": 85.0,
           "highestYards": 220.0,
           "probabilityStatus": "Requires model validation",
@@ -9368,9 +9504,9 @@
       "name": "M.Willis",
       "categories": {
         "rushing": {
-          "recordedGames": 8,
-          "averageYards": 29.0,
-          "standardDeviation": 26.68,
+          "recordedGames": 9,
+          "averageYards": 30.0,
+          "standardDeviation": 25.14,
           "lowestYards": 2.0,
           "highestYards": 74.0,
           "probabilityStatus": "Requires model validation",
@@ -9466,27 +9602,27 @@
       "name": "A.Jones",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 15.92,
-          "standardDeviation": 13.76,
+          "recordedGames": 13,
+          "averageYards": 16.31,
+          "standardDeviation": 13.25,
           "lowestYards": 0.0,
           "highestYards": 34.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 52.38,
-          "standardDeviation": 32.06,
+          "recordedGames": 14,
+          "averageYards": 50.93,
+          "standardDeviation": 31.28,
           "lowestYards": 16.0,
           "highestYards": 113.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 12,
-          "averageYards": 63.92,
-          "standardDeviation": 34.95,
+          "recordedGames": 13,
+          "averageYards": 63.08,
+          "standardDeviation": 33.6,
           "lowestYards": 21.0,
           "highestYards": 128.0,
           "probabilityStatus": "Requires model validation",
@@ -9500,12 +9636,12 @@
       "name": "B.Yurosek",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 16.2,
-          "standardDeviation": 9.23,
+          "recordedGames": 6,
+          "averageYards": 16.83,
+          "standardDeviation": 8.4,
           "lowestYards": 7.0,
           "highestYards": 28.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -9548,11 +9684,11 @@
       "name": "C.White",
       "categories": {
         "receiving": {
-          "recordedGames": 1,
-          "averageYards": 0.0,
-          "standardDeviation": null,
+          "recordedGames": 2,
+          "averageYards": 8.0,
+          "standardDeviation": 11.31,
           "lowestYards": 0.0,
-          "highestYards": 0.0,
+          "highestYards": 16.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -9639,29 +9775,29 @@
       "name": "J.Addison",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 39.78,
-          "standardDeviation": 28.69,
+          "recordedGames": 10,
+          "averageYards": 44.9,
+          "standardDeviation": 31.53,
           "lowestYards": 0.0,
-          "highestYards": 90.0,
+          "highestYards": 91.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 3,
-          "averageYards": 0.67,
-          "standardDeviation": 2.08,
+          "recordedGames": 4,
+          "averageYards": 4.25,
+          "standardDeviation": 7.37,
           "lowestYards": -1.0,
-          "highestYards": 3.0,
+          "highestYards": 15.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 3,
-          "averageYards": 44.67,
-          "standardDeviation": 19.3,
+          "recordedGames": 4,
+          "averageYards": 60.0,
+          "standardDeviation": 34.48,
           "lowestYards": 23.0,
-          "highestYards": 60.0,
+          "highestYards": 106.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -9673,9 +9809,9 @@
       "name": "J.Jefferson",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 77.42,
-          "standardDeviation": 49.01,
+          "recordedGames": 13,
+          "averageYards": 75.62,
+          "standardDeviation": 47.37,
           "lowestYards": 32.0,
           "highestYards": 219.0,
           "probabilityStatus": "Requires model validation",
@@ -9739,28 +9875,28 @@
       "name": "J.Mason",
       "categories": {
         "receiving": {
-          "recordedGames": 7,
-          "averageYards": 2.14,
-          "standardDeviation": 3.44,
+          "recordedGames": 8,
+          "averageYards": 2.12,
+          "standardDeviation": 3.18,
           "lowestYards": -1.0,
           "highestYards": 7.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 9,
-          "averageYards": 47.78,
-          "standardDeviation": 15.59,
+          "recordedGames": 10,
+          "averageYards": 45.6,
+          "standardDeviation": 16.23,
           "lowestYards": 20.0,
           "highestYards": 68.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 7,
-          "averageYards": 52.29,
-          "standardDeviation": 12.59,
-          "lowestYards": 37.0,
+          "recordedGames": 8,
+          "averageYards": 49.25,
+          "standardDeviation": 14.48,
+          "lowestYards": 28.0,
           "highestYards": 68.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -9789,12 +9925,12 @@
       "name": "K.Cousins",
       "categories": {
         "passing": {
-          "recordedGames": 5,
-          "averageYards": 255.2,
-          "standardDeviation": 77.0,
+          "recordedGames": 6,
+          "averageYards": 256.33,
+          "standardDeviation": 68.93,
           "lowestYards": 186.0,
           "highestYards": 382.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -9805,12 +9941,12 @@
       "name": "K.Cousins",
       "categories": {
         "rushing": {
-          "recordedGames": 5,
-          "averageYards": 2.4,
-          "standardDeviation": 5.32,
+          "recordedGames": 6,
+          "averageYards": 2.5,
+          "standardDeviation": 4.76,
           "lowestYards": -2.0,
           "highestYards": 11.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -9885,9 +10021,9 @@
       "name": "M.Price",
       "categories": {
         "receiving": {
-          "recordedGames": 7,
-          "averageYards": 15.29,
-          "standardDeviation": 17.86,
+          "recordedGames": 8,
+          "averageYards": 15.88,
+          "standardDeviation": 16.62,
           "lowestYards": 0.0,
           "highestYards": 49.0,
           "probabilityStatus": "Requires model validation",
@@ -9919,9 +10055,9 @@
       "name": "T.Felton",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 18.62,
-          "standardDeviation": 17.29,
+          "recordedGames": 9,
+          "averageYards": 17.22,
+          "standardDeviation": 16.71,
           "lowestYards": 0.0,
           "highestYards": 42.0,
           "probabilityStatus": "Requires model validation",
@@ -9953,9 +10089,9 @@
       "name": "T.Hockenson",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 47.67,
-          "standardDeviation": 30.4,
+          "recordedGames": 13,
+          "averageYards": 46.46,
+          "standardDeviation": 29.42,
           "lowestYards": 7.0,
           "highestYards": 119.0,
           "probabilityStatus": "Requires model validation",
@@ -10381,27 +10517,27 @@
       "name": "A.Estime",
       "categories": {
         "receiving": {
-          "recordedGames": 2,
-          "averageYards": 5.0,
-          "standardDeviation": 0.0,
+          "recordedGames": 3,
+          "averageYards": 8.67,
+          "standardDeviation": 6.35,
           "lowestYards": 5.0,
-          "highestYards": 5.0,
+          "highestYards": 16.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 5,
-          "averageYards": 42.6,
-          "standardDeviation": 44.4,
+          "recordedGames": 6,
+          "averageYards": 45.0,
+          "standardDeviation": 40.15,
           "lowestYards": 6.0,
           "highestYards": 106.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 2,
-          "averageYards": 44.0,
-          "standardDeviation": 46.67,
+          "recordedGames": 3,
+          "averageYards": 53.67,
+          "standardDeviation": 37.0,
           "lowestYards": 11.0,
           "highestYards": 77.0,
           "probabilityStatus": "Insufficient verified games",
@@ -10415,27 +10551,27 @@
       "name": "A.Kamara",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 15.58,
-          "standardDeviation": 17.95,
+          "recordedGames": 13,
+          "averageYards": 14.62,
+          "standardDeviation": 17.53,
           "lowestYards": -6.0,
           "highestYards": 57.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 10,
-          "averageYards": 15.9,
-          "standardDeviation": 14.52,
+          "recordedGames": 11,
+          "averageYards": 15.0,
+          "standardDeviation": 14.09,
           "lowestYards": -3.0,
           "highestYards": 36.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 10,
-          "averageYards": 32.8,
-          "standardDeviation": 25.9,
+          "recordedGames": 11,
+          "averageYards": 30.64,
+          "standardDeviation": 25.6,
           "lowestYards": 2.0,
           "highestYards": 69.0,
           "probabilityStatus": "Requires model validation",
@@ -10524,12 +10660,28 @@
       "name": "C.Olave",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 88.46,
-          "standardDeviation": 49.78,
+          "recordedGames": 14,
+          "averageYards": 89.57,
+          "standardDeviation": 48.01,
           "lowestYards": 9.0,
           "highestYards": 182.0,
           "probabilityStatus": "Requires model validation",
+          "projectedProbability": null
+        }
+      }
+    },
+    {
+      "team": "NO",
+      "playerId": "00-0038979",
+      "name": "C.Tillman",
+      "categories": {
+        "receiving": {
+          "recordedGames": 1,
+          "averageYards": 2.0,
+          "standardDeviation": null,
+          "lowestYards": 2.0,
+          "highestYards": 2.0,
+          "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
       }
@@ -10556,9 +10708,9 @@
       "name": "J.Johnson",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 32.5,
-          "standardDeviation": 27.04,
+          "recordedGames": 13,
+          "averageYards": 34.23,
+          "standardDeviation": 26.63,
           "lowestYards": 0.0,
           "highestYards": 70.0,
           "probabilityStatus": "Requires model validation",
@@ -10588,9 +10740,9 @@
       "name": "J.Tyson",
       "categories": {
         "receiving": {
-          "recordedGames": 6,
-          "averageYards": 36.33,
-          "standardDeviation": 24.41,
+          "recordedGames": 7,
+          "averageYards": 36.57,
+          "standardDeviation": 22.29,
           "lowestYards": 6.0,
           "highestYards": 80.0,
           "probabilityStatus": "Requires model validation",
@@ -10672,9 +10824,9 @@
       "name": "N.Fant",
       "categories": {
         "receiving": {
-          "recordedGames": 10,
-          "averageYards": 14.4,
-          "standardDeviation": 11.83,
+          "recordedGames": 11,
+          "averageYards": 13.73,
+          "standardDeviation": 11.45,
           "lowestYards": 0.0,
           "highestYards": 33.0,
           "probabilityStatus": "Requires model validation",
@@ -10688,9 +10840,9 @@
       "name": "O.Delp",
       "categories": {
         "receiving": {
-          "recordedGames": 6,
-          "averageYards": 6.33,
-          "standardDeviation": 4.63,
+          "recordedGames": 7,
+          "averageYards": 6.86,
+          "standardDeviation": 4.45,
           "lowestYards": 0.0,
           "highestYards": 12.0,
           "probabilityStatus": "Requires model validation",
@@ -10704,9 +10856,9 @@
       "name": "S.Rattler",
       "categories": {
         "passing": {
-          "recordedGames": 3,
-          "averageYards": 147.0,
-          "standardDeviation": 165.98,
+          "recordedGames": 4,
+          "averageYards": 170.5,
+          "standardDeviation": 143.44,
           "lowestYards": 0.0,
           "highestYards": 327.0,
           "probabilityStatus": "Insufficient verified games",
@@ -10719,12 +10871,30 @@
       "playerId": "00-0039376",
       "name": "S.Rattler",
       "categories": {
+        "receiving": {
+          "recordedGames": 1,
+          "averageYards": -2.0,
+          "standardDeviation": null,
+          "lowestYards": -2.0,
+          "highestYards": -2.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
         "rushing": {
-          "recordedGames": 2,
-          "averageYards": 21.5,
-          "standardDeviation": 4.95,
-          "lowestYards": 18.0,
+          "recordedGames": 3,
+          "averageYards": 19.0,
+          "standardDeviation": 5.57,
+          "lowestYards": 14.0,
           "highestYards": 25.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
+        "combinedRushingReceiving": {
+          "recordedGames": 1,
+          "averageYards": 12.0,
+          "standardDeviation": null,
+          "lowestYards": 12.0,
+          "highestYards": 12.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -10736,27 +10906,27 @@
       "name": "T.Etienne",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 17.0,
-          "standardDeviation": 13.13,
+          "recordedGames": 9,
+          "averageYards": 16.0,
+          "standardDeviation": 12.64,
           "lowestYards": 0.0,
           "highestYards": 37.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 8,
-          "averageYards": 50.62,
-          "standardDeviation": 33.97,
+          "recordedGames": 9,
+          "averageYards": 50.11,
+          "standardDeviation": 31.81,
           "lowestYards": 14.0,
           "highestYards": 118.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 8,
-          "averageYards": 67.62,
-          "standardDeviation": 29.06,
+          "recordedGames": 9,
+          "averageYards": 66.11,
+          "standardDeviation": 27.56,
           "lowestYards": 31.0,
           "highestYards": 124.0,
           "probabilityStatus": "Requires model validation",
@@ -10882,27 +11052,27 @@
       "name": "C.Skattebo",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 16.78,
-          "standardDeviation": 15.51,
+          "recordedGames": 10,
+          "averageYards": 15.6,
+          "standardDeviation": 15.09,
           "lowestYards": -3.0,
           "highestYards": 44.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 10,
-          "averageYards": 62.8,
-          "standardDeviation": 26.49,
+          "recordedGames": 11,
+          "averageYards": 67.73,
+          "standardDeviation": 29.97,
           "lowestYards": 34.0,
           "highestYards": 124.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 9,
-          "averageYards": 77.56,
-          "standardDeviation": 29.13,
+          "recordedGames": 10,
+          "averageYards": 82.0,
+          "standardDeviation": 30.85,
           "lowestYards": 48.0,
           "highestYards": 122.0,
           "probabilityStatus": "Requires model validation",
@@ -11018,9 +11188,9 @@
       "name": "I.Likely",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 58.69,
-          "standardDeviation": 34.6,
+          "recordedGames": 14,
+          "averageYards": 55.93,
+          "standardDeviation": 34.81,
           "lowestYards": 12.0,
           "highestYards": 127.0,
           "probabilityStatus": "Requires model validation",
@@ -11066,9 +11236,9 @@
       "name": "J.Hyatt",
       "categories": {
         "receiving": {
-          "recordedGames": 2,
-          "averageYards": 2.0,
-          "standardDeviation": 2.83,
+          "recordedGames": 3,
+          "averageYards": 1.33,
+          "standardDeviation": 2.31,
           "lowestYards": 0.0,
           "highestYards": 4.0,
           "probabilityStatus": "Insufficient verified games",
@@ -11082,9 +11252,9 @@
       "name": "J.McCarthy",
       "categories": {
         "passing": {
-          "recordedGames": 8,
-          "averageYards": 220.0,
-          "standardDeviation": 57.67,
+          "recordedGames": 9,
+          "averageYards": 210.33,
+          "standardDeviation": 61.25,
           "lowestYards": 127.0,
           "highestYards": 293.0,
           "probabilityStatus": "Requires model validation",
@@ -11098,10 +11268,10 @@
       "name": "J.McCarthy",
       "categories": {
         "rushing": {
-          "recordedGames": 9,
-          "averageYards": 17.44,
-          "standardDeviation": 15.5,
-          "lowestYards": -1.0,
+          "recordedGames": 10,
+          "averageYards": 14.9,
+          "standardDeviation": 16.68,
+          "lowestYards": -8.0,
           "highestYards": 35.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -11130,9 +11300,9 @@
       "name": "J.Winston",
       "categories": {
         "rushing": {
-          "recordedGames": 11,
-          "averageYards": 6.64,
-          "standardDeviation": 7.97,
+          "recordedGames": 12,
+          "averageYards": 6.25,
+          "standardDeviation": 7.71,
           "lowestYards": 1.0,
           "highestYards": 27.0,
           "probabilityStatus": "Requires model validation",
@@ -11146,9 +11316,9 @@
       "name": "M.Fields",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 41.46,
-          "standardDeviation": 36.67,
+          "recordedGames": 14,
+          "averageYards": 38.86,
+          "standardDeviation": 36.56,
           "lowestYards": 0.0,
           "highestYards": 140.0,
           "probabilityStatus": "Requires model validation",
@@ -11162,9 +11332,9 @@
       "name": "M.Nabers",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 70.54,
-          "standardDeviation": 45.92,
+          "recordedGames": 14,
+          "averageYards": 72.21,
+          "standardDeviation": 44.57,
           "lowestYards": 1.0,
           "highestYards": 165.0,
           "probabilityStatus": "Requires model validation",
@@ -11301,29 +11471,29 @@
       "name": "T.Tracy",
       "categories": {
         "receiving": {
-          "recordedGames": 4,
-          "averageYards": 15.25,
-          "standardDeviation": 12.61,
+          "recordedGames": 5,
+          "averageYards": 14.0,
+          "standardDeviation": 11.27,
           "lowestYards": 2.0,
           "highestYards": 27.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 7,
-          "averageYards": 8.57,
-          "standardDeviation": 7.09,
+          "recordedGames": 8,
+          "averageYards": 14.0,
+          "standardDeviation": 16.7,
           "lowestYards": -1.0,
-          "highestYards": 18.0,
+          "highestYards": 52.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 4,
-          "averageYards": 26.25,
-          "standardDeviation": 14.86,
+          "recordedGames": 5,
+          "averageYards": 33.2,
+          "standardDeviation": 20.18,
           "lowestYards": 12.0,
-          "highestYards": 45.0,
+          "highestYards": 61.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -11369,9 +11539,9 @@
       "name": "A.Beck",
       "categories": {
         "rushing": {
-          "recordedGames": 3,
-          "averageYards": 1.33,
-          "standardDeviation": 2.08,
+          "recordedGames": 4,
+          "averageYards": 1.5,
+          "standardDeviation": 1.73,
           "lowestYards": -1.0,
           "highestYards": 3.0,
           "probabilityStatus": "Insufficient verified games",
@@ -11385,9 +11555,9 @@
       "name": "A.Mitchell",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 46.67,
-          "standardDeviation": 45.74,
+          "recordedGames": 10,
+          "averageYards": 46.9,
+          "standardDeviation": 43.13,
           "lowestYards": 0.0,
           "highestYards": 142.0,
           "probabilityStatus": "Requires model validation",
@@ -11417,27 +11587,27 @@
       "name": "B.Allen",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 11.38,
-          "standardDeviation": 9.76,
+          "recordedGames": 14,
+          "averageYards": 11.29,
+          "standardDeviation": 9.38,
           "lowestYards": 0.0,
           "highestYards": 30.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 63.77,
-          "standardDeviation": 40.31,
+          "recordedGames": 14,
+          "averageYards": 65.36,
+          "standardDeviation": 39.18,
           "lowestYards": 7.0,
           "highestYards": 147.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 13,
-          "averageYards": 75.15,
-          "standardDeviation": 42.53,
+          "recordedGames": 14,
+          "averageYards": 76.64,
+          "standardDeviation": 41.24,
           "lowestYards": 15.0,
           "highestYards": 153.0,
           "probabilityStatus": "Requires model validation",
@@ -11451,27 +11621,27 @@
       "name": "B.Hall",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 28.0,
-          "standardDeviation": 24.11,
+          "recordedGames": 9,
+          "averageYards": 25.89,
+          "standardDeviation": 23.42,
           "lowestYards": 0.0,
           "highestYards": 67.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 8,
-          "averageYards": 51.88,
-          "standardDeviation": 28.66,
+          "recordedGames": 9,
+          "averageYards": 50.56,
+          "standardDeviation": 27.1,
           "lowestYards": 23.0,
           "highestYards": 102.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 8,
-          "averageYards": 79.88,
-          "standardDeviation": 32.23,
+          "recordedGames": 9,
+          "averageYards": 76.44,
+          "standardDeviation": 31.86,
           "lowestYards": 23.0,
           "highestYards": 118.0,
           "probabilityStatus": "Requires model validation",
@@ -11485,10 +11655,10 @@
       "name": "C.Klubnik",
       "categories": {
         "passing": {
-          "recordedGames": 1,
-          "averageYards": 137.0,
-          "standardDeviation": null,
-          "lowestYards": 137.0,
+          "recordedGames": 2,
+          "averageYards": 89.5,
+          "standardDeviation": 67.18,
+          "lowestYards": 42.0,
           "highestYards": 137.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -11517,9 +11687,9 @@
       "name": "G.Smith",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 216.62,
-          "standardDeviation": 61.87,
+          "recordedGames": 14,
+          "averageYards": 219.79,
+          "standardDeviation": 60.62,
           "lowestYards": 119.0,
           "highestYards": 321.0,
           "probabilityStatus": "Requires model validation",
@@ -11533,9 +11703,9 @@
       "name": "G.Smith",
       "categories": {
         "rushing": {
-          "recordedGames": 11,
-          "averageYards": 7.45,
-          "standardDeviation": 8.35,
+          "recordedGames": 12,
+          "averageYards": 6.75,
+          "standardDeviation": 8.32,
           "lowestYards": -2.0,
           "highestYards": 26.0,
           "probabilityStatus": "Requires model validation",
@@ -11549,9 +11719,9 @@
       "name": "G.Wilson",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 67.67,
-          "standardDeviation": 31.26,
+          "recordedGames": 13,
+          "averageYards": 68.38,
+          "standardDeviation": 30.04,
           "lowestYards": 26.0,
           "highestYards": 107.0,
           "probabilityStatus": "Requires model validation",
@@ -11633,11 +11803,11 @@
       "name": "J.Ruckert",
       "categories": {
         "receiving": {
-          "recordedGames": 4,
-          "averageYards": 12.25,
-          "standardDeviation": 17.91,
+          "recordedGames": 5,
+          "averageYards": 19.6,
+          "standardDeviation": 22.6,
           "lowestYards": 1.0,
-          "highestYards": 39.0,
+          "highestYards": 49.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -11665,9 +11835,9 @@
       "name": "K.Sadiq",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 23.15,
-          "standardDeviation": 28.03,
+          "recordedGames": 14,
+          "averageYards": 24.93,
+          "standardDeviation": 27.73,
           "lowestYards": 0.0,
           "highestYards": 105.0,
           "probabilityStatus": "Requires model validation",
@@ -11699,9 +11869,9 @@
       "name": "M.Taylor",
       "categories": {
         "receiving": {
-          "recordedGames": 10,
-          "averageYards": 29.6,
-          "standardDeviation": 20.21,
+          "recordedGames": 11,
+          "averageYards": 31.18,
+          "standardDeviation": 19.87,
           "lowestYards": -2.0,
           "highestYards": 62.0,
           "probabilityStatus": "Requires model validation",
@@ -11715,12 +11885,12 @@
       "name": "O.Cooper",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 65.0,
-          "standardDeviation": 42.82,
-          "lowestYards": 19.0,
+          "recordedGames": 6,
+          "averageYards": 56.5,
+          "standardDeviation": 43.59,
+          "lowestYards": 14.0,
           "highestYards": 115.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -12444,9 +12614,9 @@
       "name": "D.Metcalf",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 47.69,
-          "standardDeviation": 35.2,
+          "recordedGames": 14,
+          "averageYards": 49.07,
+          "standardDeviation": 34.21,
           "lowestYards": 2.0,
           "highestYards": 115.0,
           "probabilityStatus": "Requires model validation",
@@ -12478,9 +12648,9 @@
       "name": "D.Washington",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 28.42,
-          "standardDeviation": 28.58,
+          "recordedGames": 13,
+          "averageYards": 27.0,
+          "standardDeviation": 27.83,
           "lowestYards": 4.0,
           "highestYards": 94.0,
           "probabilityStatus": "Requires model validation",
@@ -12494,9 +12664,9 @@
       "name": "G.Bernard",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 34.58,
-          "standardDeviation": 27.76,
+          "recordedGames": 13,
+          "averageYards": 35.46,
+          "standardDeviation": 26.77,
           "lowestYards": 0.0,
           "highestYards": 87.0,
           "probabilityStatus": "Requires model validation",
@@ -12528,27 +12698,27 @@
       "name": "J.Warren",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 28.23,
-          "standardDeviation": 23.09,
+          "recordedGames": 14,
+          "averageYards": 26.93,
+          "standardDeviation": 22.72,
           "lowestYards": 0.0,
           "highestYards": 87.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 69.08,
-          "standardDeviation": 39.71,
+          "recordedGames": 14,
+          "averageYards": 65.5,
+          "standardDeviation": 40.43,
           "lowestYards": 15.0,
           "highestYards": 143.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 13,
-          "averageYards": 97.31,
-          "standardDeviation": 51.61,
+          "recordedGames": 14,
+          "averageYards": 92.43,
+          "standardDeviation": 52.84,
           "lowestYards": 29.0,
           "highestYards": 188.0,
           "probabilityStatus": "Requires model validation",
@@ -12596,10 +12766,10 @@
       "name": "M.Hurleman",
       "categories": {
         "receiving": {
-          "recordedGames": 2,
-          "averageYards": 58.5,
-          "standardDeviation": 3.54,
-          "lowestYards": 56.0,
+          "recordedGames": 3,
+          "averageYards": 42.67,
+          "standardDeviation": 27.54,
+          "lowestYards": 11.0,
           "highestYards": 61.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -12612,10 +12782,10 @@
       "name": "M.Pittman",
       "categories": {
         "receiving": {
-          "recordedGames": 6,
-          "averageYards": 22.0,
-          "standardDeviation": 19.39,
-          "lowestYards": 7.0,
+          "recordedGames": 7,
+          "averageYards": 18.71,
+          "standardDeviation": 19.72,
+          "lowestYards": -1.0,
           "highestYards": 58.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
@@ -12628,12 +12798,12 @@
       "name": "M.Rudolph",
       "categories": {
         "passing": {
-          "recordedGames": 5,
-          "averageYards": 132.2,
-          "standardDeviation": 130.33,
+          "recordedGames": 6,
+          "averageYards": 145.0,
+          "standardDeviation": 120.71,
           "lowestYards": 0.0,
           "highestYards": 286.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -12644,12 +12814,12 @@
       "name": "M.Rudolph",
       "categories": {
         "rushing": {
-          "recordedGames": 5,
-          "averageYards": 3.6,
-          "standardDeviation": 4.16,
+          "recordedGames": 6,
+          "averageYards": 6.17,
+          "standardDeviation": 7.31,
           "lowestYards": -2.0,
-          "highestYards": 9.0,
-          "probabilityStatus": "Insufficient verified games",
+          "highestYards": 19.0,
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -12660,30 +12830,30 @@
       "name": "P.Freiermuth",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 30.0,
-          "standardDeviation": 14.57,
+          "recordedGames": 14,
+          "averageYards": 30.86,
+          "standardDeviation": 14.36,
           "lowestYards": 1.0,
           "highestYards": 52.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 5,
-          "averageYards": 1.2,
-          "standardDeviation": 0.45,
+          "recordedGames": 6,
+          "averageYards": 1.33,
+          "standardDeviation": 0.52,
           "lowestYards": 1.0,
           "highestYards": 2.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 5,
-          "averageYards": 37.2,
-          "standardDeviation": 5.45,
+          "recordedGames": 6,
+          "averageYards": 38.33,
+          "standardDeviation": 5.61,
           "lowestYards": 31.0,
           "highestYards": 45.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -12694,27 +12864,27 @@
       "name": "R.Dowdle",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 12.44,
-          "standardDeviation": 14.85,
+          "recordedGames": 10,
+          "averageYards": 13.2,
+          "standardDeviation": 14.2,
           "lowestYards": -7.0,
           "highestYards": 45.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 10,
-          "averageYards": 29.4,
-          "standardDeviation": 22.33,
+          "recordedGames": 11,
+          "averageYards": 30.18,
+          "standardDeviation": 21.34,
           "lowestYards": 0.0,
           "highestYards": 71.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 9,
-          "averageYards": 38.89,
-          "standardDeviation": 28.78,
+          "recordedGames": 10,
+          "averageYards": 40.8,
+          "standardDeviation": 27.8,
           "lowestYards": -7.0,
           "highestYards": 86.0,
           "probabilityStatus": "Requires model validation",
@@ -12744,9 +12914,9 @@
       "name": "R.Tonyan",
       "categories": {
         "receiving": {
-          "recordedGames": 3,
-          "averageYards": 2.33,
-          "standardDeviation": 2.52,
+          "recordedGames": 4,
+          "averageYards": 2.75,
+          "standardDeviation": 2.22,
           "lowestYards": 0.0,
           "highestYards": 5.0,
           "probabilityStatus": "Insufficient verified games",
@@ -12760,9 +12930,9 @@
       "name": "R.Wilson",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 35.44,
-          "standardDeviation": 21.82,
+          "recordedGames": 10,
+          "averageYards": 31.9,
+          "standardDeviation": 23.43,
           "lowestYards": 0.0,
           "highestYards": 74.0,
           "probabilityStatus": "Requires model validation",
@@ -13720,9 +13890,9 @@
       "name": "B.Mayfield",
       "categories": {
         "passing": {
-          "recordedGames": 10,
-          "averageYards": 197.2,
-          "standardDeviation": 99.35,
+          "recordedGames": 11,
+          "averageYards": 194.45,
+          "standardDeviation": 94.69,
           "lowestYards": 0.0,
           "highestYards": 323.0,
           "probabilityStatus": "Requires model validation",
@@ -13736,9 +13906,9 @@
       "name": "B.Mayfield",
       "categories": {
         "rushing": {
-          "recordedGames": 9,
-          "averageYards": 17.33,
-          "standardDeviation": 13.07,
+          "recordedGames": 10,
+          "averageYards": 18.8,
+          "standardDeviation": 13.16,
           "lowestYards": 0.0,
           "highestYards": 36.0,
           "probabilityStatus": "Requires model validation",
@@ -13752,12 +13922,12 @@
       "name": "B.Sharp",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 20.0,
-          "standardDeviation": 13.66,
+          "recordedGames": 6,
+          "averageYards": 17.33,
+          "standardDeviation": 13.85,
           "lowestYards": 0.0,
           "highestYards": 36.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -13768,9 +13938,9 @@
       "name": "C.Godwin",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 28.75,
-          "standardDeviation": 13.32,
+          "recordedGames": 13,
+          "averageYards": 26.54,
+          "standardDeviation": 15.04,
           "lowestYards": 0.0,
           "highestYards": 46.0,
           "probabilityStatus": "Requires model validation",
@@ -13802,9 +13972,9 @@
       "name": "C.Otton",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 33.5,
-          "standardDeviation": 22.72,
+          "recordedGames": 13,
+          "averageYards": 33.38,
+          "standardDeviation": 21.75,
           "lowestYards": 0.0,
           "highestYards": 65.0,
           "probabilityStatus": "Requires model validation",
@@ -13834,9 +14004,9 @@
       "name": "E.Egbuka",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 42.36,
-          "standardDeviation": 20.64,
+          "recordedGames": 12,
+          "averageYards": 40.58,
+          "standardDeviation": 20.62,
           "lowestYards": 13.0,
           "highestYards": 74.0,
           "probabilityStatus": "Requires model validation",
@@ -13918,11 +14088,11 @@
       "name": "J.McMillan",
       "categories": {
         "receiving": {
-          "recordedGames": 3,
-          "averageYards": 7.33,
-          "standardDeviation": 12.7,
+          "recordedGames": 4,
+          "averageYards": 11.75,
+          "standardDeviation": 13.62,
           "lowestYards": 0.0,
-          "highestYards": 22.0,
+          "highestYards": 25.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -13934,11 +14104,29 @@
       "name": "J.Williams",
       "categories": {
         "receiving": {
-          "recordedGames": 1,
-          "averageYards": 47.0,
-          "standardDeviation": null,
-          "lowestYards": 47.0,
+          "recordedGames": 2,
+          "averageYards": 41.0,
+          "standardDeviation": 8.49,
+          "lowestYards": 35.0,
           "highestYards": 47.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
+        "rushing": {
+          "recordedGames": 1,
+          "averageYards": 7.0,
+          "standardDeviation": null,
+          "lowestYards": 7.0,
+          "highestYards": 7.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
+        "combinedRushingReceiving": {
+          "recordedGames": 1,
+          "averageYards": 42.0,
+          "standardDeviation": null,
+          "lowestYards": 42.0,
+          "highestYards": 42.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -14000,9 +14188,9 @@
       "name": "P.Durham",
       "categories": {
         "receiving": {
-          "recordedGames": 3,
-          "averageYards": 3.67,
-          "standardDeviation": 3.21,
+          "recordedGames": 4,
+          "averageYards": 4.0,
+          "standardDeviation": 2.71,
           "lowestYards": 0.0,
           "highestYards": 6.0,
           "probabilityStatus": "Insufficient verified games",
@@ -14016,20 +14204,29 @@
       "name": "S.Tucker",
       "categories": {
         "receiving": {
-          "recordedGames": 1,
-          "averageYards": 9.0,
-          "standardDeviation": null,
-          "lowestYards": 9.0,
+          "recordedGames": 2,
+          "averageYards": 4.5,
+          "standardDeviation": 6.36,
+          "lowestYards": 0.0,
           "highestYards": 9.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 4,
-          "averageYards": 26.0,
-          "standardDeviation": 18.26,
+          "recordedGames": 5,
+          "averageYards": 39.4,
+          "standardDeviation": 33.88,
           "lowestYards": 10.0,
-          "highestYards": 52.0,
+          "highestYards": 93.0,
+          "probabilityStatus": "Insufficient verified games",
+          "projectedProbability": null
+        },
+        "combinedRushingReceiving": {
+          "recordedGames": 1,
+          "averageYards": 93.0,
+          "standardDeviation": null,
+          "lowestYards": 93.0,
+          "highestYards": 93.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         }
@@ -14041,9 +14238,9 @@
       "name": "T.Hurst",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 31.83,
-          "standardDeviation": 23.23,
+          "recordedGames": 13,
+          "averageYards": 31.62,
+          "standardDeviation": 22.25,
           "lowestYards": 0.0,
           "highestYards": 75.0,
           "probabilityStatus": "Requires model validation",
@@ -14057,27 +14254,27 @@
       "name": "T.Johnson",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 28.0,
-          "standardDeviation": 24.81,
+          "recordedGames": 12,
+          "averageYards": 27.0,
+          "standardDeviation": 23.91,
           "lowestYards": 0.0,
           "highestYards": 76.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 4,
-          "averageYards": 2.75,
-          "standardDeviation": 11.0,
+          "recordedGames": 5,
+          "averageYards": 3.6,
+          "standardDeviation": 9.71,
           "lowestYards": -9.0,
           "highestYards": 14.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 3,
-          "averageYards": 23.33,
-          "standardDeviation": 25.7,
+          "recordedGames": 4,
+          "averageYards": 23.25,
+          "standardDeviation": 20.98,
           "lowestYards": -4.0,
           "highestYards": 47.0,
           "probabilityStatus": "Insufficient verified games",
@@ -14141,9 +14338,9 @@
       "name": "C.Ridley",
       "categories": {
         "receiving": {
-          "recordedGames": 9,
-          "averageYards": 18.67,
-          "standardDeviation": 22.78,
+          "recordedGames": 10,
+          "averageYards": 18.0,
+          "standardDeviation": 21.58,
           "lowestYards": 0.0,
           "highestYards": 68.0,
           "probabilityStatus": "Requires model validation",
@@ -14157,9 +14354,9 @@
       "name": "C.Tate",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 82.82,
-          "standardDeviation": 56.19,
+          "recordedGames": 12,
+          "averageYards": 77.67,
+          "standardDeviation": 56.47,
           "lowestYards": 6.0,
           "highestYards": 187.0,
           "probabilityStatus": "Requires model validation",
@@ -14173,9 +14370,9 @@
       "name": "C.Ward",
       "categories": {
         "passing": {
-          "recordedGames": 13,
-          "averageYards": 212.0,
-          "standardDeviation": 58.44,
+          "recordedGames": 14,
+          "averageYards": 214.64,
+          "standardDeviation": 57.01,
           "lowestYards": 102.0,
           "highestYards": 304.0,
           "probabilityStatus": "Requires model validation",
@@ -14189,9 +14386,9 @@
       "name": "C.Ward",
       "categories": {
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 18.23,
-          "standardDeviation": 16.27,
+          "recordedGames": 14,
+          "averageYards": 17.5,
+          "standardDeviation": 15.87,
           "lowestYards": 2.0,
           "highestYards": 43.0,
           "probabilityStatus": "Requires model validation",
@@ -14205,9 +14402,9 @@
       "name": "D.Bellinger",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 8.15,
-          "standardDeviation": 10.73,
+          "recordedGames": 14,
+          "averageYards": 8.21,
+          "standardDeviation": 10.31,
           "lowestYards": -1.0,
           "highestYards": 36.0,
           "probabilityStatus": "Requires model validation",
@@ -14221,9 +14418,9 @@
       "name": "E.Ayomanor",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 31.31,
-          "standardDeviation": 22.19,
+          "recordedGames": 14,
+          "averageYards": 34.07,
+          "standardDeviation": 23.7,
           "lowestYards": 3.0,
           "highestYards": 79.0,
           "probabilityStatus": "Requires model validation",
@@ -14255,9 +14452,9 @@
       "name": "G.Helm",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 23.75,
-          "standardDeviation": 23.5,
+          "recordedGames": 13,
+          "averageYards": 26.23,
+          "standardDeviation": 24.21,
           "lowestYards": 0.0,
           "highestYards": 76.0,
           "probabilityStatus": "Requires model validation",
@@ -14362,29 +14559,29 @@
       "name": "T.Pollard",
       "categories": {
         "receiving": {
-          "recordedGames": 13,
-          "averageYards": 13.15,
-          "standardDeviation": 18.76,
+          "recordedGames": 14,
+          "averageYards": 13.29,
+          "standardDeviation": 18.03,
           "lowestYards": -1.0,
           "highestYards": 66.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 13,
-          "averageYards": 75.38,
-          "standardDeviation": 31.25,
+          "recordedGames": 14,
+          "averageYards": 80.21,
+          "standardDeviation": 35.04,
           "lowestYards": 33.0,
-          "highestYards": 129.0,
+          "highestYards": 143.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         },
         "combinedRushingReceiving": {
-          "recordedGames": 13,
-          "averageYards": 88.54,
-          "standardDeviation": 34.59,
+          "recordedGames": 14,
+          "averageYards": 93.5,
+          "standardDeviation": 38.07,
           "lowestYards": 34.0,
-          "highestYards": 155.0,
+          "highestYards": 158.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
@@ -14464,12 +14661,12 @@
       "name": "X.Restrepo",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 22.2,
-          "standardDeviation": 18.25,
+          "recordedGames": 6,
+          "averageYards": 29.5,
+          "standardDeviation": 24.21,
           "lowestYards": 5.0,
-          "highestYards": 49.0,
-          "probabilityStatus": "Insufficient verified games",
+          "highestYards": 66.0,
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
@@ -14489,9 +14686,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 10,
-          "averageYards": 21.1,
-          "standardDeviation": 14.56,
+          "recordedGames": 11,
+          "averageYards": 21.45,
+          "standardDeviation": 13.87,
           "lowestYards": -1.0,
           "highestYards": 41.0,
           "probabilityStatus": "Requires model validation",
@@ -14562,9 +14759,9 @@
       "name": "A.Williams",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 43.64,
-          "standardDeviation": 30.11,
+          "recordedGames": 12,
+          "averageYards": 43.83,
+          "standardDeviation": 28.72,
           "lowestYards": 15.0,
           "highestYards": 122.0,
           "probabilityStatus": "Requires model validation",
@@ -14594,9 +14791,9 @@
       "name": "B.Sinnott",
       "categories": {
         "receiving": {
-          "recordedGames": 4,
-          "averageYards": 19.25,
-          "standardDeviation": 19.65,
+          "recordedGames": 5,
+          "averageYards": 15.4,
+          "standardDeviation": 19.07,
           "lowestYards": 0.0,
           "highestYards": 42.0,
           "probabilityStatus": "Insufficient verified games",
@@ -14610,9 +14807,9 @@
       "name": "C.Okonkwo",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 34.64,
-          "standardDeviation": 23.92,
+          "recordedGames": 12,
+          "averageYards": 32.5,
+          "standardDeviation": 23.98,
           "lowestYards": 5.0,
           "highestYards": 69.0,
           "probabilityStatus": "Requires model validation",
@@ -14706,10 +14903,10 @@
       "name": "J.Bradley",
       "categories": {
         "receiving": {
-          "recordedGames": 1,
-          "averageYards": 12.0,
-          "standardDeviation": null,
-          "lowestYards": 12.0,
+          "recordedGames": 2,
+          "averageYards": 10.0,
+          "standardDeviation": 2.83,
+          "lowestYards": 8.0,
           "highestYards": 12.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -14731,9 +14928,9 @@
           "projectedProbability": null
         },
         "rushing": {
-          "recordedGames": 9,
-          "averageYards": 53.56,
-          "standardDeviation": 35.86,
+          "recordedGames": 10,
+          "averageYards": 51.6,
+          "standardDeviation": 34.37,
           "lowestYards": 14.0,
           "highestYards": 130.0,
           "probabilityStatus": "Requires model validation",
@@ -14756,9 +14953,9 @@
       "name": "J.Daniels",
       "categories": {
         "passing": {
-          "recordedGames": 11,
-          "averageYards": 184.27,
-          "standardDeviation": 95.77,
+          "recordedGames": 12,
+          "averageYards": 184.92,
+          "standardDeviation": 91.34,
           "lowestYards": 0.0,
           "highestYards": 300.0,
           "probabilityStatus": "Requires model validation",
@@ -14772,9 +14969,9 @@
       "name": "J.Daniels",
       "categories": {
         "rushing": {
-          "recordedGames": 11,
-          "averageYards": 40.09,
-          "standardDeviation": 31.17,
+          "recordedGames": 12,
+          "averageYards": 38.5,
+          "standardDeviation": 30.22,
           "lowestYards": 4.0,
           "highestYards": 103.0,
           "probabilityStatus": "Requires model validation",
@@ -14870,10 +15067,10 @@
       "name": "M.Mariota",
       "categories": {
         "passing": {
-          "recordedGames": 4,
-          "averageYards": 145.0,
-          "standardDeviation": 84.51,
-          "lowestYards": 46.0,
+          "recordedGames": 5,
+          "averageYards": 120.6,
+          "standardDeviation": 91.29,
+          "lowestYards": 23.0,
           "highestYards": 240.0,
           "probabilityStatus": "Insufficient verified games",
           "projectedProbability": null
@@ -14918,9 +15115,9 @@
       "name": "R.White",
       "categories": {
         "receiving": {
-          "recordedGames": 10,
-          "averageYards": 14.2,
-          "standardDeviation": 16.03,
+          "recordedGames": 11,
+          "averageYards": 16.0,
+          "standardDeviation": 16.33,
           "lowestYards": 2.0,
           "highestYards": 41.0,
           "probabilityStatus": "Requires model validation",
@@ -14952,9 +15149,9 @@
       "name": "S.Diggs",
       "categories": {
         "receiving": {
-          "recordedGames": 12,
-          "averageYards": 47.92,
-          "standardDeviation": 14.93,
+          "recordedGames": 13,
+          "averageYards": 49.92,
+          "standardDeviation": 16.02,
           "lowestYards": 30.0,
           "highestYards": 83.0,
           "probabilityStatus": "Requires model validation",
@@ -14968,9 +15165,9 @@
       "name": "T.Burks",
       "categories": {
         "receiving": {
-          "recordedGames": 11,
-          "averageYards": 34.91,
-          "standardDeviation": 28.8,
+          "recordedGames": 12,
+          "averageYards": 35.67,
+          "standardDeviation": 27.59,
           "lowestYards": 0.0,
           "highestYards": 81.0,
           "probabilityStatus": "Requires model validation",
@@ -15000,12 +15197,12 @@
       "name": "V.Jefferson",
       "categories": {
         "receiving": {
-          "recordedGames": 5,
-          "averageYards": 17.8,
-          "standardDeviation": 25.12,
+          "recordedGames": 6,
+          "averageYards": 14.83,
+          "standardDeviation": 23.62,
           "lowestYards": 0.0,
           "highestYards": 58.0,
-          "probabilityStatus": "Insufficient verified games",
+          "probabilityStatus": "Requires model validation",
           "projectedProbability": null
         }
       }
