@@ -14,15 +14,15 @@
         "away": {
           "open": 10.5,
           "openPrice": null,
-          "current": 10.5,
-          "currentPrice": -108.0,
+          "current": 11.5,
+          "currentPrice": -110.0,
           "publicBet": null
         },
         "home": {
           "open": -10.5,
           "openPrice": -110.0,
-          "current": -10.5,
-          "currentPrice": -110.0,
+          "current": -11.5,
+          "currentPrice": -108.0,
           "publicBet": null
         }
       },
@@ -30,15 +30,15 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": 540.0,
-          "currentPrice": 540.0,
+          "current": 530.0,
+          "currentPrice": 530.0,
           "publicBet": null
         },
         "home": {
           "open": null,
           "openPrice": null,
-          "current": -621.0,
-          "currentPrice": -621.0,
+          "current": -658.0,
+          "currentPrice": -658.0,
           "publicBet": null
         }
       },
@@ -47,14 +47,14 @@
           "open": 39.0,
           "openPrice": -110.0,
           "current": 36.5,
-          "currentPrice": -111.0,
+          "currentPrice": -115.0,
           "publicBet": null
         },
         "under": {
           "open": 39.0,
           "openPrice": null,
-          "current": 36.5,
-          "currentPrice": -105.0,
+          "current": 37.0,
+          "currentPrice": -111.0,
           "publicBet": null
         }
       }
