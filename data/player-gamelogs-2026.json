@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-12-21T19:52:57.683645+00:00",
+  "updated": "2026-12-22T17:37:39.929599+00:00",
   "source": "nflverse play-by-play",
-  "completedGames": 223,
+  "completedGames": 224,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
   "logs": [
     {
@@ -25296,6 +25296,24 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0040890",
+      "player": "C.Allen",
+      "category": "receiving",
+      "yards": 9.0,
+      "opportunities": 2
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0040890",
+      "player": "C.Allen",
+      "category": "rushing",
+      "yards": 6.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0041013",
@@ -25384,6 +25402,15 @@
       "category": "receiving",
       "yards": 32.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0041013",
+      "player": "E.Johnson",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_01_DEN_KC",
@@ -25485,6 +25512,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0041013",
+      "player": "E.Johnson",
+      "category": "rushing",
+      "yards": 19.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0040081",
@@ -25573,6 +25609,15 @@
       "category": "receiving",
       "yards": 17.0,
       "opportunities": 5
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0038997",
+      "player": "J.Downs",
+      "category": "receiving",
+      "yards": 6.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_11_ARI_KC",
@@ -25827,6 +25872,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0038134",
+      "player": "K.Walker",
+      "category": "receiving",
+      "yards": 5.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0038134",
@@ -25915,6 +25969,15 @@
       "category": "rushing",
       "yards": 59.0,
       "opportunities": 19
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0038134",
+      "player": "K.Walker",
+      "category": "rushing",
+      "yards": 113.0,
+      "opportunities": 25
     },
     {
       "gameId": "2026_04_KC_LV",
@@ -26061,6 +26124,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0036637",
+      "player": "N.Gray",
+      "category": "receiving",
+      "yards": 10.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": null,
@@ -26178,6 +26250,15 @@
       "opportunities": 36
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": null,
+      "player": "P.Mahomes",
+      "category": "passing",
+      "yards": 109.0,
+      "opportunities": 29
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0033873",
@@ -26286,6 +26367,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0033873",
+      "player": "P.Mahomes",
+      "category": "rushing",
+      "yards": 21.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "KC",
       "playerId": "00-0039067",
@@ -26373,6 +26463,15 @@
       "player": "R.Rice",
       "category": "receiving",
       "yards": 25.0,
+      "opportunities": 4
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0039067",
+      "player": "R.Rice",
+      "category": "receiving",
+      "yards": 7.0,
       "opportunities": 4
     },
     {
@@ -26491,6 +26590,15 @@
       "category": "receiving",
       "yards": 100.0,
       "opportunities": 10
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0030506",
+      "player": "T.Kelce",
+      "category": "receiving",
+      "yards": 62.0,
+      "opportunities": 8
     },
     {
       "gameId": "2026_09_NYJ_KC",
@@ -26653,6 +26761,24 @@
       "category": "receiving",
       "yards": 0.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0039894",
+      "player": "X.Worthy",
+      "category": "receiving",
+      "yards": 10.0,
+      "opportunities": 2
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "KC",
+      "playerId": "00-0039894",
+      "player": "X.Worthy",
+      "category": "rushing",
+      "yards": 2.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_02_NYG_LA",
@@ -35160,6 +35286,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0040556",
+      "player": "C.Kiner",
+      "category": "rushing",
+      "yards": 22.0,
+      "opportunities": 5
+    },
+    {
       "gameId": "2026_01_NE_SEA",
       "team": "NE",
       "playerId": "00-0038621",
@@ -35275,6 +35410,15 @@
       "category": "receiving",
       "yards": 51.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0038621",
+      "player": "D.Douglas",
+      "category": "receiving",
+      "yards": 25.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_12_NE_LAC",
@@ -35673,6 +35817,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0041395",
+      "player": "E.Raridon",
+      "category": "receiving",
+      "yards": 75.0,
+      "opportunities": 7
+    },
+    {
       "gameId": "2026_01_NE_SEA",
       "team": "NE",
       "playerId": "00-0033090",
@@ -35790,6 +35943,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0033090",
+      "player": "H.Henry",
+      "category": "receiving",
+      "yards": 40.0,
+      "opportunities": 6
+    },
+    {
       "gameId": "2026_02_PIT_NE",
       "team": "NE",
       "playerId": "00-0040131",
@@ -35889,6 +36051,24 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0040131",
+      "player": "K.Williams",
+      "category": "receiving",
+      "yards": 12.0,
+      "opportunities": 3
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0040131",
+      "player": "K.Williams",
+      "category": "rushing",
+      "yards": 11.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_NE_SEA",
       "team": "NE",
       "playerId": "00-0040568",
@@ -35959,6 +36139,15 @@
       "category": "rushing",
       "yards": 6.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0040568",
+      "player": "L.Larison",
+      "category": "rushing",
+      "yards": 2.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_01_NE_SEA",
@@ -36042,6 +36231,24 @@
       "opportunities": 9
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0033555",
+      "player": "M.Hollins",
+      "category": "receiving",
+      "yards": 33.0,
+      "opportunities": 7
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0033555",
+      "player": "M.Hollins",
+      "category": "rushing",
+      "yards": -1.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_NE_SEA",
       "team": "NE",
       "playerId": "00-0037816",
@@ -36112,6 +36319,15 @@
       "category": "receiving",
       "yards": 54.0,
       "opportunities": 7
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0037816",
+      "player": "R.Doubs",
+      "category": "receiving",
+      "yards": 27.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_02_PIT_NE",
@@ -36240,6 +36456,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0036875",
+      "player": "R.Stevenson",
+      "category": "receiving",
+      "yards": 33.0,
+      "opportunities": 7
+    },
+    {
       "gameId": "2026_01_NE_SEA",
       "team": "NE",
       "playerId": "00-0036875",
@@ -36357,6 +36582,15 @@
       "opportunities": 13
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0036875",
+      "player": "R.Stevenson",
+      "category": "rushing",
+      "yards": 81.0,
+      "opportunities": 23
+    },
+    {
       "gameId": "2026_03_NE_JAX",
       "team": "NE",
       "playerId": null,
@@ -36411,6 +36645,15 @@
       "opportunities": 36
     },
     {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": null,
+      "player": "T.DeVito",
+      "category": "passing",
+      "yards": 255.0,
+      "opportunities": 40
+    },
+    {
       "gameId": "2026_03_NE_JAX",
       "team": "NE",
       "playerId": "00-0038476",
@@ -36454,6 +36697,15 @@
       "category": "rushing",
       "yards": 3.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_15_NE_KC",
+      "team": "NE",
+      "playerId": "00-0038476",
+      "player": "T.DeVito",
+      "category": "rushing",
+      "yards": 2.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_03_NE_JAX",
