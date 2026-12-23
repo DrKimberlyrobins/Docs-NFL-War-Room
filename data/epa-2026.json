@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "completedGames": 224,
-  "updated": "2026-12-22T17:37:29.250672+00:00",
+  "updated": "2026-12-23T17:28:50.408649+00:00",
   "source": "nflverse",
   "note": "Regular-season EPA per passing or rushing play. Defensive EPA is EPA allowed; lower is better. Offensive SOS is the average offensive EPA of unique opponents faced. EPA figures are not adjusted for SOS.",
   "teams": {
@@ -171,14 +171,14 @@
       "defensivePlays": 860
     },
     "KC": {
-      "offensiveEPA": 0.0897,
+      "offensiveEPA": 0.0894,
       "offensiveSOS": 0.0021,
       "defensiveEPAAllowed": -0.0616,
       "passingEPA": 0.1266,
-      "rushingEPA": 0.033,
+      "rushingEPA": 0.032,
       "passingEPAAllowed": -0.0388,
       "rushingEPAAllowed": -0.0962,
-      "offensivePlays": 890,
+      "offensivePlays": 889,
       "defensivePlays": 927
     },
     "LA": {
@@ -205,7 +205,7 @@
     },
     "LV": {
       "offensiveEPA": 0.0008,
-      "offensiveSOS": 0.029,
+      "offensiveSOS": 0.0289,
       "defensiveEPAAllowed": 0.0973,
       "passingEPA": 0.0781,
       "rushingEPA": -0.1316,
@@ -238,14 +238,14 @@
     },
     "NE": {
       "offensiveEPA": 0.0225,
-      "offensiveSOS": 0.02,
-      "defensiveEPAAllowed": 0.0081,
+      "offensiveSOS": 0.0199,
+      "defensiveEPAAllowed": 0.0077,
       "passingEPA": 0.099,
       "rushingEPA": -0.0943,
       "passingEPAAllowed": 0.0577,
-      "rushingEPAAllowed": -0.065,
+      "rushingEPAAllowed": -0.0663,
       "offensivePlays": 882,
-      "defensivePlays": 891
+      "defensivePlays": 890
     },
     "NO": {
       "offensiveEPA": -0.0185,
@@ -271,7 +271,7 @@
     },
     "NYJ": {
       "offensiveEPA": 0.0094,
-      "offensiveSOS": 0.0195,
+      "offensiveSOS": 0.0194,
       "defensiveEPAAllowed": 0.0425,
       "passingEPA": 0.072,
       "rushingEPA": -0.0754,
@@ -304,7 +304,7 @@
     },
     "SEA": {
       "offensiveEPA": 0.0314,
-      "offensiveSOS": 0.0267,
+      "offensiveSOS": 0.0266,
       "defensiveEPAAllowed": -0.0579,
       "passingEPA": 0.1311,
       "rushingEPA": -0.0857,
