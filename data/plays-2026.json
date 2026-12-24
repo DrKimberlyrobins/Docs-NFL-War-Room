@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-23T17:28:52.550164+00:00",
+  "updated": "2026-12-24T17:22:44.456450+00:00",
   "source": "nflverse",
   "definition": "Regular-season passing and rushing plays with valid EPA. Excludes nullified plays when identified. First half includes quarters 1 and 2. These are EPA-eligible play counts, not every official offensive snap. Early-season samples are small.",
   "teams": {
