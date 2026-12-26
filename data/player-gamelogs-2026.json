@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-12-25T17:17:20.173237+00:00",
+  "updated": "2026-12-26T16:32:23.237755+00:00",
   "source": "nflverse play-by-play",
-  "completedGames": 225,
+  "completedGames": 228,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
   "logs": [
     {
@@ -4983,6 +4983,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0038933",
+      "player": "D.Kincaid",
+      "category": "receiving",
+      "yards": 51.0,
+      "opportunities": 8
+    },
+    {
       "gameId": "2026_01_BUF_HOU",
       "team": "BUF",
       "playerId": "00-0035689",
@@ -5217,6 +5226,15 @@
       "opportunities": 8
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0034827",
+      "player": "D.Moore",
+      "category": "receiving",
+      "yards": 70.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_02_DET_BUF",
       "team": "BUF",
       "playerId": "00-0034827",
@@ -5424,6 +5442,15 @@
       "opportunities": 31
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": null,
+      "player": "J.Allen",
+      "category": "passing",
+      "yards": 291.0,
+      "opportunities": 43
+    },
+    {
       "gameId": "2026_03_LAC_BUF",
       "team": "BUF",
       "playerId": "00-0034857",
@@ -5550,6 +5577,15 @@
       "opportunities": 8
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0034857",
+      "player": "J.Allen",
+      "category": "rushing",
+      "yards": 25.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_BUF_HOU",
       "team": "BUF",
       "playerId": "00-0037248",
@@ -5665,6 +5701,15 @@
       "category": "receiving",
       "yards": 21.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0037248",
+      "player": "J.Cook",
+      "category": "receiving",
+      "yards": 40.0,
+      "opportunities": 4
     },
     {
       "gameId": "2026_01_BUF_HOU",
@@ -5791,6 +5836,15 @@
       "category": "rushing",
       "yards": 115.0,
       "opportunities": 20
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0037248",
+      "player": "J.Cook",
+      "category": "rushing",
+      "yards": 56.0,
+      "opportunities": 16
     },
     {
       "gameId": "2026_03_LAC_BUF",
@@ -6036,6 +6090,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0039901",
+      "player": "K.Coleman",
+      "category": "receiving",
+      "yards": 12.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_09_BUF_MIN",
       "team": "BUF",
       "playerId": "00-0040363",
@@ -6180,6 +6243,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0037261",
+      "player": "K.Shakir",
+      "category": "receiving",
+      "yards": 103.0,
+      "opportunities": 10
+    },
+    {
       "gameId": "2026_10_BUF_NYJ",
       "team": "BUF",
       "playerId": "00-0037261",
@@ -6262,6 +6334,15 @@
     },
     {
       "gameId": "2026_12_KC_BUF",
+      "team": "BUF",
+      "playerId": "00-0039875",
+      "player": "R.Davis",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
       "team": "BUF",
       "playerId": "00-0039875",
       "player": "R.Davis",
@@ -6366,6 +6447,15 @@
       "player": "R.Davis",
       "category": "rushing",
       "yards": -3.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0039875",
+      "player": "R.Davis",
+      "category": "rushing",
+      "yards": 3.0,
       "opportunities": 1
     },
     {
@@ -6513,6 +6603,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0035537",
+      "player": "T.Johnson",
+      "category": "receiving",
+      "yards": 15.0,
+      "opportunities": 5
+    },
+    {
       "gameId": "2026_04_NE_BUF",
       "team": "BUF",
       "playerId": "00-0035537",
@@ -6576,6 +6675,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0035537",
+      "player": "T.Johnson",
+      "category": "rushing",
+      "yards": -2.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_11_MIA_BUF",
       "team": "BUF",
       "playerId": "00-0038679",
@@ -6600,6 +6708,15 @@
       "player": "T.Shavers",
       "category": "receiving",
       "yards": 10.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "BUF",
+      "playerId": "00-0038679",
+      "player": "T.Shavers",
+      "category": "receiving",
+      "yards": 0.0,
       "opportunities": 1
     },
     {
@@ -8448,6 +8565,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0040126",
+      "player": "C.Loveland",
+      "category": "receiving",
+      "yards": 22.0,
+      "opportunities": 5
+    },
+    {
       "gameId": "2026_01_CHI_CAR",
       "team": "CHI",
       "playerId": null,
@@ -8545,6 +8671,15 @@
       "category": "passing",
       "yards": 391.0,
       "opportunities": 41
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": null,
+      "player": "C.Williams",
+      "category": "passing",
+      "yards": 120.0,
+      "opportunities": 31
     },
     {
       "gameId": "2026_15_CHI_BUF",
@@ -8652,6 +8787,15 @@
       "player": "C.Williams",
       "category": "rushing",
       "yards": 48.0,
+      "opportunities": 5
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0039918",
+      "player": "C.Williams",
+      "category": "rushing",
+      "yards": 6.0,
       "opportunities": 5
     },
     {
@@ -8772,6 +8916,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0036275",
+      "player": "D.Swift",
+      "category": "receiving",
+      "yards": 17.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_01_CHI_CAR",
       "team": "CHI",
       "playerId": "00-0036275",
@@ -8889,6 +9042,15 @@
       "opportunities": 9
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0036275",
+      "player": "D.Swift",
+      "category": "rushing",
+      "yards": 63.0,
+      "opportunities": 19
+    },
+    {
       "gameId": "2026_15_CHI_BUF",
       "team": "CHI",
       "playerId": "00-0041170",
@@ -8931,6 +9093,15 @@
       "player": "J.Walker",
       "category": "receiving",
       "yards": 39.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0040277",
+      "player": "J.Walker",
+      "category": "receiving",
+      "yards": 12.0,
       "opportunities": 1
     },
     {
@@ -9004,6 +9175,15 @@
       "category": "receiving",
       "yards": 17.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0040236",
+      "player": "K.Monangai",
+      "category": "receiving",
+      "yards": 9.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_CHI_CAR",
@@ -9085,6 +9265,15 @@
       "category": "rushing",
       "yards": 42.0,
       "opportunities": 9
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0040236",
+      "player": "K.Monangai",
+      "category": "rushing",
+      "yards": 54.0,
+      "opportunities": 13
     },
     {
       "gameId": "2026_01_CHI_CAR",
@@ -9211,6 +9400,15 @@
       "category": "receiving",
       "yards": 46.0,
       "opportunities": 6
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0032464",
+      "player": "K.Raymond",
+      "category": "receiving",
+      "yards": 7.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_05_CHI_GB",
@@ -9364,6 +9562,15 @@
       "category": "receiving",
       "yards": 92.0,
       "opportunities": 8
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0040735",
+      "player": "L.Burden",
+      "category": "receiving",
+      "yards": 22.0,
+      "opportunities": 4
     },
     {
       "gameId": "2026_01_CHI_CAR",
@@ -9645,6 +9852,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0039919",
+      "player": "R.Odunze",
+      "category": "receiving",
+      "yards": 16.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_12_CHI_DET",
       "team": "CHI",
       "playerId": "00-0036020",
@@ -9804,6 +10020,15 @@
       "player": "S.Roush",
       "category": "receiving",
       "yards": 22.0,
+      "opportunities": 3
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "CHI",
+      "playerId": "00-0041558",
+      "player": "S.Roush",
+      "category": "receiving",
+      "yards": 15.0,
       "opportunities": 3
     },
     {
@@ -14847,6 +15072,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0036727",
+      "player": "A.Prentice",
+      "category": "rushing",
+      "yards": 3.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "DEN",
       "playerId": "00-0036422",
@@ -14935,6 +15169,15 @@
       "category": "receiving",
       "yards": 53.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0036422",
+      "player": "A.Trautman",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_DEN_KC",
@@ -15063,6 +15306,15 @@
       "opportunities": 42
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": null,
+      "player": "B.Nix",
+      "category": "passing",
+      "yards": 311.0,
+      "opportunities": 46
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "DEN",
       "playerId": "00-0039732",
@@ -15187,6 +15439,15 @@
       "category": "rushing",
       "yards": 0.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0039732",
+      "player": "B.Nix",
+      "category": "rushing",
+      "yards": 0.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_11_LV_DEN",
@@ -15324,6 +15585,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0034348",
+      "player": "C.Sutton",
+      "category": "receiving",
+      "yards": 8.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "DEN",
       "playerId": "00-0033881",
@@ -15441,6 +15711,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0033881",
+      "player": "E.Engram",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_13_MIA_DEN",
       "team": "DEN",
       "playerId": "00-0033881",
@@ -15531,6 +15810,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0041496",
+      "player": "J.Coleman",
+      "category": "receiving",
+      "yards": 22.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_02_JAX_DEN",
       "team": "DEN",
       "playerId": "00-0041496",
@@ -15609,6 +15897,15 @@
       "player": "J.Coleman",
       "category": "rushing",
       "yards": 48.0,
+      "opportunities": 10
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0041496",
+      "player": "J.Coleman",
+      "category": "rushing",
+      "yards": 30.0,
       "opportunities": 10
     },
     {
@@ -15891,6 +16188,15 @@
       "opportunities": 8
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0036613",
+      "player": "J.Waddle",
+      "category": "receiving",
+      "yards": 49.0,
+      "opportunities": 8
+    },
+    {
       "gameId": "2026_03_LA_DEN",
       "team": "DEN",
       "playerId": "00-0036613",
@@ -16024,6 +16330,15 @@
       "category": "receiving",
       "yards": 41.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0038976",
+      "player": "M.Mims",
+      "category": "receiving",
+      "yards": 15.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_05_DEN_LAC",
@@ -16251,6 +16566,15 @@
       "opportunities": 9
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0040134",
+      "player": "P.Bryant",
+      "category": "receiving",
+      "yards": 131.0,
+      "opportunities": 11
+    },
+    {
       "gameId": "2026_02_JAX_DEN",
       "team": "DEN",
       "playerId": "00-0040134",
@@ -16341,6 +16665,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0040730",
+      "player": "R.Harvey",
+      "category": "receiving",
+      "yards": 49.0,
+      "opportunities": 6
+    },
+    {
       "gameId": "2026_01_DEN_KC",
       "team": "DEN",
       "playerId": "00-0040730",
@@ -16420,6 +16753,15 @@
       "category": "rushing",
       "yards": 18.0,
       "opportunities": 6
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0040730",
+      "player": "R.Harvey",
+      "category": "rushing",
+      "yards": 33.0,
+      "opportunities": 8
     },
     {
       "gameId": "2026_02_JAX_DEN",
@@ -16636,6 +16978,15 @@
       "category": "receiving",
       "yards": 46.0,
       "opportunities": 5
+    },
+    {
+      "gameId": "2026_16_BUF_DEN",
+      "team": "DEN",
+      "playerId": "00-0039868",
+      "player": "T.Franklin",
+      "category": "receiving",
+      "yards": 37.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_01_DEN_KC",
@@ -18420,6 +18771,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": null,
+      "player": "C.Watson",
+      "category": "passing",
+      "yards": 9.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_GB_MIN",
       "team": "GB",
       "playerId": "00-0038124",
@@ -18546,6 +18906,15 @@
       "opportunities": 11
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": "00-0038124",
+      "player": "C.Watson",
+      "category": "receiving",
+      "yards": 57.0,
+      "opportunities": 8
+    },
+    {
       "gameId": "2026_07_GB_DET",
       "team": "GB",
       "playerId": "00-0035700",
@@ -18589,6 +18958,15 @@
       "category": "receiving",
       "yards": 23.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": "00-0035700",
+      "player": "J.Jacobs",
+      "category": "receiving",
+      "yards": 7.0,
+      "opportunities": 4
     },
     {
       "gameId": "2026_07_GB_DET",
@@ -18643,6 +19021,15 @@
       "category": "rushing",
       "yards": 82.0,
       "opportunities": 22
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": "00-0035700",
+      "player": "J.Jacobs",
+      "category": "rushing",
+      "yards": 29.0,
+      "opportunities": 16
     },
     {
       "gameId": "2026_01_GB_MIN",
@@ -18771,6 +19158,15 @@
       "opportunities": 33
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": null,
+      "player": "J.Love",
+      "category": "passing",
+      "yards": 270.0,
+      "opportunities": 40
+    },
+    {
       "gameId": "2026_01_GB_MIN",
       "team": "GB",
       "playerId": "00-0036264",
@@ -18861,6 +19257,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": "00-0036264",
+      "player": "J.Love",
+      "category": "rushing",
+      "yards": 4.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_GB_MIN",
       "team": "GB",
       "playerId": "00-0039146",
@@ -18931,6 +19336,15 @@
       "category": "receiving",
       "yards": 13.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": "00-0033858",
+      "player": "J.Smith",
+      "category": "receiving",
+      "yards": 35.0,
+      "opportunities": 6
     },
     {
       "gameId": "2026_03_ATL_GB",
@@ -19221,6 +19635,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": "00-0040667",
+      "player": "M.Golden",
+      "category": "receiving",
+      "yards": 65.0,
+      "opportunities": 7
+    },
+    {
       "gameId": "2026_04_GB_TB",
       "team": "GB",
       "playerId": "00-0040667",
@@ -19455,6 +19878,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": "00-0040598",
+      "player": "M.Redman",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_05_CHI_GB",
       "team": "GB",
       "playerId": "00-0038098",
@@ -19572,6 +20004,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": "00-0038090",
+      "player": "S.Moore",
+      "category": "receiving",
+      "yards": 10.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_06_DAL_GB",
       "team": "GB",
       "playerId": "00-0040009",
@@ -19651,6 +20092,15 @@
       "category": "receiving",
       "yards": 62.0,
       "opportunities": 6
+    },
+    {
+      "gameId": "2026_16_GB_CHI",
+      "team": "GB",
+      "playerId": "00-0040009",
+      "player": "S.Williams",
+      "category": "receiving",
+      "yards": 105.0,
+      "opportunities": 8
     },
     {
       "gameId": "2026_06_DAL_GB",
@@ -27006,6 +27456,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0039738",
+      "player": "B.Corum",
+      "category": "receiving",
+      "yards": 9.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "LA",
       "playerId": "00-0039738",
@@ -27132,6 +27591,15 @@
       "opportunities": 27
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0039738",
+      "player": "B.Corum",
+      "category": "rushing",
+      "yards": 56.0,
+      "opportunities": 13
+    },
+    {
       "gameId": "2026_10_LA_ARI",
       "team": "LA",
       "playerId": "00-0041399",
@@ -27165,6 +27633,15 @@
       "player": "C.Daniels",
       "category": "receiving",
       "yards": 12.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0041399",
+      "player": "C.Daniels",
+      "category": "receiving",
+      "yards": 3.0,
       "opportunities": 1
     },
     {
@@ -27274,6 +27751,15 @@
       "category": "receiving",
       "yards": 71.0,
       "opportunities": 10
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0036244",
+      "player": "C.Parkinson",
+      "category": "receiving",
+      "yards": 30.0,
+      "opportunities": 5
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -27564,6 +28050,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0040590",
+      "player": "K.Mumpfield",
+      "category": "receiving",
+      "yards": 73.0,
+      "opportunities": 12
+    },
+    {
       "gameId": "2026_15_DAL_LA",
       "team": "LA",
       "playerId": "00-0040590",
@@ -27688,6 +28183,15 @@
       "category": "receiving",
       "yards": 15.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0037840",
+      "player": "K.Williams",
+      "category": "receiving",
+      "yards": 32.0,
+      "opportunities": 9
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -27816,6 +28320,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0037840",
+      "player": "K.Williams",
+      "category": "rushing",
+      "yards": 14.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_13_KC_LA",
       "team": "LA",
       "playerId": "00-0041510",
@@ -27841,6 +28354,15 @@
       "category": "receiving",
       "yards": 25.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0041510",
+      "player": "M.Klare",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -27969,6 +28491,15 @@
       "opportunities": 28
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": null,
+      "player": "M.Stafford",
+      "category": "passing",
+      "yards": 191.0,
+      "opportunities": 41
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "LA",
       "playerId": "00-0026498",
@@ -28066,6 +28597,15 @@
       "category": "rushing",
       "yards": -2.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0026498",
+      "player": "M.Stafford",
+      "category": "rushing",
+      "yards": 0.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_01_SF_LA",
@@ -28293,6 +28833,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0036849",
+      "player": "T.Atwell",
+      "category": "receiving",
+      "yards": 15.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_SF_LA",
       "team": "LA",
       "playerId": "00-0040737",
@@ -28437,6 +28986,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0033110",
+      "player": "T.Higbee",
+      "category": "receiving",
+      "yards": 24.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_02_NYG_LA",
       "team": "LA",
       "playerId": "00-0038359",
@@ -28488,6 +29046,15 @@
       "player": "X.Smith",
       "category": "receiving",
       "yards": 3.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "LA",
+      "playerId": "00-0038359",
+      "player": "X.Smith",
+      "category": "receiving",
+      "yards": 5.0,
       "opportunities": 1
     },
     {
@@ -45384,6 +45951,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0039793",
+      "player": "A.Barner",
+      "category": "receiving",
+      "yards": 12.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_02_SEA_ARI",
       "team": "SEA",
       "playerId": "00-0039793",
@@ -45426,6 +46002,15 @@
       "player": "A.Barner",
       "category": "rushing",
       "yards": 2.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0039793",
+      "player": "A.Barner",
+      "category": "rushing",
+      "yards": 1.0,
       "opportunities": 1
     },
     {
@@ -45571,6 +46156,15 @@
       "category": "receiving",
       "yards": 46.0,
       "opportunities": 7
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0033908",
+      "player": "C.Kupp",
+      "category": "receiving",
+      "yards": 12.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_01_NE_SEA",
@@ -45789,6 +46383,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0038797",
+      "player": "E.Wilson",
+      "category": "receiving",
+      "yards": 6.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_01_NE_SEA",
       "team": "SEA",
       "playerId": "00-0038797",
@@ -45877,6 +46480,15 @@
       "category": "rushing",
       "yards": 49.0,
       "opportunities": 9
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0038797",
+      "player": "E.Wilson",
+      "category": "rushing",
+      "yards": 113.0,
+      "opportunities": 24
     },
     {
       "gameId": "2026_01_NE_SEA",
@@ -46021,6 +46633,24 @@
       "category": "passing",
       "yards": 0.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0033897",
+      "player": "J.Mixon",
+      "category": "receiving",
+      "yards": 4.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0033897",
+      "player": "J.Mixon",
+      "category": "rushing",
+      "yards": 13.0,
+      "opportunities": 7
     },
     {
       "gameId": "2026_01_NE_SEA",
@@ -46293,6 +46923,15 @@
       "opportunities": 9
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0038543",
+      "player": "J.Smith-Njigba",
+      "category": "receiving",
+      "yards": 121.0,
+      "opportunities": 11
+    },
+    {
       "gameId": "2026_05_SF_SEA",
       "team": "SEA",
       "playerId": "00-0038543",
@@ -46309,6 +46948,15 @@
       "category": "rushing",
       "yards": 13.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0038543",
+      "player": "J.Smith-Njigba",
+      "category": "rushing",
+      "yards": 1.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_14_NYG_SEA",
@@ -46428,6 +47076,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0037545",
+      "player": "R.Shaheed",
+      "category": "receiving",
+      "yards": 11.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_02_SEA_ARI",
       "team": "SEA",
       "playerId": "00-0037545",
@@ -46462,6 +47119,15 @@
       "category": "rushing",
       "yards": 18.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0037545",
+      "player": "R.Shaheed",
+      "category": "rushing",
+      "yards": 9.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_01_NE_SEA",
@@ -46563,6 +47229,15 @@
       "opportunities": 31
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": null,
+      "player": "S.Darnold",
+      "category": "passing",
+      "yards": 173.0,
+      "opportunities": 24
+    },
+    {
       "gameId": "2026_03_SEA_WAS",
       "team": "SEA",
       "playerId": "00-0034869",
@@ -46644,6 +47319,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0034869",
+      "player": "S.Darnold",
+      "category": "rushing",
+      "yards": 3.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_03_SEA_WAS",
       "team": "SEA",
       "playerId": "00-0040648",
@@ -46722,6 +47406,15 @@
       "player": "V.Jones",
       "category": "receiving",
       "yards": 8.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_LA_SEA",
+      "team": "SEA",
+      "playerId": "00-0037745",
+      "player": "V.Jones",
+      "category": "receiving",
+      "yards": 7.0,
       "opportunities": 1
     },
     {
