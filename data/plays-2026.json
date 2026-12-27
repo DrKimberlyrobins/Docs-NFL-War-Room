@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-26T16:32:16.368437+00:00",
+  "updated": "2026-12-27T17:01:43.960367+00:00",
   "source": "nflverse",
   "definition": "Regular-season passing and rushing plays with valid EPA. Excludes nullified plays when identified. First half includes quarters 1 and 2. These are EPA-eligible play counts, not every official offensive snap. Early-season samples are small.",
   "teams": {
@@ -59,13 +59,13 @@
       "totalOpponentPlays": 907
     },
     "CIN": {
-      "games": 14,
-      "offensivePlaysPerGame": 63.36,
-      "opponentPlaysPerGame": 64.93,
-      "firstHalfOffensivePlays": 33.79,
-      "firstHalfOpponentPlays": 31.57,
-      "totalOffensivePlays": 887,
-      "totalOpponentPlays": 909
+      "games": 15,
+      "offensivePlaysPerGame": 63.13,
+      "opponentPlaysPerGame": 65.07,
+      "firstHalfOffensivePlays": 33.53,
+      "firstHalfOpponentPlays": 31.6,
+      "totalOffensivePlays": 947,
+      "totalOpponentPlays": 976
     },
     "CLE": {
       "games": 14,
@@ -122,13 +122,13 @@
       "totalOpponentPlays": 952
     },
     "IND": {
-      "games": 14,
-      "offensivePlaysPerGame": 64.36,
-      "opponentPlaysPerGame": 61.36,
-      "firstHalfOffensivePlays": 32.57,
-      "firstHalfOpponentPlays": 31.43,
-      "totalOffensivePlays": 901,
-      "totalOpponentPlays": 859
+      "games": 15,
+      "offensivePlaysPerGame": 64.53,
+      "opponentPlaysPerGame": 61.27,
+      "firstHalfOffensivePlays": 32.53,
+      "firstHalfOpponentPlays": 31.33,
+      "totalOffensivePlays": 968,
+      "totalOpponentPlays": 919
     },
     "JAX": {
       "games": 14,
@@ -185,13 +185,13 @@
       "totalOpponentPlays": 863
     },
     "MIN": {
-      "games": 14,
-      "offensivePlaysPerGame": 62.5,
-      "opponentPlaysPerGame": 60.29,
-      "firstHalfOffensivePlays": 32.5,
-      "firstHalfOpponentPlays": 29.79,
-      "totalOffensivePlays": 875,
-      "totalOpponentPlays": 844
+      "games": 15,
+      "offensivePlaysPerGame": 62.73,
+      "opponentPlaysPerGame": 60.0,
+      "firstHalfOffensivePlays": 32.6,
+      "firstHalfOpponentPlays": 29.47,
+      "totalOffensivePlays": 941,
+      "totalOpponentPlays": 900
     },
     "NE": {
       "games": 14,
@@ -284,13 +284,13 @@
       "totalOpponentPlays": 929
     },
     "WAS": {
-      "games": 14,
-      "offensivePlaysPerGame": 61.93,
-      "opponentPlaysPerGame": 67.43,
-      "firstHalfOffensivePlays": 29.93,
-      "firstHalfOpponentPlays": 33.43,
-      "totalOffensivePlays": 867,
-      "totalOpponentPlays": 944
+      "games": 15,
+      "offensivePlaysPerGame": 61.53,
+      "opponentPlaysPerGame": 67.33,
+      "firstHalfOffensivePlays": 29.6,
+      "firstHalfOpponentPlays": 33.47,
+      "totalOffensivePlays": 923,
+      "totalOpponentPlays": 1010
     }
   }
 }
