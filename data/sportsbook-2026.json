@@ -14,15 +14,15 @@
         "away": {
           "open": 6.0,
           "openPrice": null,
-          "current": 6.5,
-          "currentPrice": -102.0,
+          "current": 7.0,
+          "currentPrice": -109.0,
           "publicBet": null
         },
         "home": {
           "open": -6.0,
           "openPrice": -110.0,
-          "current": -6.5,
-          "currentPrice": -114.0,
+          "current": -7.0,
+          "currentPrice": -105.0,
           "publicBet": null
         }
       },
@@ -30,15 +30,15 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": 265.0,
-          "currentPrice": 265.0,
+          "current": 280.0,
+          "currentPrice": 280.0,
           "publicBet": null
         },
         "home": {
           "open": null,
           "openPrice": null,
-          "current": -312.0,
-          "currentPrice": -312.0,
+          "current": -326.0,
+          "currentPrice": -326.0,
           "publicBet": null
         }
       },
@@ -69,15 +69,15 @@
       "matchup": "JAX \u2014 Jacksonville Jaguars @ DAL \u2014 Dallas Cowboys",
       "spread": {
         "away": {
-          "open": 3.0,
+          "open": -3.5,
           "openPrice": null,
           "current": -3.0,
           "currentPrice": -111.0,
           "publicBet": null
         },
         "home": {
-          "open": -3.0,
-          "openPrice": -108.0,
+          "open": 3.5,
+          "openPrice": -110.0,
           "current": 3.0,
           "currentPrice": -105.0,
           "publicBet": null
@@ -101,14 +101,14 @@
       },
       "total": {
         "over": {
-          "open": 52.5,
-          "openPrice": -115.0,
+          "open": 53.5,
+          "openPrice": -110.0,
           "current": 56.5,
           "currentPrice": -109.0,
           "publicBet": null
         },
         "under": {
-          "open": 52.5,
+          "open": 53.5,
           "openPrice": null,
           "current": 57.0,
           "currentPrice": -111.0,
