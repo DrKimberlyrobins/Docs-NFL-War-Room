@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-12-28T20:57:37.278300+00:00",
+  "updated": "2026-12-29T18:10:42.851087+00:00",
   "source": "nflverse play-by-play",
-  "completedGames": 239,
+  "completedGames": 240,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
   "logs": [
     {
@@ -17997,6 +17997,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0036963",
+      "player": "A.St. Brown",
+      "category": "receiving",
+      "yards": 104.0,
+      "opportunities": 9
+    },
+    {
       "gameId": "2026_07_GB_DET",
       "team": "DET",
       "playerId": "00-0036963",
@@ -18085,6 +18094,24 @@
       "category": "receiving",
       "yards": 2.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0036754",
+      "player": "B.Wright",
+      "category": "receiving",
+      "yards": 3.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0034418",
+      "player": "C.Wilson",
+      "category": "receiving",
+      "yards": 22.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_09_DET_MIA",
@@ -18384,6 +18411,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0039139",
+      "player": "J.Gibbs",
+      "category": "receiving",
+      "yards": 10.0,
+      "opportunities": 6
+    },
+    {
       "gameId": "2026_01_NO_DET",
       "team": "DET",
       "playerId": "00-0039139",
@@ -18499,6 +18535,15 @@
       "category": "rushing",
       "yards": 133.0,
       "opportunities": 26
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0039139",
+      "player": "J.Gibbs",
+      "category": "rushing",
+      "yards": 94.0,
+      "opportunities": 25
     },
     {
       "gameId": "2026_01_NO_DET",
@@ -18625,6 +18670,15 @@
       "category": "passing",
       "yards": 167.0,
       "opportunities": 27
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": null,
+      "player": "J.Goff",
+      "category": "passing",
+      "yards": 275.0,
+      "opportunities": 35
     },
     {
       "gameId": "2026_01_NO_DET",
@@ -18789,6 +18843,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0038896",
+      "player": "J.Saylors",
+      "category": "rushing",
+      "yards": 3.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_NO_DET",
       "team": "DET",
       "playerId": "00-0037240",
@@ -18915,6 +18978,15 @@
       "opportunities": 8
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0037240",
+      "player": "J.Williams",
+      "category": "receiving",
+      "yards": 94.0,
+      "opportunities": 6
+    },
+    {
       "gameId": "2026_09_DET_MIA",
       "team": "DET",
       "playerId": "00-0037240",
@@ -18948,6 +19020,15 @@
       "player": "J.Williams",
       "category": "rushing",
       "yards": 3.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0037240",
+      "player": "J.Williams",
+      "category": "rushing",
+      "yards": 6.0,
       "opportunities": 1
     },
     {
@@ -19086,6 +19167,15 @@
       "opportunities": 8
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0039065",
+      "player": "S.LaPorta",
+      "category": "receiving",
+      "yards": 25.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_08_MIN_DET",
       "team": "DET",
       "playerId": "00-0039065",
@@ -19194,6 +19284,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0039364",
+      "player": "S.Vaki",
+      "category": "receiving",
+      "yards": 17.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_NO_DET",
       "team": "DET",
       "playerId": "00-0039364",
@@ -19300,6 +19399,15 @@
       "category": "rushing",
       "yards": 36.0,
       "opportunities": 7
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "DET",
+      "playerId": "00-0039364",
+      "player": "S.Vaki",
+      "category": "rushing",
+      "yards": 10.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_07_GB_DET",
@@ -41280,6 +41388,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0040715",
+      "player": "C.Skattebo",
+      "category": "receiving",
+      "yards": 7.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_01_DAL_NYG",
       "team": "NYG",
       "playerId": "00-0040715",
@@ -41377,6 +41494,15 @@
       "category": "rushing",
       "yards": 117.0,
       "opportunities": 18
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0040715",
+      "player": "C.Skattebo",
+      "category": "rushing",
+      "yards": 16.0,
+      "opportunities": 5
     },
     {
       "gameId": "2026_01_DAL_NYG",
@@ -41703,6 +41829,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0035250",
+      "player": "D.Singletary",
+      "category": "rushing",
+      "yards": 10.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_13_SF_NYG",
       "team": "NYG",
       "playerId": "00-0041376",
@@ -41856,6 +41991,15 @@
       "opportunities": 5
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0037838",
+      "player": "I.Likely",
+      "category": "receiving",
+      "yards": 96.0,
+      "opportunities": 11
+    },
+    {
       "gameId": "2026_01_DAL_NYG",
       "team": "NYG",
       "playerId": null,
@@ -41908,6 +42052,15 @@
       "category": "receiving",
       "yards": 0.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0038938",
+      "player": "J.Hyatt",
+      "category": "receiving",
+      "yards": 45.0,
+      "opportunities": 2
     },
     {
       "gameId": "2026_06_NO_NYG",
@@ -41989,6 +42142,15 @@
       "category": "passing",
       "yards": 133.0,
       "opportunities": 19
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": null,
+      "player": "J.McCarthy",
+      "category": "passing",
+      "yards": 182.0,
+      "opportunities": 31
     },
     {
       "gameId": "2026_05_NYG_WAS",
@@ -42081,6 +42243,15 @@
       "opportunities": 7
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0039923",
+      "player": "J.McCarthy",
+      "category": "rushing",
+      "yards": 5.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_02_NYG_LA",
       "team": "NYG",
       "playerId": null,
@@ -42160,6 +42331,15 @@
       "category": "passing",
       "yards": 0.0,
       "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": null,
+      "player": "J.Winston",
+      "category": "passing",
+      "yards": 26.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_02_NYG_LA",
@@ -42396,6 +42576,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0041042",
+      "player": "M.Fields",
+      "category": "receiving",
+      "yards": 9.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_DAL_NYG",
       "team": "NYG",
       "playerId": "00-0039337",
@@ -42520,6 +42709,24 @@
       "category": "receiving",
       "yards": 94.0,
       "opportunities": 8
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0039337",
+      "player": "M.Nabers",
+      "category": "receiving",
+      "yards": 34.0,
+      "opportunities": 8
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0039337",
+      "player": "M.Nabers",
+      "category": "rushing",
+      "yards": 2.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_05_NYG_WAS",
@@ -42765,6 +42972,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0039384",
+      "player": "T.Tracy",
+      "category": "receiving",
+      "yards": 14.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_01_DAL_NYG",
       "team": "NYG",
       "playerId": "00-0039384",
@@ -42837,6 +43053,15 @@
       "opportunities": 12
     },
     {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0039384",
+      "player": "T.Tracy",
+      "category": "rushing",
+      "yards": 34.0,
+      "opportunities": 10
+    },
+    {
       "gameId": "2026_11_JAX_NYG",
       "team": "NYG",
       "playerId": "00-0038496",
@@ -42861,6 +43086,15 @@
       "player": "X.Gipson",
       "category": "receiving",
       "yards": 20.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_16_NYG_DET",
+      "team": "NYG",
+      "playerId": "00-0038496",
+      "player": "X.Gipson",
+      "category": "receiving",
+      "yards": 3.0,
       "opportunities": 1
     },
     {
