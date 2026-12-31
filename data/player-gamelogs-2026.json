@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-30T17:51:32.967579+00:00",
+  "updated": "2026-12-31T17:59:21.155023+00:00",
   "source": "nflverse play-by-play",
   "completedGames": 240,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
@@ -2514,7 +2514,7 @@
       "player": "D.London",
       "category": "receiving",
       "yards": 29.0,
-      "opportunities": 4
+      "opportunities": 5
     },
     {
       "gameId": "2026_02_CAR_ATL",
@@ -2658,7 +2658,7 @@
       "player": "J.Dotson",
       "category": "receiving",
       "yards": 19.0,
-      "opportunities": 3
+      "opportunities": 4
     },
     {
       "gameId": "2026_02_CAR_ATL",
@@ -9228,7 +9228,7 @@
       "player": "D.Swift",
       "category": "receiving",
       "yards": 54.0,
-      "opportunities": 5
+      "opportunities": 6
     },
     {
       "gameId": "2026_03_PHI_CHI",
@@ -12576,7 +12576,7 @@
       "player": "D.Boston",
       "category": "receiving",
       "yards": 37.0,
-      "opportunities": 11
+      "opportunities": 12
     },
     {
       "gameId": "2026_09_CLE_NO",
@@ -12648,7 +12648,7 @@
       "player": "D.Sampson",
       "category": "receiving",
       "yards": 62.0,
-      "opportunities": 8
+      "opportunities": 7
     },
     {
       "gameId": "2026_09_CLE_NO",
@@ -25500,7 +25500,7 @@
       "player": "Bri.Thomas",
       "category": "receiving",
       "yards": 40.0,
-      "opportunities": 8
+      "opportunities": 9
     },
     {
       "gameId": "2026_03_NE_JAX",
@@ -32619,7 +32619,7 @@
       "player": "B.Bowers",
       "category": "receiving",
       "yards": 116.0,
-      "opportunities": 13
+      "opportunities": 14
     },
     {
       "gameId": "2026_04_KC_LV",
@@ -34104,7 +34104,7 @@
       "player": "C.Bell",
       "category": "receiving",
       "yards": 67.0,
-      "opportunities": 7
+      "opportunities": 8
     },
     {
       "gameId": "2026_04_MIA_MIN",
@@ -34140,7 +34140,7 @@
       "player": "C.Bell",
       "category": "receiving",
       "yards": 31.0,
-      "opportunities": 5
+      "opportunities": 6
     },
     {
       "gameId": "2026_09_DET_MIA",
@@ -41289,6 +41289,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_09_NYG_PHI",
+      "team": "NYG",
+      "playerId": "00-0031484",
+      "player": "C.Manhertz",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_11_JAX_NYG",
       "team": "NYG",
       "playerId": "00-0031484",
@@ -41358,7 +41367,7 @@
       "player": "C.Skattebo",
       "category": "receiving",
       "yards": 14.0,
-      "opportunities": 7
+      "opportunities": 6
     },
     {
       "gameId": "2026_12_NYG_IND",
@@ -41574,7 +41583,7 @@
       "player": "D.Mooney",
       "category": "receiving",
       "yards": 54.0,
-      "opportunities": 4
+      "opportunities": 3
     },
     {
       "gameId": "2026_10_WAS_NYG",
@@ -42537,7 +42546,7 @@
       "player": "M.Fields",
       "category": "receiving",
       "yards": 25.0,
-      "opportunities": 5
+      "opportunities": 6
     },
     {
       "gameId": "2026_12_NYG_IND",
@@ -44976,7 +44985,7 @@
       "player": "D.Goedert",
       "category": "receiving",
       "yards": 4.0,
-      "opportunities": 2
+      "opportunities": 3
     },
     {
       "gameId": "2026_05_PHI_JAX",
@@ -53563,6 +53572,15 @@
       "category": "receiving",
       "yards": 28.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_07_CLE_TEN",
+      "team": "TEN",
+      "playerId": "00-0040705",
+      "player": "C.Dike",
+      "category": "receiving",
+      "yards": 0.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_08_TEN_CIN",

@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-30T17:51:33.144905+00:00",
+  "updated": "2026-12-31T17:59:21.504099+00:00",
   "source": "NFL player game logs",
   "note": "Descriptive statistics only. Missing games are not assumed to be zero. Combined yards include only games with observations in both categories. No projected probabilities are published until participation and model validation requirements are satisfied.",
   "players": [
@@ -11374,9 +11374,9 @@
       "name": "C.Manhertz",
       "categories": {
         "receiving": {
-          "recordedGames": 2,
-          "averageYards": 7.0,
-          "standardDeviation": 9.9,
+          "recordedGames": 3,
+          "averageYards": 4.67,
+          "standardDeviation": 8.08,
           "lowestYards": 0.0,
           "highestYards": 14.0,
           "probabilityStatus": "Insufficient verified games",
@@ -14792,10 +14792,10 @@
       "name": "C.Dike",
       "categories": {
         "receiving": {
-          "recordedGames": 8,
-          "averageYards": 29.5,
-          "standardDeviation": 26.44,
-          "lowestYards": 3.0,
+          "recordedGames": 9,
+          "averageYards": 26.22,
+          "standardDeviation": 26.61,
+          "lowestYards": 0.0,
           "highestYards": 71.0,
           "probabilityStatus": "Requires model validation",
           "projectedProbability": null

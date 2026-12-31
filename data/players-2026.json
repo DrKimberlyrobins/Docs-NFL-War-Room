@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-30T17:51:29.150724+00:00",
+  "updated": "2026-12-31T17:59:15.126269+00:00",
   "source": "nflverse play-by-play",
   "completedGames": 240,
   "note": "Completed regular-season games only. Passing attempts exclude sacks. Receiver statistics use recorded targets. Per-game averages use completed team games, not individual player appearances. Red-zone targets are passes from the opponent's 20 or closer; inside-10 targets are from the opponent's 10 or closer. Verify totals against official stats.",
@@ -649,8 +649,8 @@
         "games": 15,
         "explosiveReceptionsAllowed": 46,
         "explosiveReceptionsAllowedPerGame": 3.07,
-        "yardsAfterCatchAllowed": 1658.0,
-        "yardsAfterCatchAllowedPerGame": 110.53
+        "yardsAfterCatchAllowed": 1664.0,
+        "yardsAfterCatchAllowedPerGame": 110.93
       }
     },
     "ATL": {
@@ -727,8 +727,8 @@
         {
           "id": "00-0037238",
           "name": "D.London",
-          "targets": 114,
-          "targetsPerGame": 7.6,
+          "targets": 115,
+          "targetsPerGame": 7.67,
           "receptions": 72,
           "receptionsPerGame": 4.8,
           "receivingYards": 1123.0,
@@ -737,7 +737,7 @@
           "explosiveReceptions": 18,
           "explosiveRate": 25.0,
           "yardsPerGame": 74.87,
-          "catchRate": 63.2,
+          "catchRate": 62.6,
           "redZoneTargets": 15,
           "inside10Targets": 5,
           "receivingTouchdowns": 3
@@ -763,8 +763,8 @@
         {
           "id": "00-0037741",
           "name": "J.Dotson",
-          "targets": 56,
-          "targetsPerGame": 3.73,
+          "targets": 57,
+          "targetsPerGame": 3.8,
           "receptions": 29,
           "receptionsPerGame": 1.93,
           "receivingYards": 580.0,
@@ -773,7 +773,7 @@
           "explosiveReceptions": 8,
           "explosiveRate": 27.6,
           "yardsPerGame": 38.67,
-          "catchRate": 51.8,
+          "catchRate": 50.9,
           "redZoneTargets": 10,
           "inside10Targets": 1,
           "receivingTouchdowns": 3
@@ -2106,8 +2106,8 @@
         "games": 15,
         "explosiveReceptionsAllowed": 58,
         "explosiveReceptionsAllowedPerGame": 3.87,
-        "yardsAfterCatchAllowed": 1785.0,
-        "yardsAfterCatchAllowedPerGame": 119.0
+        "yardsAfterCatchAllowed": 1781.0,
+        "yardsAfterCatchAllowedPerGame": 118.73
       }
     },
     "CAR": {
@@ -2679,8 +2679,8 @@
         {
           "id": "00-0036275",
           "name": "D.Swift",
-          "targets": 46,
-          "targetsPerGame": 3.07,
+          "targets": 47,
+          "targetsPerGame": 3.13,
           "receptions": 39,
           "receptionsPerGame": 2.6,
           "receivingYards": 324.0,
@@ -2689,9 +2689,9 @@
           "explosiveReceptions": 2,
           "explosiveRate": 5.1,
           "yardsPerGame": 21.6,
-          "catchRate": 84.8,
-          "redZoneTargets": 4,
-          "inside10Targets": 3,
+          "catchRate": 83.0,
+          "redZoneTargets": 5,
+          "inside10Targets": 4,
           "receivingTouchdowns": 1
         },
         {
@@ -3176,8 +3176,8 @@
           "receptions": 17,
           "receptionsPerGame": 1.13,
           "receivingYards": 120.0,
-          "yardsAfterCatch": 101.0,
-          "yacPerReception": 5.94,
+          "yardsAfterCatch": 96.0,
+          "yacPerReception": 5.65,
           "explosiveReceptions": 0,
           "explosiveRate": 0.0,
           "yardsPerGame": 8.0,
@@ -3524,8 +3524,8 @@
         {
           "id": "00-0041037",
           "name": "D.Boston",
-          "targets": 78,
-          "targetsPerGame": 5.2,
+          "targets": 79,
+          "targetsPerGame": 5.27,
           "receptions": 42,
           "receptionsPerGame": 2.8,
           "receivingYards": 649.0,
@@ -3534,7 +3534,7 @@
           "explosiveReceptions": 7,
           "explosiveRate": 16.7,
           "yardsPerGame": 43.27,
-          "catchRate": 53.8,
+          "catchRate": 53.2,
           "redZoneTargets": 15,
           "inside10Targets": 9,
           "receivingTouchdowns": 4
@@ -3560,8 +3560,8 @@
         {
           "id": "00-0040162",
           "name": "D.Sampson",
-          "targets": 44,
-          "targetsPerGame": 2.93,
+          "targets": 43,
+          "targetsPerGame": 2.87,
           "receptions": 32,
           "receptionsPerGame": 2.13,
           "receivingYards": 266.0,
@@ -3570,7 +3570,7 @@
           "explosiveReceptions": 1,
           "explosiveRate": 3.1,
           "yardsPerGame": 17.73,
-          "catchRate": 72.7,
+          "catchRate": 74.4,
           "redZoneTargets": 1,
           "inside10Targets": 0,
           "receivingTouchdowns": 0
@@ -4070,8 +4070,8 @@
           "receptions": 5,
           "receptionsPerGame": 0.33,
           "receivingYards": 28.0,
-          "yardsAfterCatch": 38.0,
-          "yacPerReception": 7.6,
+          "yardsAfterCatch": 44.0,
+          "yacPerReception": 8.8,
           "explosiveReceptions": 0,
           "explosiveRate": 0.0,
           "yardsPerGame": 1.87,
@@ -5838,8 +5838,8 @@
           "receptions": 48,
           "receptionsPerGame": 3.2,
           "receivingYards": 528.0,
-          "yardsAfterCatch": 219.0,
-          "yacPerReception": 4.56,
+          "yardsAfterCatch": 213.0,
+          "yacPerReception": 4.44,
           "explosiveReceptions": 7,
           "explosiveRate": 14.6,
           "yardsPerGame": 35.2,
@@ -6874,8 +6874,8 @@
         "games": 15,
         "explosiveReceptionsAllowed": 45,
         "explosiveReceptionsAllowedPerGame": 3.0,
-        "yardsAfterCatchAllowed": 1572.0,
-        "yardsAfterCatchAllowedPerGame": 104.8
+        "yardsAfterCatchAllowed": 1586.0,
+        "yardsAfterCatchAllowedPerGame": 105.73
       }
     },
     "JAX": {
@@ -6960,6 +6960,24 @@
           "receivingTouchdowns": 2
         },
         {
+          "id": "00-0039893",
+          "name": "Bri.Thomas",
+          "targets": 45,
+          "targetsPerGame": 3.0,
+          "receptions": 17,
+          "receptionsPerGame": 1.13,
+          "receivingYards": 206.0,
+          "yardsAfterCatch": 16.0,
+          "yacPerReception": 0.94,
+          "explosiveReceptions": 2,
+          "explosiveRate": 11.8,
+          "yardsPerGame": 13.73,
+          "catchRate": 37.8,
+          "redZoneTargets": 9,
+          "inside10Targets": 5,
+          "receivingTouchdowns": 3
+        },
+        {
           "id": "00-0041100",
           "name": "J.Cameron",
           "targets": 45,
@@ -6974,24 +6992,6 @@
           "yardsPerGame": 25.4,
           "catchRate": 64.4,
           "redZoneTargets": 8,
-          "inside10Targets": 5,
-          "receivingTouchdowns": 3
-        },
-        {
-          "id": "00-0039893",
-          "name": "Bri.Thomas",
-          "targets": 44,
-          "targetsPerGame": 2.93,
-          "receptions": 17,
-          "receptionsPerGame": 1.13,
-          "receivingYards": 206.0,
-          "yardsAfterCatch": 16.0,
-          "yacPerReception": 0.94,
-          "explosiveReceptions": 2,
-          "explosiveRate": 11.8,
-          "yardsPerGame": 13.73,
-          "catchRate": 38.6,
-          "redZoneTargets": 9,
           "inside10Targets": 5,
           "receivingTouchdowns": 3
         },
@@ -7338,8 +7338,8 @@
         "games": 15,
         "explosiveReceptionsAllowed": 42,
         "explosiveReceptionsAllowedPerGame": 2.8,
-        "yardsAfterCatchAllowed": 1565.0,
-        "yardsAfterCatchAllowedPerGame": 104.33
+        "yardsAfterCatchAllowed": 1570.0,
+        "yardsAfterCatchAllowedPerGame": 104.67
       }
     },
     "KC": {
@@ -7828,8 +7828,8 @@
           "receptions": 52,
           "receptionsPerGame": 3.47,
           "receivingYards": 334.0,
-          "yardsAfterCatch": 281.0,
-          "yacPerReception": 5.4,
+          "yardsAfterCatch": 285.0,
+          "yacPerReception": 5.48,
           "explosiveReceptions": 1,
           "explosiveRate": 1.9,
           "yardsPerGame": 22.27,
@@ -8196,8 +8196,8 @@
         "games": 15,
         "explosiveReceptionsAllowed": 35,
         "explosiveReceptionsAllowedPerGame": 2.33,
-        "yardsAfterCatchAllowed": 1646.0,
-        "yardsAfterCatchAllowedPerGame": 109.73
+        "yardsAfterCatchAllowed": 1649.0,
+        "yardsAfterCatchAllowedPerGame": 109.93
       }
     },
     "LAC": {
@@ -8372,8 +8372,8 @@
           "receptions": 22,
           "receptionsPerGame": 1.47,
           "receivingYards": 130.0,
-          "yardsAfterCatch": 146.0,
-          "yacPerReception": 6.64,
+          "yardsAfterCatch": 155.0,
+          "yacPerReception": 7.05,
           "explosiveReceptions": 0,
           "explosiveRate": 0.0,
           "yardsPerGame": 8.67,
@@ -8686,8 +8686,8 @@
         "games": 15,
         "explosiveReceptionsAllowed": 44,
         "explosiveReceptionsAllowedPerGame": 2.93,
-        "yardsAfterCatchAllowed": 1699.0,
-        "yardsAfterCatchAllowedPerGame": 113.27
+        "yardsAfterCatchAllowed": 1700.0,
+        "yardsAfterCatchAllowedPerGame": 113.33
       }
     },
     "LV": {
@@ -8753,19 +8753,19 @@
         {
           "id": "00-0039338",
           "name": "B.Bowers",
-          "targets": 98,
-          "targetsPerGame": 6.53,
+          "targets": 99,
+          "targetsPerGame": 6.6,
           "receptions": 71,
           "receptionsPerGame": 4.73,
           "receivingYards": 940.0,
-          "yardsAfterCatch": 372.0,
-          "yacPerReception": 5.24,
+          "yardsAfterCatch": 368.0,
+          "yacPerReception": 5.18,
           "explosiveReceptions": 14,
           "explosiveRate": 19.7,
           "yardsPerGame": 62.67,
-          "catchRate": 72.4,
-          "redZoneTargets": 14,
-          "inside10Targets": 7,
+          "catchRate": 71.7,
+          "redZoneTargets": 15,
+          "inside10Targets": 8,
           "receivingTouchdowns": 6
         },
         {
@@ -8830,8 +8830,8 @@
           "receptions": 18,
           "receptionsPerGame": 1.2,
           "receivingYards": 149.0,
-          "yardsAfterCatch": 34.0,
-          "yacPerReception": 1.89,
+          "yardsAfterCatch": 28.0,
+          "yacPerReception": 1.56,
           "explosiveReceptions": 0,
           "explosiveRate": 0.0,
           "yardsPerGame": 9.93,
@@ -9267,8 +9267,8 @@
         {
           "id": "00-0041525",
           "name": "C.Bell",
-          "targets": 54,
-          "targetsPerGame": 3.6,
+          "targets": 56,
+          "targetsPerGame": 3.73,
           "receptions": 27,
           "receptionsPerGame": 1.8,
           "receivingYards": 300.0,
@@ -9277,9 +9277,9 @@
           "explosiveReceptions": 3,
           "explosiveRate": 11.1,
           "yardsPerGame": 20.0,
-          "catchRate": 50.0,
-          "redZoneTargets": 0,
-          "inside10Targets": 0,
+          "catchRate": 48.2,
+          "redZoneTargets": 2,
+          "inside10Targets": 1,
           "receivingTouchdowns": 1
         },
         {
@@ -9635,8 +9635,8 @@
         "games": 15,
         "explosiveReceptionsAllowed": 47,
         "explosiveReceptionsAllowedPerGame": 3.13,
-        "yardsAfterCatchAllowed": 1701.0,
-        "yardsAfterCatchAllowedPerGame": 113.4
+        "yardsAfterCatchAllowed": 1683.0,
+        "yardsAfterCatchAllowedPerGame": 112.2
       }
     },
     "MIN": {
@@ -9732,8 +9732,8 @@
           "receptions": 38,
           "receptionsPerGame": 2.53,
           "receivingYards": 473.0,
-          "yardsAfterCatch": 160.0,
-          "yacPerReception": 4.21,
+          "yardsAfterCatch": 156.0,
+          "yacPerReception": 4.11,
           "explosiveReceptions": 7,
           "explosiveRate": 18.4,
           "yardsPerGame": 31.53,
@@ -11129,8 +11129,8 @@
         {
           "id": "00-0041042",
           "name": "M.Fields",
-          "targets": 69,
-          "targetsPerGame": 4.6,
+          "targets": 70,
+          "targetsPerGame": 4.67,
           "receptions": 32,
           "receptionsPerGame": 2.13,
           "receivingYards": 553.0,
@@ -11139,7 +11139,7 @@
           "explosiveReceptions": 9,
           "explosiveRate": 28.1,
           "yardsPerGame": 36.87,
-          "catchRate": 46.4,
+          "catchRate": 45.7,
           "redZoneTargets": 6,
           "inside10Targets": 0,
           "receivingTouchdowns": 2
@@ -11147,8 +11147,8 @@
         {
           "id": "00-0036309",
           "name": "D.Mooney",
-          "targets": 43,
-          "targetsPerGame": 2.87,
+          "targets": 42,
+          "targetsPerGame": 2.8,
           "receptions": 18,
           "receptionsPerGame": 1.2,
           "receivingYards": 279.0,
@@ -11157,7 +11157,7 @@
           "explosiveReceptions": 4,
           "explosiveRate": 22.2,
           "yardsPerGame": 18.6,
-          "catchRate": 41.9,
+          "catchRate": 42.9,
           "redZoneTargets": 1,
           "inside10Targets": 0,
           "receivingTouchdowns": 0
@@ -11165,8 +11165,8 @@
         {
           "id": "00-0040715",
           "name": "C.Skattebo",
-          "targets": 29,
-          "targetsPerGame": 1.93,
+          "targets": 28,
+          "targetsPerGame": 1.87,
           "receptions": 22,
           "receptionsPerGame": 1.47,
           "receivingYards": 163.0,
@@ -11175,7 +11175,7 @@
           "explosiveReceptions": 2,
           "explosiveRate": 9.1,
           "yardsPerGame": 10.87,
-          "catchRate": 75.9,
+          "catchRate": 78.6,
           "redZoneTargets": 2,
           "inside10Targets": 0,
           "receivingTouchdowns": 0
@@ -11307,6 +11307,24 @@
           "receivingTouchdowns": 0
         },
         {
+          "id": "00-0031484",
+          "name": "C.Manhertz",
+          "targets": 3,
+          "targetsPerGame": 0.2,
+          "receptions": 1,
+          "receptionsPerGame": 0.07,
+          "receivingYards": 14.0,
+          "yardsAfterCatch": 3.0,
+          "yacPerReception": 3.0,
+          "explosiveReceptions": 0,
+          "explosiveRate": 0.0,
+          "yardsPerGame": 0.93,
+          "catchRate": 33.3,
+          "redZoneTargets": 1,
+          "inside10Targets": 1,
+          "receivingTouchdowns": 0
+        },
+        {
           "id": "00-0038576",
           "name": "C.Jones",
           "targets": 3,
@@ -11322,24 +11340,6 @@
           "catchRate": 66.7,
           "redZoneTargets": 0,
           "inside10Targets": 0,
-          "receivingTouchdowns": 0
-        },
-        {
-          "id": "00-0031484",
-          "name": "C.Manhertz",
-          "targets": 2,
-          "targetsPerGame": 0.13,
-          "receptions": 1,
-          "receptionsPerGame": 0.07,
-          "receivingYards": 14.0,
-          "yardsAfterCatch": 3.0,
-          "yacPerReception": 3.0,
-          "explosiveReceptions": 0,
-          "explosiveRate": 0.0,
-          "yardsPerGame": 0.93,
-          "catchRate": 50.0,
-          "redZoneTargets": 1,
-          "inside10Targets": 1,
           "receivingTouchdowns": 0
         },
         {
@@ -11683,8 +11683,8 @@
           "receptions": 36,
           "receptionsPerGame": 2.4,
           "receivingYards": 358.0,
-          "yardsAfterCatch": 123.0,
-          "yacPerReception": 3.42,
+          "yardsAfterCatch": 126.0,
+          "yacPerReception": 3.5,
           "explosiveReceptions": 4,
           "explosiveRate": 11.1,
           "yardsPerGame": 23.87,
@@ -12089,8 +12089,8 @@
         {
           "id": "00-0034351",
           "name": "D.Goedert",
-          "targets": 47,
-          "targetsPerGame": 3.13,
+          "targets": 48,
+          "targetsPerGame": 3.2,
           "receptions": 36,
           "receptionsPerGame": 2.4,
           "receivingYards": 394.0,
@@ -12099,9 +12099,9 @@
           "explosiveReceptions": 2,
           "explosiveRate": 5.6,
           "yardsPerGame": 26.27,
-          "catchRate": 76.6,
-          "redZoneTargets": 3,
-          "inside10Targets": 0,
+          "catchRate": 75.0,
+          "redZoneTargets": 4,
+          "inside10Targets": 1,
           "receivingTouchdowns": 2
         },
         {
@@ -14399,8 +14399,8 @@
         "games": 15,
         "explosiveReceptionsAllowed": 37,
         "explosiveReceptionsAllowedPerGame": 2.47,
-        "yardsAfterCatchAllowed": 1874.0,
-        "yardsAfterCatchAllowedPerGame": 124.93
+        "yardsAfterCatchAllowed": 1869.0,
+        "yardsAfterCatchAllowedPerGame": 124.6
       }
     },
     "TEN": {
@@ -14474,8 +14474,8 @@
           "receptions": 39,
           "receptionsPerGame": 2.6,
           "receivingYards": 348.0,
-          "yardsAfterCatch": 163.0,
-          "yacPerReception": 4.18,
+          "yardsAfterCatch": 168.0,
+          "yacPerReception": 4.31,
           "explosiveReceptions": 3,
           "explosiveRate": 7.7,
           "yardsPerGame": 23.2,
@@ -14559,8 +14559,8 @@
         {
           "id": "00-0040705",
           "name": "C.Dike",
-          "targets": 31,
-          "targetsPerGame": 2.07,
+          "targets": 32,
+          "targetsPerGame": 2.13,
           "receptions": 25,
           "receptionsPerGame": 1.67,
           "receivingYards": 236.0,
@@ -14569,9 +14569,9 @@
           "explosiveReceptions": 3,
           "explosiveRate": 12.0,
           "yardsPerGame": 15.73,
-          "catchRate": 80.6,
-          "redZoneTargets": 2,
-          "inside10Targets": 1,
+          "catchRate": 78.1,
+          "redZoneTargets": 3,
+          "inside10Targets": 2,
           "receivingTouchdowns": 1
         },
         {
