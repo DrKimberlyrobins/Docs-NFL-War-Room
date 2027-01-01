@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "updated": "2026-12-31T17:59:21.155023+00:00",
+  "updated": "2027-01-01T18:22:19.535453+00:00",
   "source": "nflverse play-by-play",
-  "completedGames": 240,
+  "completedGames": 241,
   "note": "Completed regular-season games only. One record per observed player, game and statistical category. Players with no recorded opportunities in a category are not included for that game. Missing records must not automatically be treated as zero. Verify against official game logs.",
   "logs": [
     {
@@ -3597,6 +3597,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0032764",
+      "player": "D.Henry",
+      "category": "receiving",
+      "yards": 8.0,
+      "opportunities": 1
+    },
+    {
       "gameId": "2026_01_BAL_IND",
       "team": "BAL",
       "playerId": "00-0032764",
@@ -3730,6 +3739,15 @@
       "category": "rushing",
       "yards": 24.0,
       "opportunities": 17
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0032764",
+      "player": "D.Henry",
+      "category": "rushing",
+      "yards": 109.0,
+      "opportunities": 16
     },
     {
       "gameId": "2026_01_BAL_IND",
@@ -3867,6 +3885,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0040259",
+      "player": "G.Larvadain",
+      "category": "receiving",
+      "yards": 22.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_10_LAC_BAL",
       "team": "BAL",
       "playerId": null,
@@ -3921,6 +3948,15 @@
       "opportunities": 40
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": null,
+      "player": "J.Brissett",
+      "category": "passing",
+      "yards": 328.0,
+      "opportunities": 35
+    },
+    {
       "gameId": "2026_10_LAC_BAL",
       "team": "BAL",
       "playerId": "00-0033119",
@@ -3973,6 +4009,15 @@
       "category": "rushing",
       "yards": 13.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0033119",
+      "player": "J.Brissett",
+      "category": "rushing",
+      "yards": 0.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_03_BAL_DAL",
@@ -4045,6 +4090,15 @@
       "category": "receiving",
       "yards": 25.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0040887",
+      "player": "J.Cuevas",
+      "category": "receiving",
+      "yards": 21.0,
+      "opportunities": 1
     },
     {
       "gameId": "2026_08_BAL_BUF",
@@ -4209,6 +4263,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0034975",
+      "player": "J.Hill",
+      "category": "receiving",
+      "yards": 53.0,
+      "opportunities": 6
+    },
+    {
       "gameId": "2026_01_BAL_IND",
       "team": "BAL",
       "playerId": "00-0034975",
@@ -4335,6 +4398,15 @@
       "opportunities": 16
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0034975",
+      "player": "J.Hill",
+      "category": "rushing",
+      "yards": 37.0,
+      "opportunities": 10
+    },
+    {
       "gameId": "2026_01_BAL_IND",
       "team": "BAL",
       "playerId": "00-0040870",
@@ -4405,6 +4477,15 @@
       "category": "receiving",
       "yards": 78.0,
       "opportunities": 7
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0040870",
+      "player": "J.Lane",
+      "category": "receiving",
+      "yards": 26.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_01_BAL_IND",
@@ -4659,6 +4740,15 @@
       "opportunities": 6
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0034753",
+      "player": "M.Andrews",
+      "category": "receiving",
+      "yards": 12.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_09_JAX_BAL",
       "team": "BAL",
       "playerId": "00-0034753",
@@ -4756,6 +4846,15 @@
       "category": "receiving",
       "yards": 18.0,
       "opportunities": 4
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0040879",
+      "player": "M.Hibner",
+      "category": "receiving",
+      "yards": 66.0,
+      "opportunities": 3
     },
     {
       "gameId": "2026_07_CIN_BAL",
@@ -5109,6 +5208,15 @@
       "opportunities": 10
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0039064",
+      "player": "Z.Flowers",
+      "category": "receiving",
+      "yards": 120.0,
+      "opportunities": 11
+    },
+    {
       "gameId": "2026_03_BAL_DAL",
       "team": "BAL",
       "playerId": "00-0039064",
@@ -5169,6 +5277,15 @@
       "player": "Z.Flowers",
       "category": "rushing",
       "yards": 4.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "BAL",
+      "playerId": "00-0039064",
+      "player": "Z.Flowers",
+      "category": "rushing",
+      "yards": 39.0,
       "opportunities": 1
     },
     {
@@ -10626,6 +10743,15 @@
       "opportunities": 2
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0038619",
+      "player": "A.Iosivas",
+      "category": "receiving",
+      "yards": 15.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_01_TB_CIN",
       "team": "CIN",
       "playerId": "00-0038597",
@@ -10750,6 +10876,15 @@
       "category": "receiving",
       "yards": 3.0,
       "opportunities": 3
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0038597",
+      "player": "C.Brown",
+      "category": "receiving",
+      "yards": 30.0,
+      "opportunities": 6
     },
     {
       "gameId": "2026_01_TB_CIN",
@@ -10878,6 +11013,15 @@
       "opportunities": 13
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0038597",
+      "player": "C.Brown",
+      "category": "rushing",
+      "yards": 12.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_16_CIN_IND",
       "team": "CIN",
       "playerId": "00-0039631",
@@ -10950,12 +11094,30 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0041069",
+      "player": "C.Young",
+      "category": "receiving",
+      "yards": 12.0,
+      "opportunities": 3
+    },
+    {
       "gameId": "2026_15_CIN_CAR",
       "team": "CIN",
       "playerId": "00-0041069",
       "player": "C.Young",
       "category": "rushing",
       "yards": 11.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0041069",
+      "player": "C.Young",
+      "category": "rushing",
+      "yards": 10.0,
       "opportunities": 1
     },
     {
@@ -11085,6 +11247,15 @@
       "opportunities": 1
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0040785",
+      "player": "D.Meyers",
+      "category": "receiving",
+      "yards": 10.0,
+      "opportunities": 2
+    },
+    {
       "gameId": "2026_01_TB_CIN",
       "team": "CIN",
       "playerId": "00-0040785",
@@ -11208,6 +11379,15 @@
       "player": "D.Sample",
       "category": "receiving",
       "yards": 20.0,
+      "opportunities": 2
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0035631",
+      "player": "D.Sample",
+      "category": "receiving",
+      "yards": 14.0,
       "opportunities": 2
     },
     {
@@ -11373,6 +11553,15 @@
       "opportunities": 24
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": null,
+      "player": "J.Burrow",
+      "category": "passing",
+      "yards": 410.0,
+      "opportunities": 61
+    },
+    {
       "gameId": "2026_01_TB_CIN",
       "team": "CIN",
       "playerId": "00-0036442",
@@ -11505,6 +11694,15 @@
       "player": "J.Burrow",
       "category": "rushing",
       "yards": 8.0,
+      "opportunities": 1
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0036442",
+      "player": "J.Burrow",
+      "category": "rushing",
+      "yards": 2.0,
       "opportunities": 1
     },
     {
@@ -11641,6 +11839,15 @@
       "category": "receiving",
       "yards": 30.0,
       "opportunities": 5
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0036900",
+      "player": "J.Chase",
+      "category": "receiving",
+      "yards": 185.0,
+      "opportunities": 20
     },
     {
       "gameId": "2026_08_TEN_CIN",
@@ -11913,6 +12120,15 @@
       "opportunities": 3
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0034829",
+      "player": "M.Gesicki",
+      "category": "receiving",
+      "yards": 25.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_04_JAX_CIN",
       "team": "CIN",
       "playerId": "00-0038839",
@@ -12057,6 +12273,15 @@
       "opportunities": 4
     },
     {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0033526",
+      "player": "S.Perine",
+      "category": "receiving",
+      "yards": 13.0,
+      "opportunities": 4
+    },
+    {
       "gameId": "2026_01_TB_CIN",
       "team": "CIN",
       "playerId": "00-0033526",
@@ -12190,6 +12415,15 @@
       "category": "rushing",
       "yards": 137.0,
       "opportunities": 20
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0033526",
+      "player": "S.Perine",
+      "category": "rushing",
+      "yards": 22.0,
+      "opportunities": 8
     },
     {
       "gameId": "2026_16_CIN_IND",
@@ -12361,6 +12595,15 @@
       "category": "receiving",
       "yards": 3.0,
       "opportunities": 2
+    },
+    {
+      "gameId": "2026_17_BAL_CIN",
+      "team": "CIN",
+      "playerId": "00-0036410",
+      "player": "T.Higgins",
+      "category": "receiving",
+      "yards": 106.0,
+      "opportunities": 13
     },
     {
       "gameId": "2026_01_TB_CIN",
