@@ -3,63 +3,6 @@
   "season": 2026,
   "games": [
     {
-      "away": "BAL",
-      "home": "CIN",
-      "awayName": "Baltimore Ravens",
-      "homeName": "Cincinnati Bengals",
-      "awayLabel": "BAL \u2014 Baltimore Ravens",
-      "homeLabel": "CIN \u2014 Cincinnati Bengals",
-      "matchup": "BAL \u2014 Baltimore Ravens @ CIN \u2014 Cincinnati Bengals",
-      "spread": {
-        "away": {
-          "open": 7.0,
-          "openPrice": null,
-          "current": 11.0,
-          "currentPrice": -105.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": -7.0,
-          "openPrice": -103.0,
-          "current": -10.5,
-          "currentPrice": -119.0,
-          "publicBet": null
-        }
-      },
-      "moneyline": {
-        "away": {
-          "open": null,
-          "openPrice": null,
-          "current": 490.0,
-          "currentPrice": 490.0,
-          "publicBet": null
-        },
-        "home": {
-          "open": null,
-          "openPrice": null,
-          "current": -585.0,
-          "currentPrice": -585.0,
-          "publicBet": null
-        }
-      },
-      "total": {
-        "over": {
-          "open": 50.5,
-          "openPrice": -110.0,
-          "current": 52.0,
-          "currentPrice": -111.0,
-          "publicBet": null
-        },
-        "under": {
-          "open": 50.5,
-          "openPrice": null,
-          "current": 52.5,
-          "currentPrice": -115.0,
-          "publicBet": null
-        }
-      }
-    },
-    {
       "away": "WAS",
       "home": "JAX",
       "awayName": "Washington Commanders",
@@ -87,8 +30,8 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": 254.0,
-          "currentPrice": 254.0,
+          "current": 255.0,
+          "currentPrice": 255.0,
           "publicBet": null
         },
         "home": {
@@ -167,8 +110,8 @@
         "under": {
           "open": 45.5,
           "openPrice": null,
-          "current": 44.0,
-          "currentPrice": -111.0,
+          "current": 44.5,
+          "currentPrice": -118.0,
           "publicBet": null
         }
       }
@@ -201,15 +144,15 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": -193.0,
-          "currentPrice": -193.0,
+          "current": -198.0,
+          "currentPrice": -198.0,
           "publicBet": null
         },
         "home": {
           "open": null,
           "openPrice": null,
-          "current": 166.0,
-          "currentPrice": 166.0,
+          "current": 170.0,
+          "currentPrice": 170.0,
           "publicBet": null
         }
       },
@@ -315,8 +258,8 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": -190.0,
-          "currentPrice": -190.0,
+          "current": -189.0,
+          "currentPrice": -189.0,
           "publicBet": null
         },
         "home": {
@@ -364,7 +307,7 @@
           "open": -6.5,
           "openPrice": -109.0,
           "current": -6.5,
-          "currentPrice": -105.0,
+          "currentPrice": -109.0,
           "publicBet": null
         }
       },
@@ -372,8 +315,8 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": 247.0,
-          "currentPrice": 247.0,
+          "current": 250.0,
+          "currentPrice": 250.0,
           "publicBet": null
         },
         "home": {
@@ -486,15 +429,15 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": -1613.0,
-          "currentPrice": -1613.0,
+          "current": -1667.0,
+          "currentPrice": -1667.0,
           "publicBet": null
         },
         "home": {
           "open": null,
           "openPrice": null,
-          "current": 1040.0,
-          "currentPrice": 1040.0,
+          "current": 1050.0,
+          "currentPrice": 1050.0,
           "publicBet": null
         }
       },
@@ -607,8 +550,8 @@
         "home": {
           "open": null,
           "openPrice": null,
-          "current": 123.0,
-          "currentPrice": 123.0,
+          "current": 124.0,
+          "currentPrice": 124.0,
           "publicBet": null
         }
       },
@@ -657,8 +600,8 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": -239.0,
-          "currentPrice": -239.0,
+          "current": -231.0,
+          "currentPrice": -231.0,
           "publicBet": null
         },
         "home": {
@@ -698,8 +641,8 @@
         "away": {
           "open": 3.5,
           "openPrice": null,
-          "current": 5.5,
-          "currentPrice": -104.0,
+          "current": 6.0,
+          "currentPrice": -111.0,
           "publicBet": null
         },
         "home": {
@@ -721,8 +664,8 @@
         "home": {
           "open": null,
           "openPrice": null,
-          "current": -237.0,
-          "currentPrice": -237.0,
+          "current": -233.0,
+          "currentPrice": -233.0,
           "publicBet": null
         }
       },
@@ -778,8 +721,8 @@
         "home": {
           "open": null,
           "openPrice": null,
-          "current": -1351.0,
-          "currentPrice": -1351.0,
+          "current": -1333.0,
+          "currentPrice": -1333.0,
           "publicBet": null
         }
       },
@@ -787,15 +730,15 @@
         "over": {
           "open": 45.5,
           "openPrice": -110.0,
-          "current": 39.0,
-          "currentPrice": -111.0,
+          "current": 38.5,
+          "currentPrice": -114.0,
           "publicBet": null
         },
         "under": {
           "open": 45.5,
           "openPrice": null,
           "current": 39.5,
-          "currentPrice": -110.0,
+          "currentPrice": -115.0,
           "publicBet": null
         }
       }
@@ -828,8 +771,8 @@
         "away": {
           "open": null,
           "openPrice": null,
-          "current": -142.0,
-          "currentPrice": -142.0,
+          "current": -145.0,
+          "currentPrice": -145.0,
           "publicBet": null
         },
         "home": {
@@ -892,8 +835,8 @@
         "home": {
           "open": null,
           "openPrice": null,
-          "current": -176.0,
-          "currentPrice": -176.0,
+          "current": -175.0,
+          "currentPrice": -175.0,
           "publicBet": null
         }
       },
@@ -909,6 +852,63 @@
           "open": 43.5,
           "openPrice": null,
           "current": 41.5,
+          "currentPrice": -110.0,
+          "publicBet": null
+        }
+      }
+    },
+    {
+      "away": "BAL",
+      "home": "CIN",
+      "awayName": "Baltimore Ravens",
+      "homeName": "Cincinnati Bengals",
+      "awayLabel": "BAL \u2014 Baltimore Ravens",
+      "homeLabel": "CIN \u2014 Cincinnati Bengals",
+      "matchup": "BAL \u2014 Baltimore Ravens @ CIN \u2014 Cincinnati Bengals",
+      "spread": {
+        "away": {
+          "open": 2.5,
+          "openPrice": null,
+          "current": 11.5,
+          "currentPrice": -108.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": -2.5,
+          "openPrice": -110.0,
+          "current": -10.5,
+          "currentPrice": -120.0,
+          "publicBet": null
+        }
+      },
+      "moneyline": {
+        "away": {
+          "open": null,
+          "openPrice": null,
+          "current": 500.0,
+          "currentPrice": 500.0,
+          "publicBet": null
+        },
+        "home": {
+          "open": null,
+          "openPrice": null,
+          "current": -588.0,
+          "currentPrice": -588.0,
+          "publicBet": null
+        }
+      },
+      "total": {
+        "over": {
+          "open": 50.5,
+          "openPrice": -115.0,
+          "current": 52.5,
+          "currentPrice": -105.0,
+          "publicBet": null
+        },
+        "under": {
+          "open": 50.5,
+          "openPrice": null,
+          "current": 52.5,
           "currentPrice": -110.0,
           "publicBet": null
         }
